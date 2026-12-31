@@ -5,10 +5,10 @@ The engine itself is the same in every sister project.
 
 ## The API key
 
-The engine reads job data from the [Metix AI](https://platform.metix.ai) API.
+The engine reads job data from the [Metix AI](https://platform.metix.ai/?utm_source=github&utm_medium=docs&utm_campaign=daily-remote-jobs) API.
 
-1. Create a key on the [API Keys page](https://platform.metix.ai/api-keys).
-2. In your fork, open **Settings**, then **Secrets and variables**, then **Actions**, and add a
+1. Create a key on the [API Keys page](https://platform.metix.ai/api-keys?utm_source=github&utm_medium=docs&utm_campaign=daily-remote-jobs).
+2. In your copy of the repository, open **Settings**, then **Secrets and variables**, then **Actions**, and add a
    repository secret named `METIX_KEY`.
 
 For local runs, set it in your shell: `export METIX_KEY=...`. Never commit a key. If one leaks,
@@ -80,7 +80,7 @@ stay as they are: `title_require = '(?i)\bremote\b'`.
 ## `[[base]]`
 
 Conditions added to every category search, written as
-[Query Spec](https://platform.metix.ai/docs/api/query-spec) leaves:
+[Query Spec](https://platform.metix.ai/docs/api/query-spec?utm_source=github&utm_medium=docs&utm_campaign=daily-remote-jobs) leaves:
 
 ```toml
 [[base]]

@@ -2,7 +2,7 @@
 
 Open remote jobs in this category: 40. Newest first. Updated December 31, 2026.
 
-[Back to the full list](../README.md)
+[Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-remote-jobs)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
@@ -46,3 +46,5 @@ Open remote jobs in this category: 40. Newest first. Updated December 31, 2026.
 | [HV Project Manager (Remote)](https://www.linkedin.com/jobs/view/hv-project-manager-remote-at-solv-energy-4418189065) | SOLV Energy | Ohio, United States <sub>+3 more</sub> | Full-time | Dec 24 |
 | [Specialist - Scrum Master (Memphis, TN or Remote in USA)](https://www.linkedin.com/jobs/view/specialist-scrum-master-memphis-tn-or-remote-in-usa-at-st-jude-children-s-research-hospital-alsac-4505960795) | St. Jude Children's Research Hospital - ALSAC | Memphis, Tennessee, United States | Full-time | Dec 24 |
 | [IT Project Manager (Remote)](https://www.linkedin.com/jobs/view/it-project-manager-remote-at-the-home-depot-4504489652)<br><sub>$95k-$140k/yr</sub> | The Home Depot | Atlanta, Georgia, United States | Full-time | Dec 24 |
+
+<sub>Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-remote-jobs), the AI recruiter for interview-ready candidates. Build a list like this one with the [Metix AI API](https://platform.metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-remote-jobs).</sub>

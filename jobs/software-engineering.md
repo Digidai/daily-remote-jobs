@@ -2,7 +2,7 @@
 
 Open remote jobs in this category: 50. Newest first. Updated December 31, 2026.
 
-[Back to the full list](../README.md)
+[Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-remote-jobs)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
@@ -56,3 +56,5 @@ Open remote jobs in this category: 50. Newest first. Updated December 31, 2026.
 | [Architect – Remote](https://www.linkedin.com/jobs/view/architect-%E2%80%93-remote-at-remotejobsone-4504992768) | RemoteJobsOne | London, England, United Kingdom | Part-time | Dec 24 |
 | [Workday Developer - REMOTE](https://www.linkedin.com/jobs/view/workday-developer-remote-at-software-guidance-assistance-inc-sga-inc-4504908640) | Software Guidance &amp; Assistance, Inc. (SGA, Inc.) | Rockville, Maryland, United States | Contract | Dec 24 |
 | [DevOps / Internal Platform Developer (m/w/d) \| 100 % remote DE/AT](https://www.linkedin.com/jobs/view/devops-internal-platform-developer-m-w-d-100-%25-remote-de-at-at-venios-gmbh-4505957026)<br><sub>€70k-€75k/yr</sub> | Venios GmbH | Germany | Full-time | Dec 24 |
+
+<sub>Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-remote-jobs), the AI recruiter for interview-ready candidates. Build a list like this one with the [Metix AI API](https://platform.metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-remote-jobs).</sub>

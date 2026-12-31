@@ -2,7 +2,7 @@
 
 Open remote jobs in this category: 50. Newest first. Updated December 31, 2026.
 
-[Back to the full list](../README.md)
+[Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-remote-jobs)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
@@ -56,3 +56,5 @@ Open remote jobs in this category: 50. Newest first. Updated December 31, 2026.
 | [Remote Recruiter - Industrial](https://www.linkedin.com/jobs/view/remote-recruiter-industrial-at-lasalle-intelligent-solutions-4497669903) | LaSalle Intelligent Solutions | Rosemont, Illinois, United States | Contract | Dec 24 |
 | [Senior Technical Recruiter - Contractor (Remote)](https://www.linkedin.com/jobs/view/senior-technical-recruiter-contractor-remote-at-playlist-4491107503)<br><sub>$45-$65/hr</sub> | Playlist | United States | Contract | Dec 24 |
 | [Contract Recruiter - Fully Remote](https://www.linkedin.com/jobs/view/contract-recruiter-fully-remote-at-vortex-doors-4505966598) | Vortex Doors | Chicago, Illinois, United States | Full-time | Dec 24 |
+
+<sub>Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-remote-jobs), the AI recruiter for interview-ready candidates. Build a list like this one with the [Metix AI API](https://platform.metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-remote-jobs).</sub>

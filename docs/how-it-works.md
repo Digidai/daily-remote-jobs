@@ -19,7 +19,7 @@ changed. One run does five things in order.
 
 ## Search, then fetch
 
-The [Metix AI jobs API](https://platform.metix.ai/docs/api/jobs) answers in two steps, and the
+The [Metix AI jobs API](https://platform.metix.ai/docs/api/jobs?utm_source=github&utm_medium=docs&utm_campaign=daily-remote-jobs) answers in two steps, and the
 engine follows them.
 
 | Step | Route | Returns | Cost |
@@ -31,7 +31,7 @@ Fetching is five times the price of searching, so the engine is built to avoid r
 twice. Every id it has looked at is remembered in `data/state.json` and skipped on later runs,
 whether the record was accepted or not. Ids are stored as a one way hash, never in the clear.
 
-The search for a category is a [Query Spec](https://platform.metix.ai/docs/api/query-spec) tree
+The search for a category is a [Query Spec](https://platform.metix.ai/docs/api/query-spec?utm_source=github&utm_medium=docs&utm_campaign=daily-remote-jobs) tree
 assembled from four parts:
 
 ```text
@@ -77,6 +77,8 @@ categories in the topic file matters.
 | `archive/<year>/<date>.md` | The roles added on that day |
 | `data/jobs.json`, `data/jobs.csv` | The full list, see [data.md](data.md) |
 | `data/stats.json` | Counts used by the README and the badges |
+| `data/history.json` | One snapshot of those counts per day |
+| `feed.xml` | Atom feed of the newest roles |
 | `data/state.json` | Seen ids (hashed), throttled companies, search totals |
 
 ## Safety

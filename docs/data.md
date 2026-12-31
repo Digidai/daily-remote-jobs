@@ -16,7 +16,7 @@ https://raw.githubusercontent.com/Digidai/daily-remote-jobs/main/data/jobs.json
   "schema_version": 1,
   "topic": "Daily Remote Jobs",
   "updated": "2026-12-31",
-  "source": "Metix AI (https://platform.metix.ai)",
+  "source": "Metix AI (https://metix.ai)",
   "count": 1,
   "jobs": [
     {
@@ -59,6 +59,7 @@ Roles are ordered by `added`, then `posted`, newest first.
 ## `data/jobs.csv`
 
 The same roles and fields as a CSV file with a header row. `more_locations` is joined with `; `.
+A last column, `source`, names where the data came from, so the credit travels with the rows.
 Cells that begin with `=`, `+`, `-` or `@` are prefixed with an apostrophe so spreadsheet
 applications treat them as text.
 
@@ -66,6 +67,7 @@ applications treat them as text.
 
 | Field | Meaning |
 | --- | --- |
+| `source` | Where the job data came from |
 | `updated` | Day of the last run |
 | `latest_batch` | Most recent day on which roles were added |
 | `open_roles` | Roles currently listed |
@@ -77,6 +79,53 @@ applications treat them as text.
 
 `market_postings` is the number of postings the source matched for the category in the search
 window. It is an integer, or the string `"100000+"` when the source stops counting.
+
+## `data/history.json`
+
+One snapshot per day, oldest first, added by every daily run. Use it to chart how a category
+grows or shrinks over time.
+
+```json
+{
+  "schema_version": 1,
+  "topic": "Daily Remote Jobs",
+  "source": "Metix AI (https://metix.ai)",
+  "days": [
+    {
+      "date": "2026-12-31",
+      "open_roles": 412,
+      "added": 76,
+      "companies": 318,
+      "countries": 41,
+      "lookback_days": 2,
+      "categories": {
+        "software-engineering": { "open_roles": 48, "added": 7, "market_postings": 217 }
+      }
+    }
+  ]
+}
+```
+
+| Field | Meaning |
+| --- | --- |
+| `date` | Day of the run |
+| `open_roles`, `companies`, `countries` | The list as it stood after the run |
+| `added` | Roles that entered the list on that day |
+| `lookback_days` | Search window that `market_postings` refers to on that day |
+| `categories` | The same counts per category slug, plus `market_postings` |
+
+`market_postings` is the better signal for trends: it counts every posting the source matched,
+while `open_roles` is capped by the quality rules of this list.
+
+## `feed.xml`
+
+An [Atom](https://www.rfc-editor.org/rfc/rfc4287) feed of the 60 roles added most recently, at
+the repository root. Each entry links to the original posting and carries the company,
+location, category and, when stated, the pay.
+
+```text
+https://raw.githubusercontent.com/Digidai/daily-remote-jobs/main/feed.xml
+```
 
 ## `data/state.json`
 
@@ -108,7 +157,7 @@ print(f"{len(with_pay)} of {len(jobs)} roles state their pay")
 
 ## Terms
 
-Use the data for anything you like, and link back to this repository if you publish something
-built on it. Job postings remain the property of the employers and platforms that published them.
+Use the data for anything you like. If you publish something built on it, credit Metix AI as
+the source and link back to this repository. Job postings remain the property of the employers and platforms that published them.
 The files hold only the facts needed to find a posting. Please be considerate: fetch the files at
 most a few times a day.

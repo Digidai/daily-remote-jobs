@@ -2,7 +2,7 @@
 
 Open remote jobs in this category: 38. Newest first. Updated December 31, 2026.
 
-[Back to the full list](../README.md)
+[Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-remote-jobs)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
@@ -44,3 +44,5 @@ Open remote jobs in this category: 38. Newest first. Updated December 31, 2026.
 | [Clinical MTM Pharmacist - Remote, Full-Time](https://www.linkedin.com/jobs/view/clinical-mtm-pharmacist-remote-full-time-at-outcomes%C2%AE-4497098230) | Outcomes® | United States | Full-time | Dec 24 |
 | [Remote Ambulatory Clinical Pharmacist Specialist](https://www.linkedin.com/jobs/view/remote-ambulatory-clinical-pharmacist-specialist-at-shields-health-solutions-4495100829) | Shields Health Solutions | United States | Full-time | Dec 24 |
 | [Medical Auditor (Remote)](https://www.linkedin.com/jobs/view/medical-auditor-remote-at-xpertdox-4503893769) | XpertDox | India | Full-time | Dec 24 |
+
+<sub>Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-remote-jobs), the AI recruiter for interview-ready candidates. Build a list like this one with the [Metix AI API](https://platform.metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-remote-jobs).</sub>

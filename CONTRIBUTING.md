@@ -15,7 +15,7 @@ within a day.
 | `jobboard/`, `tests/` | Yes. This is the engine. |
 | `docs/`, the prose in `README.md` | Yes. |
 | The blocks between `<!-- BEGIN:... -->` and `<!-- END:... -->` in `README.md` | No. |
-| `jobs/`, `data/`, `archive/` | No. |
+| `jobs/`, `data/`, `archive/`, `feed.xml` | No. |
 
 If a listing is wrong, [report it](https://github.com/Digidai/daily-remote-jobs/issues/new?template=report-listing.yml)
 or change the filter that let it in.

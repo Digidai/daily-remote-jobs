@@ -2,7 +2,7 @@
 
 Open remote jobs in this category: 36. Newest first. Updated December 31, 2026.
 
-[Back to the full list](../README.md)
+[Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-remote-jobs)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
@@ -42,3 +42,5 @@ Open remote jobs in this category: 36. Newest first. Updated December 31, 2026.
 | [Remote Care Operations](https://www.linkedin.com/jobs/view/remote-care-operations-at-healthcare-shares-4456865908) | Healthcare Shares | United States | Part-time | Dec 24 |
 | [Salesforce Sales Operations Coordinator REMOTE](https://www.linkedin.com/jobs/view/salesforce-sales-operations-coordinator-remote-at-the-fountain-group-4497065117) | The Fountain Group | San Francisco, California, United States | Contract | Dec 24 |
 | [Operations Coordinator, Timekeeping, Remote](https://www.linkedin.com/jobs/view/operations-coordinator-timekeeping-remote-at-university-of-maryland-medical-system-4505999868) | University of Maryland Medical System | Baltimore, Maryland, United States | Full-time | Dec 24 |
+
+<sub>Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-remote-jobs), the AI recruiter for interview-ready candidates. Build a list like this one with the [Metix AI API](https://platform.metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-remote-jobs).</sub>

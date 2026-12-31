@@ -2,7 +2,7 @@
 
 Open remote jobs in this category: 48. Newest first. Updated December 31, 2026.
 
-[Back to the full list](../README.md)
+[Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-remote-jobs)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
@@ -54,3 +54,5 @@ Open remote jobs in this category: 48. Newest first. Updated December 31, 2026.
 | [Customer Service Executive – Remote](https://www.linkedin.com/jobs/view/customer-service-executive-%E2%80%93-remote-at-pulse-4506123746) | PULSE | Riyadh, Saudi Arabia | Full-time | Dec 24 |
 | [Remote Customer Service Consultant](https://www.linkedin.com/jobs/view/remote-customer-service-consultant-at-pulse-4506123774) | PULSE | Riyadh, Saudi Arabia | Full-time | Dec 24 |
 | [Technical Support Specialist, Trace Elemental Analysis (ICP-MS, ICP-OES, AA) - REMOTE](https://www.linkedin.com/jobs/view/technical-support-specialist-trace-elemental-analysis-icp-ms-icp-oes-aa-remote-at-thermo-fisher-scientific-4504216020) | Thermo Fisher Scientific | Pittsburgh, Pennsylvania, United States | Full-time | Dec 24 |
+
+<sub>Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-remote-jobs), the AI recruiter for interview-ready candidates. Build a list like this one with the [Metix AI API](https://platform.metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-remote-jobs).</sub>

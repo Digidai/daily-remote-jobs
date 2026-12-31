@@ -126,7 +126,13 @@ def cmd_update(args: argparse.Namespace) -> int:
         _say("dry run: nothing was written")
         return 0
     store.save(topic.name, today)
-    render_all(topic, store, today, archive_day=today.isoformat() if report.added else None)
+    render_all(
+        topic,
+        store,
+        today,
+        archive_day=today.isoformat() if report.added else None,
+        record_history=True,
+    )
     return 0
 
 

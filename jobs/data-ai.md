@@ -2,7 +2,7 @@
 
 Open remote jobs in this category: 32. Newest first. Updated December 31, 2026.
 
-[Back to the full list](../README.md)
+[Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-remote-jobs)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
@@ -38,3 +38,5 @@ Open remote jobs in this category: 32. Newest first. Updated December 31, 2026.
 | [Principal Data Scientist - Remote](https://www.linkedin.com/jobs/view/principal-data-scientist-remote-at-optum-4506127883) | Optum | San Diego, California, United States | Full-time | Dec 24 |
 | [Senior Machine Learning Engineer, Ads - Quora (Remote)](https://www.linkedin.com/jobs/view/senior-machine-learning-engineer-ads-quora-remote-at-quora-4466017048) | Quora | Canada <sub>+1 more</sub> | Full-time | Dec 24 |
 | [Data Analyst - Insurance - REMOTE](https://www.linkedin.com/jobs/view/data-analyst-insurance-remote-at-wahve-llc-4494668297) | WAHVE LLC | United States | Full-time | Dec 24 |
+
+<sub>Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-remote-jobs), the AI recruiter for interview-ready candidates. Build a list like this one with the [Metix AI API](https://platform.metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-remote-jobs).</sub>

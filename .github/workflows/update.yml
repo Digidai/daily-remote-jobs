@@ -39,6 +39,11 @@ jobs:
           LOOKBACK_DAYS: ${{ inputs.lookback_days }}
         run: |
           if [ -z "$METIX_KEY" ]; then
+            if [ "$GITHUB_EVENT_NAME" = "schedule" ]; then
+              # A fresh copy of the repository has no key yet. Skip quietly until it does.
+              echo "::warning::Skipped: add a repository secret named METIX_KEY. See docs/configuration.md."
+              exit 0
+            fi
             echo "::error::Add a repository secret named METIX_KEY. See docs/configuration.md."
             exit 1
           fi
@@ -53,7 +58,7 @@ jobs:
           COMMIT_NAME: ${{ vars.COMMIT_NAME || 'github-actions[bot]' }}
           COMMIT_EMAIL: ${{ vars.COMMIT_EMAIL || '41898282+github-actions[bot]@users.noreply.github.com' }}
         run: |
-          git add README.md jobs data archive
+          git add README.md feed.xml jobs data archive
           if git diff --cached --quiet; then
             echo "Nothing changed today."
             exit 0

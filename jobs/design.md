@@ -2,7 +2,7 @@
 
 Open remote jobs in this category: 23. Newest first. Updated December 31, 2026.
 
-[Back to the full list](../README.md)
+[Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-remote-jobs)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
@@ -29,3 +29,5 @@ Open remote jobs in this category: 23. Newest first. Updated December 31, 2026.
 | [Creative Designer (Remote)](https://www.linkedin.com/jobs/view/creative-designer-remote-at-recruiterforge-4504955514)<br><sub>$80k-$150k/yr</sub> | RecruiterForge | United States | Full-time | Dec 24 |
 | [Remote Mechanical Designer](https://www.linkedin.com/jobs/view/remote-mechanical-designer-at-sterling-engineering-4502735807)<br><sub>$35-$50/hr</sub> | Sterling Engineering | United States | Full-time | Dec 24 |
 | [Sr Graphic Designer (Canada, Remote)](https://www.linkedin.com/jobs/view/sr-graphic-designer-canada-remote-at-team-91-4504947855) | Team-91 | India | Full-time | Dec 24 |
+
+<sub>Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-remote-jobs), the AI recruiter for interview-ready candidates. Build a list like this one with the [Metix AI API](https://platform.metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-remote-jobs).</sub>

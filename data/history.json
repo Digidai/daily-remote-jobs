@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "topic": "Daily Remote Jobs",
+  "source": "Metix AI (https://metix.ai)",
+  "days": [
+    {
+      "date": "2026-12-31",
+      "open_roles": 456,
+      "added": 456,
+      "companies": 338,
+      "countries": 45,
+      "lookback_days": 2,
+      "categories": {
+        "data-ai": {
+          "open_roles": 32,
+          "added": 32,
+          "market_postings": 176
+        },
+        "software-engineering": {
+          "open_roles": 50,
+          "added": 50,
+          "market_postings": 217
+        },
+        "design": {
+          "open_roles": 23,
+          "added": 23,
+          "market_postings": 9
+        },
+        "product-project": {
+          "open_roles": 40,
+          "added": 40,
+          "market_postings": 29
+        },
+        "marketing-content": {
+          "open_roles": 35,
+          "added": 35,
+          "market_postings": 38
+        },
+        "sales": {
+          "open_roles": 44,
+          "added": 44,
+          "market_postings": 221
+        },
+        "customer-support": {
+          "open_roles": 48,
+          "added": 48,
+          "market_postings": 49
+        },
+        "finance-accounting": {
+          "open_roles": 42,
+          "added": 42,
+          "market_postings": 52
+        },
+        "people-recruiting": {
+          "open_roles": 50,
+          "added": 50,
+          "market_postings": 50
+        },
+        "operations-admin": {
+          "open_roles": 36,
+          "added": 36,
+          "market_postings": 71
+        },
+        "healthcare": {
+          "open_roles": 38,
+          "added": 38,
+          "market_postings": 94
+        },
+        "legal-compliance": {
+          "open_roles": 18,
+          "added": 18,
+          "market_postings": 52
+        }
+      }
+    }
+  ]
+}

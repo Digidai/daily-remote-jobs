@@ -14,11 +14,12 @@ from pathlib import Path
 from typing import Any
 
 from .model import Job
+from .source import LABEL as SOURCE_LABEL
 
 SCHEMA_VERSION = 1
 
 
-def _read(path: Path) -> dict[str, Any]:
+def read_json(path: Path) -> dict[str, Any]:
     try:
         data = json.loads(path.read_text(encoding="utf-8"))
     except FileNotFoundError:
@@ -59,9 +60,9 @@ class Store:
     @classmethod
     def load(cls, root: str | Path) -> Store:
         store = cls(root=Path(root))
-        payload = _read(store.jobs_path)
+        payload = read_json(store.jobs_path)
         store.jobs = [Job.from_dict(j) for j in payload.get("jobs", []) if isinstance(j, dict)]
-        state = _read(store.state_path)
+        state = read_json(store.state_path)
         store.seen = _dates(state.get("seen"))
         store.throttled = _dates(state.get("throttled"))
         store.market = dict(state.get("market") or {})
@@ -100,7 +101,7 @@ class Store:
                 "schema_version": SCHEMA_VERSION,
                 "topic": topic_name,
                 "updated": today.isoformat(),
-                "source": "Metix AI (https://platform.metix.ai)",
+                "source": SOURCE_LABEL,
                 "count": len(self.jobs),
                 "jobs": [j.to_dict() for j in self.jobs],
             },

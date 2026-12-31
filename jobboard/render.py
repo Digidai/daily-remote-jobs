@@ -9,9 +9,11 @@ from collections import Counter
 from datetime import date
 from typing import Any
 
+from . import source
 from .config import Topic
+from .feed import render_feed
 from .model import Job
-from .store import Store, write_json
+from .store import SCHEMA_VERSION, Store, read_json, write_json
 
 _ESCAPE = re.compile(r"([\\`*_\[\]|~])")
 _MARKER = "<!-- {edge}:{name} -->"
@@ -29,7 +31,10 @@ CSV_FIELDS = (
     "posted",
     "added",
     "url",
+    "source",
 )
+# Enough for three years of daily runs.
+HISTORY_LIMIT = 1100
 
 
 class RenderError(RuntimeError):
@@ -118,6 +123,7 @@ def build_stats(topic: Topic, store: Store, today: date) -> dict[str, Any]:
     new_per_category = Counter(j.category for j in store.jobs if j.added == latest)
     return {
         "topic": topic.name,
+        "source": source.LABEL,
         "updated": today.isoformat(),
         "latest_batch": latest,
         "open_roles": len(store.jobs),
@@ -186,12 +192,12 @@ def render_category_page(topic: Topic, category_name: str, jobs: list[Job], toda
         f"Open {topic.noun} in this category: {len(jobs):,}. Newest first. "
         f"Updated {long_date(today.isoformat())}.",
         "",
-        "[Back to the full list](../README.md)",
+        f"[Back to the full list](../README.md) · {source.credit(topic, 'category')}",
         "",
         "",
     ]
     body = job_table(jobs) if jobs else "_Nothing is listed in this category right now._"
-    return "\n".join(head) + body + "\n"
+    return "\n".join(head) + body + f"\n\n{source.footer(topic, 'category')}\n"
 
 
 def render_archive_page(topic: Topic, day: str, jobs: list[Job]) -> str:
@@ -201,12 +207,13 @@ def render_archive_page(topic: Topic, day: str, jobs: list[Job]) -> str:
         "",
         f"{roles(len(jobs))} added on this day. Some may have closed since.",
         "",
-        "[Back to the current list](../../README.md)",
+        f"[Back to the current list](../../README.md) · {source.credit(topic, 'archive')}",
     ]
     for category in topic.categories:
         group = _ordered([j for j in jobs if j.category == category.slug])
         if group:
             lines += ["", f"## {names[category.slug]}", "", job_table(group)]
+    lines += ["", source.footer(topic, "archive")]
     return "\n".join(lines) + "\n"
 
 
@@ -217,6 +224,7 @@ def render_csv(jobs: list[Job]) -> str:
     for job in jobs:
         row = job.to_dict()
         row["more_locations"] = "; ".join(job.more_locations)
+        row["source"] = source.NAME
         # A leading =, +, - or @ would be run as a formula by spreadsheet apps.
         for key, value in row.items():
             if isinstance(value, str) and value[:1] in ("=", "+", "-", "@"):
@@ -225,8 +233,52 @@ def render_csv(jobs: list[Job]) -> str:
     return buffer.getvalue()
 
 
-def render_all(topic: Topic, store: Store, today: date, *, archive_day: str | None = None) -> None:
-    """Rewrite every generated file under the repository root."""
+def build_snapshot(stats: dict[str, Any], store: Store, day: str) -> dict[str, Any]:
+    """One day of counts for ``data/history.json``."""
+    added = Counter(j.category for j in store.jobs if j.added == day)
+    return {
+        "date": day,
+        "open_roles": stats["open_roles"],
+        "added": sum(added.values()),
+        "companies": stats["companies"],
+        "countries": stats["countries"],
+        "lookback_days": stats["lookback_days"],
+        "categories": {
+            item["slug"]: {
+                "open_roles": item["open_roles"],
+                "added": added[item["slug"]],
+                "market_postings": item["market_postings"],
+            }
+            for item in stats["categories"]
+        },
+    }
+
+
+def merge_history(days: Any, snapshot: dict[str, Any], limit: int = HISTORY_LIMIT) -> list[Any]:
+    """Add a snapshot to the history, replacing an earlier one for the same day."""
+    kept = [
+        d
+        for d in (days if isinstance(days, list) else [])
+        if isinstance(d, dict) and isinstance(d.get("date"), str) and d["date"] != snapshot["date"]
+    ]
+    kept.append(snapshot)
+    kept.sort(key=lambda d: d["date"])
+    return kept[-limit:]
+
+
+def render_all(
+    topic: Topic,
+    store: Store,
+    today: date,
+    *,
+    archive_day: str | None = None,
+    record_history: bool = False,
+) -> None:
+    """Rewrite every generated file under the repository root.
+
+    ``record_history`` adds today's counts to ``data/history.json``. Only a real
+    update should set it, so that re-rendering old data never rewrites the record.
+    """
     root = store.root
     store.sort()
     stats = build_stats(topic, store, today)
@@ -256,5 +308,20 @@ def render_all(topic: Topic, store: Store, today: date, *, archive_day: str | No
             target.parent.mkdir(parents=True, exist_ok=True)
             target.write_text(render_archive_page(topic, archive_day, added), encoding="utf-8")
 
+    (root / "data").mkdir(exist_ok=True)
     (root / "data" / "jobs.csv").write_text(render_csv(store.jobs), encoding="utf-8")
     write_json(root / "data" / "stats.json", stats)
+    (root / "feed.xml").write_text(render_feed(topic, store.jobs, today), encoding="utf-8")
+
+    if record_history:
+        history_path = root / "data" / "history.json"
+        snapshot = build_snapshot(stats, store, today.isoformat())
+        write_json(
+            history_path,
+            {
+                "schema_version": SCHEMA_VERSION,
+                "topic": topic.name,
+                "source": source.LABEL,
+                "days": merge_history(read_json(history_path).get("days"), snapshot),
+            },
+        )

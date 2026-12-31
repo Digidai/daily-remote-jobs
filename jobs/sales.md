@@ -2,7 +2,7 @@
 
 Open remote jobs in this category: 44. Newest first. Updated December 31, 2026.
 
-[Back to the full list](../README.md)
+[Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-remote-jobs)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
@@ -50,3 +50,5 @@ Open remote jobs in this category: 44. Newest first. Updated December 31, 2026.
 | [Account Manager (Remote)](https://www.linkedin.com/jobs/view/account-manager-remote-at-opentable-4495134367) | OpenTable | Mexico City, Mexico | Full-time | Dec 24 |
 | [Employer Account Executive - Remote](https://www.linkedin.com/jobs/view/employer-account-executive-remote-at-prime-therapeutics-4497238316) | Prime Therapeutics | Minneapolis, Minnesota, United States | Full-time | Dec 24 |
 | [Strategic Account Executive (Remote)](https://www.linkedin.com/jobs/view/strategic-account-executive-remote-at-vendavo-4497270914) | Vendavo | Atlanta, Georgia, United States | Full-time | Dec 24 |
+
+<sub>Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-remote-jobs), the AI recruiter for interview-ready candidates. Build a list like this one with the [Metix AI API](https://platform.metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-remote-jobs).</sub>

@@ -9,9 +9,12 @@ from pathlib import Path
 from jobboard.model import Job
 from jobboard.render import (
     RenderError,
+    build_snapshot,
+    build_stats,
     count,
     escape,
     job_row,
+    merge_history,
     render_all,
     render_csv,
     replace_block,
@@ -180,3 +183,83 @@ class RenderAllTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class SourceCreditTest(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.tmp.cleanup)
+        self.root = Path(self.tmp.name)
+        (self.root / "README.md").write_text(README, encoding="utf-8")
+        self.topic = make_topic()
+        self.store = Store(root=self.root)
+        self.store.jobs = [
+            job("a1", "Remote Engineer", "engineering"),
+            job("b2", "Remote Designer", "design", posted="2026-03-08", added="2026-03-09"),
+        ]
+
+    def test_category_and_archive_pages_credit_the_source_with_campaign_tags(self):
+        render_all(self.topic, self.store, TODAY, archive_day="2026-03-10")
+        tags = "utm_source=github&utm_medium={}&utm_campaign=test-jobs"
+        page = (self.root / "jobs" / "engineering.md").read_text(encoding="utf-8")
+        self.assertIn(f"[Metix AI](https://metix.ai/?{tags.format('category')})", page)
+        self.assertIn(f"https://platform.metix.ai/?{tags.format('category')}", page)
+        self.assertTrue(page.rstrip().endswith("</sub>"))
+        archive = (self.root / "archive" / "2026" / "2026-03-10.md").read_text(encoding="utf-8")
+        self.assertIn(f"[Metix AI](https://metix.ai/?{tags.format('archive')})", archive)
+
+    def test_csv_and_stats_name_the_source(self):
+        render_all(self.topic, self.store, TODAY)
+        rows = list(csv.DictReader(io.StringIO(render_csv(self.store.jobs))))
+        self.assertEqual({row["source"] for row in rows}, {"Metix AI"})
+        stats = json.loads((self.root / "data" / "stats.json").read_text(encoding="utf-8"))
+        self.assertEqual(stats["source"], "Metix AI (https://metix.ai)")
+
+
+class HistoryTest(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.tmp.cleanup)
+        self.root = Path(self.tmp.name)
+        (self.root / "README.md").write_text(README, encoding="utf-8")
+        self.topic = make_topic()
+        self.store = Store(root=self.root)
+        self.store.market = {"engineering": 120, "design": "100000+"}
+        self.store.jobs = [
+            job("a1", "Remote Engineer", "engineering"),
+            job("b2", "Remote Designer", "design", posted="2026-03-08", added="2026-03-09"),
+        ]
+
+    def history(self):
+        return json.loads((self.root / "data" / "history.json").read_text(encoding="utf-8"))
+
+    def test_plain_render_does_not_touch_history(self):
+        render_all(self.topic, self.store, TODAY)
+        self.assertFalse((self.root / "data" / "history.json").exists())
+
+    def test_update_records_one_snapshot_per_day(self):
+        render_all(self.topic, self.store, TODAY, record_history=True)
+        render_all(self.topic, self.store, TODAY, record_history=True)
+        days = self.history()["days"]
+        self.assertEqual([d["date"] for d in days], ["2026-03-10"])
+        day = days[0]
+        self.assertEqual((day["open_roles"], day["added"]), (2, 1))
+        self.assertEqual(
+            day["categories"]["engineering"],
+            {"open_roles": 1, "added": 1, "market_postings": 120},
+        )
+        self.assertEqual(day["categories"]["design"]["added"], 0)
+        self.assertEqual(day["categories"]["design"]["market_postings"], "100000+")
+
+    def test_days_accumulate_in_order(self):
+        render_all(self.topic, self.store, TODAY, record_history=True)
+        render_all(self.topic, self.store, date(2026, 3, 11), record_history=True)
+        self.assertEqual([d["date"] for d in self.history()["days"]], ["2026-03-10", "2026-03-11"])
+
+    def test_merge_drops_bad_entries_and_keeps_the_newest(self):
+        stats = build_stats(self.topic, self.store, TODAY)
+        snapshot = build_snapshot(stats, self.store, "2026-03-10")
+        old = [{"date": f"2026-02-{d:02d}"} for d in range(1, 6)] + ["junk", {"no": "date"}]
+        merged = merge_history(old, snapshot, limit=3)
+        self.assertEqual([d["date"] for d in merged], ["2026-02-04", "2026-02-05", "2026-03-10"])
+        self.assertEqual(merge_history("corrupt", snapshot), [snapshot])

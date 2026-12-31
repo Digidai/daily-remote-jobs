@@ -2,7 +2,7 @@
 
 Open remote jobs in this category: 35. Newest first. Updated December 31, 2026.
 
-[Back to the full list](../README.md)
+[Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-remote-jobs)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
@@ -41,3 +41,5 @@ Open remote jobs in this category: 35. Newest first. Updated December 31, 2026.
 | [Vice President of SEO &amp; Content (Remote US)](https://www.linkedin.com/jobs/view/vice-president-of-seo-content-remote-us-at-directive-4506113323) | Directive | Philadelphia, Pennsylvania, United States <sub>+5 more</sub> | Full-time | Dec 24 |
 | [Remote Social Media Coordinator](https://www.linkedin.com/jobs/view/remote-social-media-coordinator-at-hce-human-capital-empowerment-4505962477) | HCE - Human Capital Empowerment | Charlotte, North Carolina, United States | Full-time | Dec 24 |
 | [Senior Loyalty Copywriter (REMOTE)](https://www.linkedin.com/jobs/view/senior-loyalty-copywriter-remote-at-thinkink-4506155459) | THINKINK | Canada <sub>+1 more</sub> | Full-time | Dec 24 |
+
+<sub>Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-remote-jobs), the AI recruiter for interview-ready candidates. Build a list like this one with the [Metix AI API](https://platform.metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-remote-jobs).</sub>

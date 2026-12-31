@@ -2,7 +2,7 @@
 
 Open remote jobs in this category: 42. Newest first. Updated December 31, 2026.
 
-[Back to the full list](../README.md)
+[Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-remote-jobs)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
@@ -48,3 +48,5 @@ Open remote jobs in this category: 42. Newest first. Updated December 31, 2026.
 | [Senior Accountant - Remote Opportunity](https://www.linkedin.com/jobs/view/senior-accountant-remote-opportunity-at-sga-dental-partners-4496683178) | SGA Dental Partners | Richmond Hill, Georgia, United States | Full-time | Dec 24 |
 | [Part-Time Fractional Controller, Remote](https://www.linkedin.com/jobs/view/part-time-fractional-controller-remote-at-transpacific-holdings-4504951520) | TransPacific Holdings | United States | Full-time | Dec 24 |
 | [Insurance Agency Bookkeeper - REMOTE](https://www.linkedin.com/jobs/view/insurance-agency-bookkeeper-remote-at-wahve-llc-4494655223) | WAHVE LLC | United States | Full-time | Dec 24 |
+
+<sub>Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-remote-jobs), the AI recruiter for interview-ready candidates. Build a list like this one with the [Metix AI API](https://platform.metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-remote-jobs).</sub>
