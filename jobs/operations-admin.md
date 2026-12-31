@@ -1,6 +1,6 @@
 # Operations and Administration
 
-Open remote jobs in this category: 30. Newest first. Updated December 31, 2026.
+Open remote jobs in this category: 36. Newest first. Updated December 31, 2026.
 
 [Back to the full list](../README.md)
 
@@ -9,14 +9,20 @@ Open remote jobs in this category: 30. Newest first. Updated December 31, 2026.
 | [Payor Change Coordinator- Remote](https://www.linkedin.com/jobs/view/payor-change-coordinator-remote-at-apria-4500091726) | Apria | United States | Full-time | Dec 30 |
 | [Executive Administrative Assistant (100% Remote)](https://www.linkedin.com/jobs/view/executive-administrative-assistant-100%25-remote-at-boldly-premium-executive-assistants-4507074128) | Boldly Premium Executive Assistants | United States | Part-time | Dec 30 |
 | [Executive Administrative Assistant (100% Remote, Part-time or Full-time)](https://www.linkedin.com/jobs/view/executive-administrative-assistant-100%25-remote-part-time-or-full-time-at-boldly-premium-executive-assistants-4507078056) | Boldly Premium Executive Assistants | United States | Full-time | Dec 30 |
+| [Executive Assistant (100% Remote, Part-time or Full-time)](https://www.linkedin.com/jobs/view/executive-assistant-100%25-remote-part-time-or-full-time-at-boldly-premium-executive-assistants-4507503135) | Boldly Premium Executive Assistants | Pennsylvania, United States | Part-time | Dec 30 |
 | [Executive Assistant (100% Remote, Venture Capital Firm)](https://www.linkedin.com/jobs/view/executive-assistant-100%25-remote-venture-capital-firm-at-boldly-premium-executive-assistants-4507076098) | Boldly Premium Executive Assistants | Florida, United States <sub>+1 more</sub> | Full-time | Dec 30 |
 | [Remote Scheduling Coordinator](https://www.linkedin.com/jobs/view/remote-scheduling-coordinator-at-careerscape-4499959603)<br><sub>$48k-$64k/yr</sub> | Careerscape | United States | Full-time | Dec 30 |
 | [Benefits Administration Coordinator (Remote)](https://www.linkedin.com/jobs/view/benefits-administration-coordinator-remote-at-gallagher-4499297957)<br><sub>$39k-$76k/yr</sub> | Gallagher | Las Vegas, Nevada, United States | Full-time | Dec 30 |
 | [Administrative Records Specialist \| Remote](https://www.linkedin.com/jobs/view/administrative-records-specialist-remote-at-skypark-solutions-4507353243) | Skypark Solutions | Abu Dhabi, United Arab Emirates | Full-time | Dec 30 |
+| [Manager, Operations - Remote - Nationwide](https://www.linkedin.com/jobs/view/manager-operations-remote-nationwide-at-vituity-4490854317)<br><sub>$91.1k-$113.9k/yr</sub> | Vituity | United States | Full-time | Dec 30 |
 | [Remote Virtual Executive Assistant](https://www.linkedin.com/jobs/view/remote-virtual-executive-assistant-at-zirtual-4499165780)<br><sub>CA$500-CA$3,500/mo</sub> | Zirtual | Edmonton, Alberta, Canada | Contract | Dec 30 |
+| [Workforce Operations Manager - Remote](https://www.linkedin.com/jobs/view/workforce-operations-manager-remote-at-abound-health-4505960149) | Abound Health | United States | Full-time | Dec 29 |
+| [Sales Operations Analyst (Remote)](https://www.linkedin.com/jobs/view/sales-operations-analyst-remote-at-access-information-management-4505996920) | Access \| Information Management | Peabody, Massachusetts, United States | Full-time | Dec 29 |
 | [Virtual Data Entry Assistant (Fully Remote)](https://www.linkedin.com/jobs/view/virtual-data-entry-assistant-fully-remote-at-areas-4507059144)<br><sub>$21-$25/hr</sub> | AREAS | United States | Full-time | Dec 29 |
+| [Legal Operations Specialist (Remote)](https://www.linkedin.com/jobs/view/legal-operations-specialist-remote-at-axiom-4486295020) | Axiom | United States <sub>+1 more</sub> | Full-time | Dec 29 |
 | [Remote Office Manager](https://www.linkedin.com/jobs/view/remote-office-manager-at-cherry-assistant-4505592973) | Cherry Assistant | South Africa | Full-time | Dec 29 |
 | [Virtual Data Entry Assistant (Fully Remote)](https://www.linkedin.com/jobs/view/virtual-data-entry-assistant-fully-remote-at-die-unternehmensgef%C3%A4hrten-gmbh-4507059146)<br><sub>$20-$25/hr</sub> | Die Unternehmensgefährten GmbH | United States | Full-time | Dec 29 |
+| [Patient Booking Coordinator (Remote)](https://www.linkedin.com/jobs/view/patient-booking-coordinator-remote-at-magmas-4507026021) | MAGMAS | London, England, United Kingdom | Full-time | Dec 29 |
 | [Remote Claims Coordinator](https://www.linkedin.com/jobs/view/remote-claims-coordinator-at-teksystems-4499476283)<br><sub>$19-$21/hr</sub> | TEKsystems | Grand Rapids, Michigan, United States | Contract | Dec 29 |
 | [Bilingual Virtual Executive Assistant (Remote)](https://www.linkedin.com/jobs/view/bilingual-virtual-executive-assistant-remote-at-viva-talent-4506825035) | Viva Talent | Costa Rica <sub>+5 more</sub> | Full-time | Dec 29 |
 | [Virtual Executive Assistant (Remote)](https://www.linkedin.com/jobs/view/virtual-executive-assistant-remote-at-viva-talent-4506820375) | Viva Talent | Colombia <sub>+2 more</sub> | Full-time | Dec 29 |

@@ -1,16 +1,25 @@
 # Marketing and Content
 
-Open remote jobs in this category: 26. Newest first. Updated December 31, 2026.
+Open remote jobs in this category: 35. Newest first. Updated December 31, 2026.
 
 [Back to the full list](../README.md)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Bid Writer - French speaking - Home Working/Remote](https://www.linkedin.com/jobs/view/bid-writer-french-speaking-home-working-remote-at-enterprise-mobility-4491147822) | Enterprise Mobility | United Kingdom | Full-time | Dec 30 |
 | [Semiconductor Industry Expert, Marketing &amp; Strategic Communications Consultancy ( REMOTE )](https://www.linkedin.com/jobs/view/semiconductor-industry-expert-marketing-strategic-communications-consultancy-remote-at-genesis-partners-4500906725) | Genesis Partners | Singapore | Full-time | Dec 30 |
+| [Content Strategist - IntelliScript (Remote)](https://www.linkedin.com/jobs/view/content-strategist-intelliscript-remote-at-milliman-intelliscript-4497466578) | Milliman IntelliScript | Chicago, Illinois, United States | Full-time | Dec 30 |
+| [Marketing Manager / Contract / Remote](https://www.linkedin.com/jobs/view/marketing-manager-contract-remote-at-motion-recruitment-4499454691)<br><sub>$46-$53/hr</sub> | Motion Recruitment | Arlington, Virginia, United States | Contract | Dec 30 |
 | [Senior Content Marketing Manager, Technical Content (Remote)](https://www.linkedin.com/jobs/view/senior-content-marketing-manager-technical-content-remote-at-myriad360-4507310049) | Myriad360 | New York, United States | Full-time | Dec 30 |
 | [Social Media Manager (Remote)](https://www.linkedin.com/jobs/view/social-media-manager-remote-at-rectorseal-4499033079) | RectorSeal | Houston, Texas, United States | Full-time | Dec 30 |
+| [Post-Production Editor (Remote \| $21–$45/hr)](https://www.linkedin.com/jobs/view/post-production-editor-remote-%2421%E2%80%93%2445-hr-at-synthires-4502893290)<br><sub>$20-$40/hr</sub> | Synthires | United States | Contract | Dec 30 |
+| [German Audio Transcript Editor (AI Training) – Remote](https://www.linkedin.com/jobs/view/german-audio-transcript-editor-ai-training-%E2%80%93-remote-at-alignerr-4507007079)<br><sub>$10-$35/hr</sub> | Alignerr | New York, United States | Contract | Dec 29 |
+| [Hindi Audio Transcript Editor (Remote Contract)](https://www.linkedin.com/jobs/view/hindi-audio-transcript-editor-remote-contract-at-alignerr-4507005139)<br><sub>$10-$35/hr</sub> | Alignerr | London, England, United Kingdom | Contract | Dec 29 |
+| [Revenue Marketing Manager (Remote)](https://www.linkedin.com/jobs/view/revenue-marketing-manager-remote-at-businessolver-4499458874) | Businessolver | United States | Full-time | Dec 29 |
+| [Marketing Director (Remote Canada)](https://www.linkedin.com/jobs/view/marketing-director-remote-canada-at-fundthrough-4505804792) | FundThrough | Toronto, Ontario, Canada | Full-time | Dec 29 |
 | [Digital Marketing SEO Specialist (Remote Opportunity)](https://www.linkedin.com/jobs/view/digital-marketing-seo-specialist-remote-opportunity-at-navokaar-4507064019) | Navokaar | United States | Full-time | Dec 29 |
 | [Communications/Marketing &amp; Design Expert \| $240-$280/hr Remote](https://www.linkedin.com/jobs/view/communications-marketing-design-expert-%24240-%24280-hr-remote-at-remotefolio-4498308797) | Remotefolio | Germany <sub>+2 more</sub> | Contract | Dec 29 |
+| [Senior Medical Writer - Remote- FSP Team](https://www.linkedin.com/jobs/view/senior-medical-writer-remote-fsp-team-at-syneos-health-4497718770) | Syneos Health | Barcelona, Catalonia, Spain | Full-time | Dec 29 |
 | [Senior Proposal Writer - Remote](https://www.linkedin.com/jobs/view/senior-proposal-writer-remote-at-unitedhealthcare-4506884048) | UnitedHealthcare | Minnetonka, Minnesota, United States | Full-time | Dec 29 |
 | [Remote Content Marketing Strategist (Canada)](https://www.linkedin.com/jobs/view/remote-content-marketing-strategist-canada-at-brafton-inc-4506802773)<br><sub>CA$80k-CA$95k/yr</sub> | Brafton Inc. | Toronto, Ontario, Canada | Full-time | Dec 28 |
 | [Remote Marketing Copywriter - Project-Based](https://www.linkedin.com/jobs/view/remote-marketing-copywriter-project-based-at-creative-circle-4480678938)<br><sub>$35-$45/hr</sub> | Creative Circle | United States | Contract | Dec 27 |

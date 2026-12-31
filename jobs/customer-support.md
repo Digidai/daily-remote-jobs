@@ -1,23 +1,32 @@
 # Customer Support and Success
 
-Open remote jobs in this category: 39. Newest first. Updated December 31, 2026.
+Open remote jobs in this category: 48. Newest first. Updated December 31, 2026.
 
 [Back to the full list](../README.md)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Bilingual Specialist, Operations Support (Remote)](https://www.linkedin.com/jobs/view/bilingual-specialist-operations-support-remote-at-concentrix-4491110484) | Concentrix | Ontario, Canada | Full-time | Dec 30 |
 | [Customer Support Coordinator \| Remote](https://www.linkedin.com/jobs/view/customer-support-coordinator-remote-at-dream-career-network-4507340125)<br><sub>$45k-$75k/yr</sub> | Dream Career Network | Morgantown, West Virginia, United States | Full-time | Dec 30 |
 | [Remote \| Customer Support \| Cruise Specialist](https://www.linkedin.com/jobs/view/remote-customer-support-cruise-specialist-at-dream-career-network-4507339093)<br><sub>$45k-$65k/yr</sub> | Dream Career Network | Jacksonville, Florida, United States | Full-time | Dec 30 |
 | [Remote \| Travel Support Specialist](https://www.linkedin.com/jobs/view/remote-travel-support-specialist-at-dream-career-network-4507341368)<br><sub>$35k-$65k/yr</sub> | Dream Career Network | Seattle, Washington, United States | Full-time | Dec 30 |
 | [Travel Support Specialist \| Remote](https://www.linkedin.com/jobs/view/travel-support-specialist-remote-at-dream-career-network-4507345273)<br><sub>$35k-$65k/yr</sub> | Dream Career Network | Seattle, Washington, United States | Full-time | Dec 30 |
 | [Claims Support Specialist \| Remote](https://www.linkedin.com/jobs/view/claims-support-specialist-remote-at-edge-executive-assistants-4496209223) | Edge Executive Assistants | Honduras | Full-time | Dec 30 |
+| [NetCredit Customer Service Representative (Remote)](https://www.linkedin.com/jobs/view/netcredit-customer-service-representative-remote-at-enova-international-4507500257) | Enova International | Chicago, Illinois, United States | Full-time | Dec 30 |
 | [Technical Support Engineer - Remote APAC](https://www.linkedin.com/jobs/view/technical-support-engineer-remote-apac-at-factory-4475077551) | Factory | Sydney, New South Wales, Australia | Full-time | Dec 30 |
+| [Remote Customer Service Sales Representative](https://www.linkedin.com/jobs/view/remote-customer-service-sales-representative-at-powerhouse-financial-group-4496218312)<br><sub>$75k-$250k/yr</sub> | Powerhouse Financial Group | Columbus, Ohio, United States | Full-time | Dec 30 |
 | [HVAC Technical Support Specialist (Remote)](https://www.linkedin.com/jobs/view/hvac-technical-support-specialist-remote-at-rectorseal-4498497837) | RectorSeal | United States | Full-time | Dec 30 |
 | [Customer Support \| Remote](https://www.linkedin.com/jobs/view/customer-support-remote-at-skypark-solutions-4507354181) | Skypark Solutions | Düsseldorf, North Rhine-Westphalia, Germany | Full-time | Dec 30 |
 | [Customer Service Representative (Remote)](https://www.linkedin.com/jobs/view/customer-service-representative-remote-at-globe-life-4506825489) | Globe Life | Dallas, Texas, United States | Full-time | Dec 29 |
+| [Support Specialist (Tier 1) - Remote](https://www.linkedin.com/jobs/view/support-specialist-tier-1-remote-at-hipo-ro-4506851261) | Hipo.ro | Ilfov, Romania | Full-time | Dec 29 |
 | [Remote Customer Support &amp; Sales Representative](https://www.linkedin.com/jobs/view/remote-customer-support-sales-representative-at-ian-graham-agency-llc-4507044058)<br><sub>$60k-$300k/yr</sub> | Ian Graham Agency, LLC | United States | Full-time | Dec 29 |
+| [Remote Licensed Customer Service Representative](https://www.linkedin.com/jobs/view/remote-licensed-customer-service-representative-at-liberty-mutual-insurance-4499481035)<br><sub>$42k-$76k/yr</sub> | Liberty Mutual Insurance | United States | Full-time | Dec 29 |
+| [Customer Service Representative - Remote, OK](https://www.linkedin.com/jobs/view/customer-service-representative-remote-ok-at-modivcare-4499477067) | Modivcare | Oklahoma, United States | Full-time | Dec 29 |
+| [Senior Customer Success Manager - French speaking (Remote)](https://www.linkedin.com/jobs/view/senior-customer-success-manager-french-speaking-remote-at-n8n-4505005548) | n8n | Norway | Full-time | Dec 29 |
 | [Customer Success Manager - Remote, Poland](https://www.linkedin.com/jobs/view/customer-success-manager-remote-poland-at-okendo-4506891104) | Okendo | Poland | Full-time | Dec 29 |
 | [Customer Success Manager - Remote, Portugal](https://www.linkedin.com/jobs/view/customer-success-manager-remote-portugal-at-okendo-4506886299) | Okendo | Portugal | Full-time | Dec 29 |
+| [Czech Customer Service – Remote Portugal](https://www.linkedin.com/jobs/view/czech-customer-service-%E2%80%93-remote-portugal-at-quantivos-4505800299)<br><sub>€920/mo</sub> | Quantivos | Lisbon, Portugal | Full-time | Dec 29 |
+| [Consumer Tech Support Specialist - Remote](https://www.linkedin.com/jobs/view/consumer-tech-support-specialist-remote-at-resound-4506884251) | ReSound | Shakopee, Minnesota, United States | Full-time | Dec 29 |
 | [(Fluent English) Technical Customer Support Consultant (remote, global)](https://www.linkedin.com/jobs/view/fluent-english-technical-customer-support-consultant-remote-global-at-supportyourapp-4507030153) | SupportYourApp | Johannesburg, Gauteng, South Africa | Contract | Dec 29 |
 | [Remote Customer Service - Insurance](https://www.linkedin.com/jobs/view/remote-customer-service-insurance-at-afni-inc-4491266812) | Afni, Inc. | Phoenix, Arizona, United States <sub>+5 more</sub> | Full-time | Dec 28 |
 | [Customer Success Associate \| REMOTE](https://www.linkedin.com/jobs/view/customer-success-associate-remote-at-trutrip-4504968240) | TruTrip | Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia | Full-time | Dec 28 |

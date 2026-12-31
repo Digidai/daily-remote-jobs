@@ -1,15 +1,22 @@
 # Legal and Compliance
 
-Open remote jobs in this category: 11. Newest first. Updated December 31, 2026.
+Open remote jobs in this category: 18. Newest first. Updated December 31, 2026.
 
 [Back to the full list](../README.md)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Regulatory Compliance Specialist- Remote](https://www.linkedin.com/jobs/view/regulatory-compliance-specialist-remote-at-emd-electronics-4498493697) | EMD Electronics | Branchburg, New Jersey, United States | Full-time | Dec 30 |
+| [Associate Attorney - Remote](https://www.linkedin.com/jobs/view/associate-attorney-remote-at-pinnacleconnect-llc-4441526648)<br><sub>$140k-$215k/yr</sub> | PinnacleConnect LLC | Nassau County, New York, United States | Full-time | Dec 30 |
+| [Litigation Attorney - Remote! - California](https://www.linkedin.com/jobs/view/litigation-attorney-remote%21-california-at-pinnacleconnect-llc-4428952798)<br><sub>$130k-$200k/yr</sub> | PinnacleConnect LLC | California, United States | Full-time | Dec 30 |
+| [Remote: Litigation Attorney](https://www.linkedin.com/jobs/view/remote-litigation-attorney-at-robert-half-4497522937)<br><sub>$75-$100/hr</sub> | Robert Half | California, United States | Full-time | Dec 30 |
 | [Corporate Legal Counsel (Remote \| $400K–$800K/year)](https://www.linkedin.com/jobs/view/corporate-legal-counsel-remote-%24400k%E2%80%93%24800k-year-at-synthires-4502879887)<br><sub>$400k-$800k/yr</sub> | Synthires | United States | Full-time | Dec 30 |
 | [Legal Counsel (Teradyne Robotics, NY Remote)](https://www.linkedin.com/jobs/view/legal-counsel-teradyne-robotics-ny-remote-at-universal-robots-4497461009) | Universal Robots | Albany, New York, United States | Full-time | Dec 30 |
+| [Family Law Attorney - Remote](https://www.linkedin.com/jobs/view/family-law-attorney-remote-at-ascendion-4505599089)<br><sub>$150k-$200k/yr</sub> | Ascendion | Chicago, Illinois, United States | Full-time | Dec 29 |
 | [Litigation Paralegal (Remote)](https://www.linkedin.com/jobs/view/litigation-paralegal-remote-at-axiom-4500729637) | Axiom | New York, United States | Full-time | Dec 29 |
 | [Paralegal (Remote)](https://www.linkedin.com/jobs/view/paralegal-remote-at-first-american-4506890168) | First American | Santa Ana, California, United States | Full-time | Dec 29 |
+| [Internal Compliance Auditor - Remote](https://www.linkedin.com/jobs/view/internal-compliance-auditor-remote-at-pharmalogic-4504991905)<br><sub>$70k-$90k/yr</sub> | PharmaLogic | United States | Full-time | Dec 29 |
+| [Principal Compliance Consultant - Remote](https://www.linkedin.com/jobs/view/principal-compliance-consultant-remote-at-providence-4505221635)<br><sub>$45.14-$70.07/hr</sub> | Providence | Renton, Washington, United States <sub>+1 more</sub> | Full-time | Dec 29 |
 | [General Counsel (remote)](https://www.linkedin.com/jobs/view/general-counsel-remote-at-canonical-4491081224) | Canonical | Istanbul, Turkey <sub>+5 more</sub> | Full-time | Dec 27 |
 | [Senior Counsel (Remote)](https://www.linkedin.com/jobs/view/senior-counsel-remote-at-tyson-mendes-4473969137) | Tyson &amp; Mendes | San Francisco, California, United States <sub>+1 more</sub> | Full-time | Dec 27 |
 | [Attorney - Counsel or Partner - General Liability - Fully Remote](https://www.linkedin.com/jobs/view/attorney-counsel-or-partner-general-liability-fully-remote-at-rb-legal-recruiting-4483390289)<br><sub>$210k-$275k/yr</sub> | RB Legal Recruiting | San Francisco, California, United States | Full-time | Dec 26 |

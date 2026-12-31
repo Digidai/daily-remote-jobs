@@ -2,96 +2,96 @@
   "topic": "Daily Remote Jobs",
   "updated": "2026-12-31",
   "latest_batch": "2026-12-31",
-  "open_roles": 374,
-  "added_in_latest_batch": 374,
-  "companies": 283,
-  "countries": 40,
-  "lookback_days": 7,
+  "open_roles": 456,
+  "added_in_latest_batch": 456,
+  "companies": 338,
+  "countries": 45,
+  "lookback_days": 2,
   "retention_days": 14,
   "categories": [
     {
       "slug": "data-ai",
       "name": "Data and AI",
-      "open_roles": 23,
-      "added_in_latest_batch": 23,
-      "market_postings": 754
+      "open_roles": 32,
+      "added_in_latest_batch": 32,
+      "market_postings": 176
     },
     {
       "slug": "software-engineering",
       "name": "Software Engineering",
-      "open_roles": 41,
-      "added_in_latest_batch": 41,
-      "market_postings": 859
+      "open_roles": 50,
+      "added_in_latest_batch": 50,
+      "market_postings": 217
     },
     {
       "slug": "design",
       "name": "Design",
-      "open_roles": 20,
-      "added_in_latest_batch": 20,
-      "market_postings": 60
+      "open_roles": 23,
+      "added_in_latest_batch": 23,
+      "market_postings": 9
     },
     {
       "slug": "product-project",
       "name": "Product and Project Management",
-      "open_roles": 33,
-      "added_in_latest_batch": 33,
-      "market_postings": 276
+      "open_roles": 40,
+      "added_in_latest_batch": 40,
+      "market_postings": 29
     },
     {
       "slug": "marketing-content",
       "name": "Marketing and Content",
-      "open_roles": 26,
-      "added_in_latest_batch": 26,
-      "market_postings": 189
+      "open_roles": 35,
+      "added_in_latest_batch": 35,
+      "market_postings": 38
     },
     {
       "slug": "sales",
       "name": "Sales and Business Development",
-      "open_roles": 38,
-      "added_in_latest_batch": 38,
-      "market_postings": 702
+      "open_roles": 44,
+      "added_in_latest_batch": 44,
+      "market_postings": 221
     },
     {
       "slug": "customer-support",
       "name": "Customer Support and Success",
-      "open_roles": 39,
-      "added_in_latest_batch": 39,
-      "market_postings": 213
+      "open_roles": 48,
+      "added_in_latest_batch": 48,
+      "market_postings": 49
     },
     {
       "slug": "finance-accounting",
       "name": "Finance and Accounting",
-      "open_roles": 33,
-      "added_in_latest_batch": 33,
-      "market_postings": 222
+      "open_roles": 42,
+      "added_in_latest_batch": 42,
+      "market_postings": 52
     },
     {
       "slug": "people-recruiting",
       "name": "People and Recruiting",
-      "open_roles": 47,
-      "added_in_latest_batch": 47,
-      "market_postings": 122
+      "open_roles": 50,
+      "added_in_latest_batch": 50,
+      "market_postings": 50
     },
     {
       "slug": "operations-admin",
       "name": "Operations and Administration",
-      "open_roles": 30,
-      "added_in_latest_batch": 30,
-      "market_postings": 216
+      "open_roles": 36,
+      "added_in_latest_batch": 36,
+      "market_postings": 71
     },
     {
       "slug": "healthcare",
       "name": "Healthcare",
-      "open_roles": 33,
-      "added_in_latest_batch": 33,
-      "market_postings": 390
+      "open_roles": 38,
+      "added_in_latest_batch": 38,
+      "market_postings": 94
     },
     {
       "slug": "legal-compliance",
       "name": "Legal and Compliance",
-      "open_roles": 11,
-      "added_in_latest_batch": 11,
-      "market_postings": 262
+      "open_roles": 18,
+      "added_in_latest_batch": 18,
+      "market_postings": 52
     }
   ]
 }

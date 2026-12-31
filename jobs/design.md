@@ -1,13 +1,16 @@
 # Design
 
-Open remote jobs in this category: 20. Newest first. Updated December 31, 2026.
+Open remote jobs in this category: 23. Newest first. Updated December 31, 2026.
 
 [Back to the full list](../README.md)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [REMOTE Digital Designer (B2B Healthcare Industry)](https://www.linkedin.com/jobs/view/remote-digital-designer-b2b-healthcare-industry-at-creative-circle-4473683216)<br><sub>$50-$55/hr</sub> | Creative Circle | United States | Contract | Dec 30 |
 | [ServiceNow Architect - ITSM, CSM &amp; UI Builder (Remote - India)](https://www.linkedin.com/jobs/view/servicenow-architect-itsm-csm-ui-builder-remote-india-at-datalunix-4475560060) | DataLunix | India | Full-time | Dec 30 |
 | [Design Lead - UK (remote)](https://www.linkedin.com/jobs/view/design-lead-uk-remote-at-fanatics-4497479377) | Fanatics | Leeds, United Kingdom | Full-time | Dec 30 |
+| [Architectural Design Consultant (Remote \| $30–$50/hr)](https://www.linkedin.com/jobs/view/architectural-design-consultant-remote-%2430%E2%80%93%2450-hr-at-synthires-4502888623) | Synthires | London, United Kingdom | Contract | Dec 30 |
+| [Graphic Designer - Podcast &amp; Social (Remote \| Philippines)](https://www.linkedin.com/jobs/view/graphic-designer-podcast-social-remote-philippines-at-magentiq-4498477877) | magentIQ | Philippines | Full-time | Dec 29 |
 | [UI Software Developer - .Net - Remote](https://www.linkedin.com/jobs/view/ui-software-developer-net-remote-at-situsamc-4496829389) | SitusAMC | United States | Full-time | Dec 29 |
 | [Creative Designer (Philippines Remote)](https://www.linkedin.com/jobs/view/creative-designer-philippines-remote-at-turnitin-4489789315) | Turnitin | Metro Manila, Philippines | Full-time | Dec 29 |
 | [Graphic Designer \| $45/hr \| Remote](https://www.linkedin.com/jobs/view/graphic-designer-%2445-hr-remote-at-hirred-ai-4505525534) | Hirred AI | United States | Full-time | Dec 28 |

@@ -1,15 +1,24 @@
 # Data and AI
 
-Open remote jobs in this category: 23. Newest first. Updated December 31, 2026.
+Open remote jobs in this category: 32. Newest first. Updated December 31, 2026.
 
 [Back to the full list](../README.md)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Lead Data Scientist - Relevancy Sciences (P3764) (Remote available)](https://www.linkedin.com/jobs/view/lead-data-scientist-relevancy-sciences-p3764-remote-available-at-84-51%CB%9A-4439376454) | 84.51˚ | United States | Full-time | Dec 30 |
+| [Data Scientist, Pricing and Residual Value (Remote)](https://www.linkedin.com/jobs/view/data-scientist-pricing-and-residual-value-remote-at-cinch-4507353128) | Cinch | Jakarta, Indonesia | Full-time | Dec 30 |
+| [AI Researcher (Remote)](https://www.linkedin.com/jobs/view/ai-researcher-remote-at-cisco-4491551099) | Cisco | Seattle, Washington, United States | Full-time | Dec 30 |
+| [Sr. Data Scientist (Remote, Romania or Spain)](https://www.linkedin.com/jobs/view/sr-data-scientist-remote-romania-or-spain-at-crowdstrike-4497459885) | CrowdStrike | Spain <sub>+1 more</sub> | Full-time | Dec 30 |
 | [REMOTE Senior Data Scientist](https://www.linkedin.com/jobs/view/remote-senior-data-scientist-at-cybercoders-4496499453)<br><sub>$190k-$200k/yr</sub> | CyberCoders | United States | Full-time | Dec 30 |
+| [Director, Analyst, Data Management Technology and Architecture for AI(Remote US)](https://gartner.wd5.myworkdayjobs.com/EXT/job/Remote---United-States/Director--Gartner-Analyst--Data-Quality_107052/apply?source=JB-10120)<br><sub>$148k-$175.5k/yr</sub> | Gartner | Stamford, Connecticut, United States | Full-time | Dec 30 |
+| [Freelance AI Data Annotator \| $130/hr Remote](https://www.linkedin.com/jobs/view/freelance-ai-data-annotator-%24130-hr-remote-at-perit-ai-yc-f26-4503665720) | Perit AI (YC F26) | Romania | Contract | Dec 30 |
+| [German AI Data Annotator \| $130/hr Remote](https://www.linkedin.com/jobs/view/german-ai-data-annotator-%24130-hr-remote-at-perit-ai-yc-f26-4504662265) | Perit AI (YC F26) | Poland | Contract | Dec 30 |
 | [Data Scientist Manager - Remote](https://www.linkedin.com/jobs/view/data-scientist-manager-remote-at-allstate-4498492758) | Allstate | United States | Full-time | Dec 29 |
+| [Senior Health Equity Analyst (Data Intelligence Analyst) - Remote](https://www.linkedin.com/jobs/view/senior-health-equity-analyst-data-intelligence-analyst-remote-at-cedars-sinai-4481015772)<br><sub>$118k-$172k/yr</sub> | Cedars-Sinai | Los Angeles, California, United States | Full-time | Dec 29 |
 | [Machine Learning Engineer \| Remote](https://www.linkedin.com/jobs/view/machine-learning-engineer-remote-at-crossing-hurdles-4497413552)<br><sub>$60-$120/hr</sub> | Crossing Hurdles | India <sub>+5 more</sub> | Contract | Dec 29 |
 | [Machine Learning Compiler Engineer - Remote](https://www.linkedin.com/jobs/view/machine-learning-compiler-engineer-remote-at-navokaar-4507064021) | Navokaar | United States | Full-time | Dec 29 |
+| [CDEs - Data Governance Analyst / Lead - 100% Remote](https://www.linkedin.com/jobs/view/cdes-data-governance-analyst-lead-100%25-remote-at-xforia-global-talent-technology-solutions-4505227027) | Xforia Global Talent &amp; Technology Solutions | United States | Contract | Dec 29 |
 | [Senior Data Scientist - IntelliScript (Remote)](https://www.linkedin.com/jobs/view/senior-data-scientist-intelliscript-remote-at-milliman-intelliscript-4473183778) | Milliman IntelliScript | Brookfield, Wisconsin, United States | Full-time | Dec 28 |
 | [Senior/Lead Machine Learning Engineer - Remote (Europe)](https://www.linkedin.com/jobs/view/senior-lead-machine-learning-engineer-remote-europe-at-mimica-4506809476) | Mimica | Portalegre, Portugal | Full-time | Dec 28 |
 | [Data Scientist - Remote](https://www.linkedin.com/jobs/view/data-scientist-remote-at-yo-hr-consultancy-4493802360)<br><sub>$60-$120/hr</sub> | YO HR Consultancy | Poland <sub>+1 more</sub> | Contract | Dec 28 |

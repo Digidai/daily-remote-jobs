@@ -1,22 +1,28 @@
 # Sales and Business Development
 
-Open remote jobs in this category: 38. Newest first. Updated December 31, 2026.
+Open remote jobs in this category: 44. Newest first. Updated December 31, 2026.
 
 [Back to the full list](../README.md)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Account Executive - Splunk - Premier Accounts (Remote)](https://www.linkedin.com/jobs/view/account-executive-splunk-premier-accounts-remote-at-cisco-4499068301) | Cisco | Boston, Massachusetts, United States <sub>+1 more</sub> | Full-time | Dec 30 |
 | [Account Executive - Splunk, FSI (Remote)](https://www.linkedin.com/jobs/view/account-executive-splunk-fsi-remote-at-cisco-4499065457) | Cisco | Salt Lake City, Utah, United States | Full-time | Dec 30 |
+| [Field Account Executive - Norwegian Speaking (Remote)](https://www.linkedin.com/jobs/view/field-account-executive-norwegian-speaking-remote-at-classpass-4500041073) | ClassPass | Sweden | Full-time | Dec 30 |
 | [Account Manager (Remote)](https://www.linkedin.com/jobs/view/account-manager-remote-at-club-feast-4507064298) | Club Feast | Philippines | Full-time | Dec 30 |
-| [Corporate Account Executive (Remote, PER)](https://www.linkedin.com/jobs/view/corporate-account-executive-remote-per-at-crowdstrike-4496875349) | CrowdStrike | Peru | Full-time | Dec 30 |
+| [Corporate Account Executive (Remote, PER)](https://www.linkedin.com/jobs/view/corporate-account-executive-remote-per-at-crowdstrike-4496875349) | CrowdStrike | Peru <sub>+1 more</sub> | Full-time | Dec 30 |
 | [Corporate Account Executive (Remote, UAE)](https://www.linkedin.com/jobs/view/corporate-account-executive-remote-uae-at-crowdstrike-4497422891) | CrowdStrike | United Arab Emirates | Full-time | Dec 30 |
 | [Enterprise Account Executive - Remote Eligible](https://www.linkedin.com/jobs/view/enterprise-account-executive-remote-eligible-at-flock-freight-4490157162) | Flock Freight | Chicago, Illinois, United States | Full-time | Dec 30 |
 | [Account Executive, Mid-Market (Remote)](https://www.golinks.io/careers.php?ashby_jid=d06e3b33-e1af-4c7e-9d79-923565ffa296&src=linkedin)<br><sub>$75k-$180k/yr</sub> | GoLinks | United States | Full-time | Dec 30 |
+| [Business Development Manager- Remote (TN)](https://careers.hubbell.com/job/Lenoir-City-Manager%2C-Business-Development-TN-37771/1370030600/) | Hubbell Incorporated | Lenoir City, Tennessee, United States | Full-time | Dec 30 |
 | [Sr. Account Executive (Remote)](https://www.linkedin.com/jobs/view/sr-account-executive-remote-at-inspira-financial-4507322244) | Inspira Financial | Oak Brook, Illinois, United States | Full-time | Dec 30 |
 | [Business Development Director \[REMOTE\]](https://www.linkedin.com/jobs/view/business-development-director-remote-at-iteris-inc-4498654214) | Iteris, Inc. | United States | Full-time | Dec 30 |
 | [Enterprise Account Executive (Remote)](https://www.linkedin.com/jobs/view/enterprise-account-executive-remote-at-levelpath-4500228454) | Levelpath | United States | Full-time | Dec 30 |
 | [Account Manager Remote](https://www.linkedin.com/jobs/view/account-manager-remote-at-sphinx-life-solutions-4503214430)<br><sub>$52.4k-$209.7k/yr</sub> | Sphinx Life Solutions | United States | Full-time | Dec 30 |
 | [Account Executive: Philippines (Remote Work)](https://www.linkedin.com/jobs/view/account-executive-philippines-remote-work-at-cyberbacker-careers-4505594702) | Cyberbacker Careers | Marikina, National Capital Region, Philippines | Full-time | Dec 29 |
+| [Associate Account Executive (Ohio - Remote)](https://www.linkedin.com/jobs/view/associate-account-executive-ohio-remote-at-republic-services-4473805316) | Republic Services | Indianapolis, Indiana, United States | Full-time | Dec 29 |
+| [Enterprise Account Executive - Southeast, USA (Remote)](https://www.linkedin.com/jobs/view/enterprise-account-executive-southeast-usa-remote-at-teamviewer-4477483154) | TeamViewer | Nzalae, Kitui County, Kenya | Full-time | Dec 29 |
+| [Enterprise Account Executive, AI SaaS Sales (Remote - US)](https://www.linkedin.com/jobs/view/enterprise-account-executive-ai-saas-sales-remote-us-at-yelp-4466435541) | Yelp | Boston, Massachusetts, United States <sub>+2 more</sub> | Full-time | Dec 29 |
 | [SDR Sales Development Representative (Remote)](https://www.linkedin.com/jobs/view/sdr-sales-development-representative-remote-at-bizneo-hr-4496264767) | Bizneo HR | Mexico | Full-time | Dec 28 |
 | [Account Executive - Midmarket (remote US)](https://www.linkedin.com/jobs/view/account-executive-midmarket-remote-us-at-emburse-chrome-river-4465656126) | Emburse Chrome River | Atlanta, Georgia, United States | Full-time | Dec 28 |
 | [Sales Development Representative (Sdr) - Global Fully Remote](https://www.linkedin.com/jobs/view/sales-development-representative-sdr-global-fully-remote-at-passion-io-4506653184) | Passion.io | Lisbon, Portugal | Full-time | Dec 28 |

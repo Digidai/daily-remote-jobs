@@ -1,6 +1,6 @@
 # Product and Project Management
 
-Open remote jobs in this category: 33. Newest first. Updated December 31, 2026.
+Open remote jobs in this category: 40. Newest first. Updated December 31, 2026.
 
 [Back to the full list](../README.md)
 
@@ -10,7 +10,10 @@ Open remote jobs in this category: 33. Newest first. Updated December 31, 2026.
 | [Technical Project Manager (Remote)](https://www.linkedin.com/jobs/view/technical-project-manager-remote-at-govcio-4499898600) | GovCIO | United States | Full-time | Dec 30 |
 | [Bridge Project Manager - Remote!](https://www.linkedin.com/jobs/view/bridge-project-manager-remote%21-at-jobot-4499839209)<br><sub>$100k-$150k/yr</sub> | Jobot | Indianapolis, Indiana, United States | Full-time | Dec 30 |
 | [Senior Program Manager - Remote](https://www.linkedin.com/jobs/view/senior-program-manager-remote-at-pencil-4500066577) | Pencil | United States | Full-time | Dec 30 |
+| [Land Solutions Project Manager, Remote (Linear)](https://www.linkedin.com/jobs/view/land-solutions-project-manager-remote-linear-at-rvi-planning-%2B-landscape-architecture-4507524110) | RVi Planning + Landscape Architecture | Detroit, Michigan, United States <sub>+1 more</sub> | Full-time | Dec 30 |
 | [Program Manager - Secret (Remote)](https://www.linkedin.com/jobs/view/program-manager-secret-remote-at-vmd-corp-4507081188) | VMD Corp | McLean, Virginia, United States | Full-time | Dec 30 |
+| [Senior Project Manager – Field Operations (Remote)](https://www.linkedin.com/jobs/view/senior-project-manager-%E2%80%93-field-operations-remote-at-azurreo-4505021020) | Azurreo | Lebanon | Full-time | Dec 29 |
+| [Product Manager: Capital One Shopping (Remote-Eligible)](https://www.linkedin.com/jobs/view/product-manager-capital-one-shopping-remote-eligible-at-capital-one-4438639833) | Capital One | McLean, Virginia, United States <sub>+2 more</sub> | Full-time | Dec 29 |
 | [Rebrand Marketing Project Coordinator (Remote)](https://www.linkedin.com/jobs/view/rebrand-marketing-project-coordinator-remote-at-cella-4502139859) | Cella | San Diego, California, United States | Contract | Dec 29 |
 | [Engineering Product Manager (Remote)](https://www.linkedin.com/jobs/view/engineering-product-manager-remote-at-cisco-4507042241) | Cisco | Nashville, Tennessee, United States | Full-time | Dec 29 |
 | [Product Owner (Remote)](https://www.linkedin.com/jobs/view/product-owner-remote-at-crewlia-4506808569) | Crewlia | Mexico | Full-time | Dec 29 |
@@ -18,6 +21,10 @@ Open remote jobs in this category: 33. Newest first. Updated December 31, 2026.
 | [Product Manager - Remote](https://www.linkedin.com/jobs/view/product-manager-remote-at-motorola-solutions-4466366272) | Motorola Solutions | New Hampshire, United States | Full-time | Dec 29 |
 | [Product Development Manager - Remote](https://www.linkedin.com/jobs/view/product-development-manager-remote-at-oldcastle-infrastructure-4490939262) | Oldcastle Infrastructure | Centennial, Colorado, United States | Full-time | Dec 29 |
 | [Group Product Manager - Remote](https://www.linkedin.com/jobs/view/group-product-manager-remote-at-onedigital-4497321470) | OneDigital | United States | Full-time | Dec 29 |
+| [Software Project Manager, Professional Services (Remote)](https://www.linkedin.com/jobs/view/software-project-manager-professional-services-remote-at-procore-technologies-4499456710) | Procore Technologies | Austin, Texas, United States | Full-time | Dec 29 |
+| [Product Marketing Manager( B2B SaaS) Remote](https://www.linkedin.com/jobs/view/product-marketing-manager-b2b-saas-remote-at-tcwglobal-4502950899)<br><sub>$43-$55/hr</sub> | TCWGlobal | United States | Full-time | Dec 29 |
+| [Project Manager - Power Delivery - Remote](https://www.linkedin.com/jobs/view/project-manager-power-delivery-remote-at-wsp-in-the-u-s-4472824165) | WSP in the U.S. | Albuquerque, New Mexico, United States | Full-time | Dec 29 |
+| [Senior Substation Project Manager - Remote](https://www.linkedin.com/jobs/view/senior-substation-project-manager-remote-at-wsp-in-the-u-s-4474541057) | WSP in the U.S. | Albuquerque, New Mexico, United States | Full-time | Dec 29 |
 | [Remote Project Coordinator](https://www.linkedin.com/jobs/view/remote-project-coordinator-at-absolute-solutions-small-business-administration-4506638866) | Absolute Solutions Small Business Administration | Tennessee, United States | Full-time | Dec 28 |
 | [Remote Program Manager](https://www.linkedin.com/jobs/view/remote-program-manager-at-insight-global-4505590146) | Insight Global | Huntsville, Alabama, United States | Contract | Dec 28 |
 | [Product Manager (remote)](https://www.linkedin.com/jobs/view/product-manager-remote-at-jobsmedia-io-4506806074) | JobsMedia.io | Montreal, Quebec, Canada | Full-time | Dec 28 |

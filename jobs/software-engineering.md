@@ -1,21 +1,30 @@
 # Software Engineering
 
-Open remote jobs in this category: 41. Newest first. Updated December 31, 2026.
+Open remote jobs in this category: 50. Newest first. Updated December 31, 2026.
 
 [Back to the full list](../README.md)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
 | [DevOps Engineer, Frontend (Fully Remote)](https://www.linkedin.com/jobs/view/devops-engineer-frontend-fully-remote-at-binance-4496876368) | Binance | Singapore <sub>+5 more</sub> | Full-time | Dec 30 |
+| [Software Developer (100% Remote)](https://www.linkedin.com/jobs/view/software-developer-100%25-remote-at-clearcaptions-llc-4484552840) | ClearCaptions, LLC | United States | Full-time | Dec 30 |
 | [QA Engineer - Core Database (remote)](https://www.linkedin.com/jobs/view/qa-engineer-core-database-remote-at-clickhouse-4507387027) | ClickHouse | Germany | Full-time | Dec 30 |
+| [Solution Architect, Channel - Benelux (Remote)](https://www.linkedin.com/jobs/view/solution-architect-channel-benelux-remote-at-crowdstrike-4497430725) | CrowdStrike | Netherlands <sub>+1 more</sub> | Full-time | Dec 30 |
 | [Appian Developer (Remote)](https://www.linkedin.com/jobs/view/appian-developer-remote-at-govcio-4490174609) | GovCIO | United States | Full-time | Dec 30 |
 | [Senior zOS System Programmer - Remote](https://www.linkedin.com/jobs/view/senior-zos-system-programmer-remote-at-truist-4483580641) | Truist | Charlotte, North Carolina, United States <sub>+1 more</sub> | Full-time | Dec 30 |
+| [Agentic AI Architect REMOTE](https://www.linkedin.com/jobs/view/agentic-ai-architect-remote-at-xms-solutions-inc-4481604419) | XMS Solutions, Inc. | Washington, District of Columbia, United States | Full-time | Dec 30 |
 | [DevOps - Remote Work](https://www.linkedin.com/jobs/view/devops-remote-work-at-bairesdev-4505583652) | BairesDev | federal district, Venezuela | Full-time | Dec 29 |
 | [Remote Senior Developer/Architect C#/JS - CodeMerx](https://www.linkedin.com/jobs/view/remote-senior-developer-architect-c%23-js-codemerx-at-codemerx-4505022303) | CodeMerx | Bulgaria | Full-time | Dec 29 |
 | [Salesforce Architect (Remote)](https://www.linkedin.com/jobs/view/salesforce-architect-remote-at-customer-link-4507038144) | Customer Link | Lisbon, Portugal | Full-time | Dec 29 |
+| [Dot Net Lead/Architect (Remote)](https://www.linkedin.com/jobs/view/dot-net-lead-architect-remote-at-enterprise-solutions-inc-4504909353)<br><sub>$140k-$150k/yr</sub> | Enterprise Solutions Inc. | Austin, Texas, United States | Full-time | Dec 29 |
+| [OutSystems Developer - Remote (LATAM)](https://www.linkedin.com/jobs/view/outsystems-developer-remote-latam-at-georgiatek-systems-inc-4504799875) | GeorgiaTEK Systems Inc. | United States | Contract | Dec 29 |
+| [Fullstack-Developer (100% Remote)](https://www.linkedin.com/jobs/view/fullstack-developer-100%25-remote-at-hausverwalter-ai-4507016157)<br><sub>$1,500-$3,000/mo</sub> | Hausverwalter.ai | Romania | Full-time | Dec 29 |
 | [Senior Programmer - Remote](https://www.linkedin.com/jobs/view/senior-programmer-remote-at-honorvet-technologies-4506826706)<br><sub>$50-$55/hr</sub> | HonorVet Technologies | Downey, California, United States | Contract | Dec 29 |
+| [Server Power Architect - Remote](https://www.linkedin.com/jobs/view/server-power-architect-remote-at-lenovo-4455437723) | Lenovo | United States | Full-time | Dec 29 |
+| [iOS Developer (Fully Remote)](https://www.linkedin.com/jobs/view/ios-developer-fully-remote-at-navokaar-4507065010) | Navokaar | United States | Full-time | Dec 29 |
 | [CNC Programmer- Remote](https://www.linkedin.com/jobs/view/cnc-programmer-remote-at-prince-industries-4505829033)<br><sub>$95k-$120k/yr</sub> | Prince Industries | Tampa, Florida, United States | Full-time | Dec 29 |
 | [(fluent Ukrainian) DevOps Engineer (remote)](https://www.linkedin.com/jobs/view/fluent-ukrainian-devops-engineer-remote-at-supportyourapp-4501357798) | SupportYourApp | Ukraine | Contract | Dec 29 |
+| [Senior Developer (Remote, Greater NYC)](https://www.linkedin.com/jobs/view/senior-developer-remote-greater-nyc-at-veritas-partners-4505025504)<br><sub>$175k-$200k/yr</sub> | Veritas Partners | New York City, New York, United States | Full-time | Dec 29 |
 | [Principal DevOps Engineer (AI/ML Infrastructure) - Remote Canada](https://www.linkedin.com/jobs/view/principal-devops-engineer-ai-ml-infrastructure-remote-canada-at-revvity-4490717384) | Revvity | Ontario, Canada | Full-time | Dec 28 |
 | [Apriso Developer - Remote](https://www.linkedin.com/jobs/view/apriso-developer-remote-at-bravotech-4498599295) | BravoTECH | Texas, United States | Contract | Dec 27 |
 | [Sr. GPU Programmer \| $60-$120/hr Remote](https://www.linkedin.com/jobs/view/sr-gpu-programmer-%2460-%24120-hr-remote-at-remotefolio-4498344189)<br><sub>$60-$120/hr</sub> | Remotefolio | Portugal | Contract | Dec 27 |

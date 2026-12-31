@@ -1,6 +1,6 @@
 # People and Recruiting
 
-Open remote jobs in this category: 47. Newest first. Updated December 31, 2026.
+Open remote jobs in this category: 50. Newest first. Updated December 31, 2026.
 
 [Back to the full list](../README.md)
 
@@ -9,16 +9,19 @@ Open remote jobs in this category: 47. Newest first. Updated December 31, 2026.
 | [Remote HR Assistant](https://www.linkedin.com/jobs/view/remote-hr-assistant-at-careerscape-4505018259)<br><sub>$45k-$66k/yr</sub> | Careerscape | United States | Full-time | Dec 30 |
 | [Technical Recruiter (Remote EU, LATAM, NAMER)](https://www.linkedin.com/jobs/view/technical-recruiter-remote-eu-latam-namer-at-dualentry-4420459264) | DualEntry | United States | Full-time | Dec 30 |
 | [Remote Recruiter, Full-Time (Staffing Agency)](https://www.linkedin.com/jobs/view/remote-recruiter-full-time-staffing-agency-at-jba-international-4507073086) | JBA International | United States | Full-time | Dec 30 |
+| [【日本語バイリンガル】Japanese Bilingual Sr. Recruiter - Remote](https://www.linkedin.com/jobs/view/%E3%80%90%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%83%90%E3%82%A4%E3%83%AA%E3%83%B3%E3%82%AC%E3%83%AB%E3%80%91japanese-bilingual-sr-recruiter-remote-at-leverages-u-s-inc-4507315290)<br><sub>$70k-$90k/yr</sub> | Leverages U.S. Inc. | New York City, New York, United States | Full-time | Dec 30 |
 | [Data Transcriber (Deutsch) \| $60/hr Remote](https://www.linkedin.com/jobs/view/data-transcriber-deutsch-%2460-hr-remote-at-perit-ai-yc-f26-4502113478) | Perit AI (YC F26) | Austria | Contract | Dec 30 |
 | [Italian Data Transcriber \| $30/hr Remote](https://www.linkedin.com/jobs/view/italian-data-transcriber-%2430-hr-remote-at-perit-ai-yc-f26-4502141152) | Perit AI (YC F26) | Italy | Contract | Dec 30 |
 | [Senior Contract Recruiter (Remote, US)](https://www.linkedin.com/jobs/view/senior-contract-recruiter-remote-us-at-pie-insurance-4483597942) | Pie Insurance | United States | Contract | Dec 30 |
 | [REMOTE - Senior HR Representative](https://www.linkedin.com/jobs/view/remote-senior-hr-representative-at-ross-stores-inc-4497905172) | Ross Stores, Inc. | Dublin, California, United States | Full-time | Dec 30 |
 | [Talent Acquisition Coordinator (Canada - Remote)](https://www.linkedin.com/jobs/view/talent-acquisition-coordinator-canada-remote-at-tag-software-group-4500028932) | TAG Software Group | Canada | Full-time | Dec 30 |
+| [Remote Seasonal Tax Associate \|\| Upto $27/hr](https://www.linkedin.com/jobs/view/remote-seasonal-tax-associate-upto-%2427-hr-at-vaco-by-highspring-4507315006) | Vaco by Highspring | United States | Part-time | Dec 30 |
 | [Talent Acquisition Associate (Full Time, Remote Position)](https://www.linkedin.com/jobs/view/talent-acquisition-associate-full-time-remote-position-at-verasafe-4507302053) | VeraSafe | Canada | Full-time | Dec 30 |
 | [Director, Talent Acquisition (Remote)](https://www.linkedin.com/jobs/view/director-talent-acquisition-remote-at-alliance-physical-therapy-partners-4506891263) | Alliance Physical Therapy Partners | Grand Rapids, Michigan, United States | Full-time | Dec 29 |
 | [Remote Full-Cycle Recruiter](https://www.linkedin.com/jobs/view/remote-full-cycle-recruiter-at-cleardesk-4505020897) | ClearDesk | Philippines | Full-time | Dec 29 |
 | [Remote Healthcare Recruiter](https://www.linkedin.com/jobs/view/remote-healthcare-recruiter-at-cleardesk-4505037174) | ClearDesk | Philippines | Full-time | Dec 29 |
 | [HR COE Team Lead｜Remote｜Crypto](https://www.linkedin.com/jobs/view/hr-coe-team-lead%EF%BD%9Cremote%EF%BD%9Ccrypto-at-confidential-4506819194) | Confidential | Singapore | Full-time | Dec 29 |
+| [HR Shared Services Expert(Crypto \| Remote)](https://www.linkedin.com/jobs/view/hr-shared-services-expert-crypto-remote-at-confidential-4438470621) | Confidential | Singapore | Full-time | Dec 29 |
 | [Senior Recruiter - 100% REMOTE](https://www.linkedin.com/jobs/view/senior-recruiter-100%25-remote-at-frederick-fox-4459847880)<br><sub>$1-$500k/yr</sub> | Frederick Fox | United States | Other | Dec 29 |
 | [HR Generalist (Remote)](https://www.linkedin.com/jobs/view/hr-generalist-remote-at-mpower-sourcing-4507073037) | Mpower Sourcing | Philippines | Full-time | Dec 29 |
 | [Neuroscientist (Remote \| $60–$120/hr)](https://www.linkedin.com/jobs/view/neuroscientist-remote-%2460%E2%80%93%24120-hr-at-synthires-4502529821)<br><sub>$60-$120/hr</sub> | Synthires | United States | Contract | Dec 29 |

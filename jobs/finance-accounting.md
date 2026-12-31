@@ -1,20 +1,29 @@
 # Finance and Accounting
 
-Open remote jobs in this category: 33. Newest first. Updated December 31, 2026.
+Open remote jobs in this category: 42. Newest first. Updated December 31, 2026.
 
 [Back to the full list](../README.md)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Staff Accountant (Remote-Centric Hybrid)](https://www.linkedin.com/jobs/view/staff-accountant-remote-centric-hybrid-at-amsurg-4484098305) | AMSURG | Nashville, Tennessee, United States | Full-time | Dec 30 |
+| [Senior Accountant - Tax - US Remote or Syracuse, Rochester, Watertown, Ithaca, NY office](https://www.linkedin.com/jobs/view/senior-accountant-tax-us-remote-or-syracuse-rochester-watertown-ithaca-ny-office-at-bowers-accountants-advisors-4499285498)<br><sub>$80k-$90k/yr</sub> | Bowers Accountants &amp; Advisors | Syracuse, New York, United States | Full-time | Dec 30 |
 | [Remote Bookkeeper](https://www.linkedin.com/jobs/view/remote-bookkeeper-at-cfs-4497499487)<br><sub>$44k-$64.5k/yr</sub> | CFS | Happy Valley, Oregon, United States | Full-time | Dec 30 |
+| [Cimpress Corporate Staff Accountant - Spain Remote](https://www.linkedin.com/jobs/view/cimpress-corporate-staff-accountant-spain-remote-at-cimpress-4499463146) | Cimpress | Spain | Full-time | Dec 30 |
+| [Inside Sales Rep – Financial (Remote)](https://www.linkedin.com/jobs/view/inside-sales-rep-%E2%80%93-financial-remote-at-concentrix-4507381007) | Concentrix | Home, Kansas, United States | Full-time | Dec 30 |
+| [Remote Financial Adviser- Bonus 50%](https://www.linkedin.com/jobs/view/remote-financial-adviser-bonus-50%25-at-ferguson-dean-4503211700)<br><sub>£60k-£85k/yr</sub> | Ferguson Dean | London, United Kingdom | Full-time | Dec 30 |
 | [Accountant - Remote Opportunity](https://www.linkedin.com/jobs/view/accountant-remote-opportunity-at-kforce-inc-4500022779)<br><sub>$65k-$75k/yr</sub> | Kforce Inc | St Louis, Missouri, United States | Full-time | Dec 30 |
 | [Finance &amp; Accounting Manager - 100% Remote](https://www.linkedin.com/jobs/view/finance-accounting-manager-100%25-remote-at-mavi-4499228559) | MAVI | Philippines | Full-time | Dec 30 |
 | [Financial Controller (Remote)](https://www.linkedin.com/jobs/view/financial-controller-remote-at-mavi-4492023555) | MAVI | South Africa | Full-time | Dec 30 |
 | [Remote Controller](https://www.linkedin.com/jobs/view/remote-controller-at-now-cfo-4507313277) | NOW CFO | United States | Full-time | Dec 30 |
+| [Senior Financial Analyst - Canada Remote](https://www.linkedin.com/jobs/view/senior-financial-analyst-canada-remote-at-perfectserve-4507534215) | PerfectServe | Canada | Full-time | Dec 30 |
 | [Remote Staff Accountant](https://www.linkedin.com/jobs/view/remote-staff-accountant-at-schulte-hospitality-group-4496786186) | Schulte Hospitality Group | Louisville, Kentucky, United States | Full-time | Dec 30 |
 | [Sr General Accountant, Remote, Finance Controllership, FT, 09A-5:30P](https://www.linkedin.com/jobs/view/sr-general-accountant-remote-finance-controllership-ft-09a-5-30p-at-baptist-health-4490445031) | Baptist Health | Florida, United States | Full-time | Dec 29 |
 | [Corporate Finance &amp; Financial Modeling Expert (Remote)](https://www.linkedin.com/jobs/view/corporate-finance-financial-modeling-expert-remote-at-crewlia-4507047042) | Crewlia | Canada | Full-time | Dec 29 |
+| [REMOTE - Auto Finance Commercial Relationship Manager](https://huntington-careers.com/search/jobdetails/auto-finance-commercial-relationship-manager/66b07978-2d97-4284-90eb-1b7a2c1874cc?utm_source=linkedin&utm_medium=paid_job_board&utm_campaign=linkedin_paid&source=LinkedIn_Corporate_Page) | Huntington National Bank | Virginia, United States | Full-time | Dec 29 |
 | [Accounting &amp; Finance Recruiter at Jobot - Work 100% Remote!](https://www.linkedin.com/jobs/view/accounting-finance-recruiter-at-jobot-work-100%25-remote%21-at-jobot-4496441655)<br><sub>$75k-$500k/yr</sub> | Jobot | Chicago, Illinois, United States <sub>+5 more</sub> | Full-time | Dec 29 |
+| [Insurance Financial Advisor, Remote](https://www.linkedin.com/jobs/view/insurance-financial-advisor-remote-at-mitru-partners-agency-4502829304)<br><sub>$75k-$175k/yr</sub> | MITRU &amp; PARTNERS AGENCY | United States | Contract | Dec 29 |
+| [Sr. Financial Analyst (Technology) - Remote](https://www.linkedin.com/jobs/view/sr-financial-analyst-technology-remote-at-swoon-4499062197)<br><sub>$111k-$139k/yr</sub> | Swoon | United States | Full-time | Dec 29 |
 | [Controller-Remote (Pacific time)](https://www.linkedin.com/jobs/view/controller-remote-pacific-time-at-brook-health-4498832411) | Brook Health | Not specified | Full-time | Dec 27 |
 | [Accountant - Remote](https://www.linkedin.com/jobs/view/accountant-remote-at-newmark-4497778053) | Newmark | Memphis, Tennessee, United States | Full-time | Dec 27 |
 | [Senior Cost Accountant (Remote)](https://www.linkedin.com/jobs/view/senior-cost-accountant-remote-at-cubic-corporation-4495758229) | Cubic Corporation | Los Angeles, California, United States | Full-time | Dec 26 |
