@@ -1,0 +1,41 @@
+# Finance and Accounting
+
+Open remote jobs in this category: 33. Newest first. Updated December 31, 2026.
+
+[Back to the full list](../README.md)
+
+| Role | Company | Location | Type | Posted |
+| --- | --- | --- | --- | --- |
+| [Remote Bookkeeper](https://www.linkedin.com/jobs/view/remote-bookkeeper-at-cfs-4497499487)<br><sub>$44k-$64.5k/yr</sub> | CFS | Happy Valley, Oregon, United States | Full-time | Dec 30 |
+| [Accountant - Remote Opportunity](https://www.linkedin.com/jobs/view/accountant-remote-opportunity-at-kforce-inc-4500022779)<br><sub>$65k-$75k/yr</sub> | Kforce Inc | St Louis, Missouri, United States | Full-time | Dec 30 |
+| [Finance &amp; Accounting Manager - 100% Remote](https://www.linkedin.com/jobs/view/finance-accounting-manager-100%25-remote-at-mavi-4499228559) | MAVI | Philippines | Full-time | Dec 30 |
+| [Financial Controller (Remote)](https://www.linkedin.com/jobs/view/financial-controller-remote-at-mavi-4492023555) | MAVI | South Africa | Full-time | Dec 30 |
+| [Remote Controller](https://www.linkedin.com/jobs/view/remote-controller-at-now-cfo-4507313277) | NOW CFO | United States | Full-time | Dec 30 |
+| [Remote Staff Accountant](https://www.linkedin.com/jobs/view/remote-staff-accountant-at-schulte-hospitality-group-4496786186) | Schulte Hospitality Group | Louisville, Kentucky, United States | Full-time | Dec 30 |
+| [Sr General Accountant, Remote, Finance Controllership, FT, 09A-5:30P](https://www.linkedin.com/jobs/view/sr-general-accountant-remote-finance-controllership-ft-09a-5-30p-at-baptist-health-4490445031) | Baptist Health | Florida, United States | Full-time | Dec 29 |
+| [Corporate Finance &amp; Financial Modeling Expert (Remote)](https://www.linkedin.com/jobs/view/corporate-finance-financial-modeling-expert-remote-at-crewlia-4507047042) | Crewlia | Canada | Full-time | Dec 29 |
+| [Accounting &amp; Finance Recruiter at Jobot - Work 100% Remote!](https://www.linkedin.com/jobs/view/accounting-finance-recruiter-at-jobot-work-100%25-remote%21-at-jobot-4496441655)<br><sub>$75k-$500k/yr</sub> | Jobot | Chicago, Illinois, United States <sub>+5 more</sub> | Full-time | Dec 29 |
+| [Controller-Remote (Pacific time)](https://www.linkedin.com/jobs/view/controller-remote-pacific-time-at-brook-health-4498832411) | Brook Health | Not specified | Full-time | Dec 27 |
+| [Accountant - Remote](https://www.linkedin.com/jobs/view/accountant-remote-at-newmark-4497778053) | Newmark | Memphis, Tennessee, United States | Full-time | Dec 27 |
+| [Senior Cost Accountant (Remote)](https://www.linkedin.com/jobs/view/senior-cost-accountant-remote-at-cubic-corporation-4495758229) | Cubic Corporation | Los Angeles, California, United States | Full-time | Dec 26 |
+| [Remote Finance &amp; Accounting Recruiter](https://www.linkedin.com/jobs/view/remote-finance-accounting-recruiter-at-kforce-inc-4490540508)<br><sub>$31-$45/hr</sub> | Kforce Inc | Charlotte, North Carolina, United States | Contract | Dec 26 |
+| [Accountant (Remote) (Accountant 2) 30160](https://www.linkedin.com/jobs/view/accountant-remote-accountant-2-30160-at-mission-technologies-a-division-of-hii-4463246377) | Mission Technologies, a division of HII | United States | Contract | Dec 26 |
+| [Tax Accountant II - Remote or Onsite](https://www.linkedin.com/jobs/view/tax-accountant-ii-remote-or-onsite-at-prime-corporate-services-4506376285) | Prime Corporate Services | Salt Lake City, Utah, United States | Full-time | Dec 26 |
+| [Senior Tax Accountant - Remote](https://www.linkedin.com/jobs/view/senior-tax-accountant-remote-at-the-salters-group-4505260615)<br><sub>$85k-$110k/yr</sub> | The Salters Group | United States | Full-time | Dec 26 |
+| [Tax Accountant - Remote](https://www.linkedin.com/jobs/view/tax-accountant-remote-at-the-salters-group-4505274036)<br><sub>$60k-$150k/yr</sub> | The Salters Group | United States | Full-time | Dec 26 |
+| [Sr Accountant (Remote)](https://www.linkedin.com/jobs/view/sr-accountant-remote-at-cengage-4496958997) | Cengage | Ohio, United States | Full-time | Dec 25 |
+| [Manager, Assurance &amp; Accounting (Remote)](https://www.linkedin.com/jobs/view/manager-assurance-accounting-remote-at-acca-careers-4506353335) | ACCA Careers | Kenora, Ontario, Canada | Full-time | Dec 24 |
+| [Payroll Assistant - REMOTE](https://www.linkedin.com/jobs/view/payroll-assistant-remote-at-gordian-staffing-careers-4504940831) | Gordian Staffing Careers | Philippines | Full-time | Dec 24 |
+| [Staff Accountant - REMOTE](https://www.linkedin.com/jobs/view/staff-accountant-remote-at-gordian-staffing-careers-4504931052) | Gordian Staffing Careers | Philippines <sub>+1 more</sub> | Full-time | Dec 24 |
+| [Controller \| Physical AI \| Remote](https://www.linkedin.com/jobs/view/controller-physical-ai-remote-at-harmonic-finance-inc-%E2%84%A2-certified-b-corp-4484537048)<br><sub>$200k-$250k/yr</sub> | Harmonic Finance Inc ™ \| Certified B Corp | United States | Full-time | Dec 24 |
+| [Junior Bookkeeper / Part Time / Remote](https://www.linkedin.com/jobs/view/junior-bookkeeper-part-time-remote-at-jobgether-4504967861) | Jobgether | Italy <sub>+2 more</sub> | Part-time | Dec 24 |
+| [General Accountant - REMOTE](https://www.linkedin.com/jobs/view/general-accountant-remote-at-npaworldwide-4503952086) | NPAworldwide | Toronto, Ontario, Canada <sub>+2 more</sub> | Full-time | Dec 24 |
+| [Lead Accountant, General Accounting &amp; Financial Reporting (Remote Eligible)](https://www.linkedin.com/jobs/view/lead-accountant-general-accounting-financial-reporting-remote-eligible-at-ohio-university-4503843506) | Ohio University | Athens, Ohio, United States | Full-time | Dec 24 |
+| [Lead Accountant, Grants Accounting (Remote Eligible)](https://www.linkedin.com/jobs/view/lead-accountant-grants-accounting-remote-eligible-at-ohio-university-4503854138) | Ohio University | Athens, Ohio, United States | Full-time | Dec 24 |
+| [US Tax Accountant \| Remote \| Lima](https://www.linkedin.com/jobs/view/us-tax-accountant-remote-lima-at-opsarmy-careers-4503843933) | OpsArmy Careers | Lima, Peru | Full-time | Dec 24 |
+| [US Tax Accountant \| Remote \| Mexico City](https://www.linkedin.com/jobs/view/us-tax-accountant-remote-mexico-city-at-opsarmy-careers-4503857303) | OpsArmy Careers | Mexico City, Mexico | Full-time | Dec 24 |
+| [US Tax Accountant – 1040 / 1065 / 1120 \| Remote \| Querétaro](https://www.linkedin.com/jobs/view/us-tax-accountant-%E2%80%93-1040-1065-1120-remote-quer%C3%A9taro-at-opsarmy-careers-4503848778) | OpsArmy Careers | Querétaro, Mexico | Full-time | Dec 24 |
+| [Manager, Accounting - Remote](https://www.linkedin.com/jobs/view/manager-accounting-remote-at-optum-4504934734) | Optum | Eden Prairie, Minnesota, United States | Full-time | Dec 24 |
+| [Senior Accountant - Remote Opportunity](https://www.linkedin.com/jobs/view/senior-accountant-remote-opportunity-at-sga-dental-partners-4496683178) | SGA Dental Partners | Richmond Hill, Georgia, United States | Full-time | Dec 24 |
+| [Part-Time Fractional Controller, Remote](https://www.linkedin.com/jobs/view/part-time-fractional-controller-remote-at-transpacific-holdings-4504951520) | TransPacific Holdings | United States | Full-time | Dec 24 |
+| [Insurance Agency Bookkeeper - REMOTE](https://www.linkedin.com/jobs/view/insurance-agency-bookkeeper-remote-at-wahve-llc-4494655223) | WAHVE LLC | United States | Full-time | Dec 24 |

@@ -1,0 +1,65 @@
+name: Daily update
+
+on:
+  schedule:
+    # Every day at 05:17 UTC.
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+    inputs:
+      lookback_days:
+        description: "Search postings from the last N days (leave empty for the configured value)"
+        required: false
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    name: Fetch new roles and publish
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+
+      - name: Check the topic file
+        run: python -m jobboard validate
+
+      - name: Fetch new roles and rebuild the pages
+        env:
+          METIX_KEY: ${{ secrets.METIX_KEY }}
+          LOOKBACK_DAYS: ${{ inputs.lookback_days }}
+        run: |
+          if [ -z "$METIX_KEY" ]; then
+            echo "::error::Add a repository secret named METIX_KEY. See docs/configuration.md."
+            exit 1
+          fi
+          if [[ "$LOOKBACK_DAYS" =~ ^[0-9]+$ ]]; then
+            python -m jobboard update --lookback-days "$LOOKBACK_DAYS"
+          else
+            python -m jobboard update
+          fi
+
+      - name: Commit the update
+        env:
+          COMMIT_NAME: ${{ vars.COMMIT_NAME || 'github-actions[bot]' }}
+          COMMIT_EMAIL: ${{ vars.COMMIT_EMAIL || '41898282+github-actions[bot]@users.noreply.github.com' }}
+        run: |
+          git add README.md jobs data archive
+          if git diff --cached --quiet; then
+            echo "Nothing changed today."
+            exit 0
+          fi
+          git config user.name "$COMMIT_NAME"
+          git config user.email "$COMMIT_EMAIL"
+          git commit -m "Daily update: $(date -u +%Y-%m-%d)"
+          git pull --rebase --autostash origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"

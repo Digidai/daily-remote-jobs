@@ -1,0 +1,24 @@
+name: Suggest an improvement
+description: A new category, better keywords, a filter, or a feature for the engine.
+title: "Suggestion: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you change?
+      description: For a category or keyword change, say which titles it should catch and which it should leave out.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why would it make the list better?
+    validations:
+      required: true
+  - type: checkboxes
+    id: help
+    attributes:
+      label: Would you like to work on it?
+      options:
+        - label: I can open a pull request

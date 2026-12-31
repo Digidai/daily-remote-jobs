@@ -1,0 +1,41 @@
+name: Report a listing
+description: A role is closed, in the wrong category, a duplicate, or looks like a scam.
+title: "Listing: "
+labels: ["listing"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping keep the list clean. The tables are rebuilt every day, so the fix is
+        usually a change to a filter in `config/topic.toml` rather than an edit to a row.
+  - type: input
+    id: role
+    attributes:
+      label: Role and company
+      placeholder: Senior Backend Engineer at Example Corp
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link from the list
+      placeholder: https://...
+    validations:
+      required: true
+  - type: dropdown
+    id: problem
+    attributes:
+      label: What is wrong?
+      options:
+        - The role is closed
+        - It is in the wrong category
+        - It does not belong in this list
+        - It is listed more than once
+        - It looks like a scam
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Anything else we should know?

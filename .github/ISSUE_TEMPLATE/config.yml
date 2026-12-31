@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Report a security problem
+    url: https://github.com/Digidai/daily-remote-jobs/security/advisories/new
+    about: Please report vulnerabilities privately, not in a public issue.
+  - name: Questions about the jobs API
+    url: https://platform.metix.ai/docs
+    about: Documentation for the Metix AI API that supplies the job data.

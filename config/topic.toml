@@ -1,0 +1,112 @@
+# Topic definition for Daily Remote Jobs.
+#
+# This file is the only thing that differs between the sister projects, so a
+# fork can become a list for another kind of job by editing it.
+# Check it with:  python -m jobboard validate
+# Field names and operators: https://platform.metix.ai/docs/api/jobs
+
+[topic]
+name = "Daily Remote Jobs"
+repo = "Digidai/daily-remote-jobs"
+noun = "remote jobs"
+tagline = "A curated list of remote jobs from around the world, refreshed every day."
+readme_rows_per_category = 8
+
+[window]
+# Postings from the last N days are searched on every run.
+lookback_days = 2
+# A role leaves the list this many days after it was posted.
+retention_days = 14
+
+[budget]
+# One API Credit buys 25 ids from a search or 5 records from a detail call.
+page_size = 25
+max_pages = 2
+details_per_category = 10
+target_per_category = 7
+max_details_per_run = 120
+
+[quality]
+# At most this many roles per company in one run, and in the list overall.
+company_cap_per_run = 2
+company_cap_total = 6
+# A company that fills this many results in one run is left out of searches
+# for throttle_days, so one bulk poster cannot crowd out everyone else.
+throttle_threshold = 5
+throttle_days = 7
+# The title itself has to say the role is remote.
+title_require = '(?i)\bremote\b|work[ -]from[ -]home|\bwfh\b|work from anywhere|\bdistributed\b'
+title_reject = '(?i)\bnot remote\b|\bno remote\b|\bnon[- ]remote\b|remote (sensing|control\b)'
+# Some source postings geocode the words "Fully remote" to a town of that name.
+location_reject = '^(Fully|Remote)\b'
+exclude_companies = []
+
+# Conditions every category search shares.
+[[base]]
+field = "title"
+match = "remote"
+
+# Categories are searched in this order and a role lands in the first one that
+# finds it, so narrower categories come first.
+
+[[category]]
+name = "Data and AI"
+slug = "data-ai"
+title_any = ["data", "analyst", "analytics", "machine learning", "AI", "scientist"]
+
+[[category]]
+name = "Software Engineering"
+slug = "software-engineering"
+title_any = ["engineer", "developer", "programmer", "architect", "devops", "SRE", "QA"]
+title_reject = '(?i)\bsales engineer|\bbusiness develop'
+
+[[category]]
+name = "Design"
+slug = "design"
+title_any = ["designer", "design", "UX", "UI", "illustrator", "animator"]
+title_reject = '(?i)instructional design|design engineer|interior'
+
+[[category]]
+name = "Product and Project Management"
+slug = "product-project"
+title_any = ["product manager", "product owner", "project manager", "program manager", "scrum master", "project coordinator"]
+
+[[category]]
+name = "Marketing and Content"
+slug = "marketing-content"
+title_any = ["marketing", "SEO", "content", "copywriter", "writer", "editor", "social media", "communications"]
+
+[[category]]
+name = "Sales and Business Development"
+slug = "sales"
+title_any = ["sales", "account executive", "business development", "account manager", "SDR", "BDR"]
+
+[[category]]
+name = "Customer Support and Success"
+slug = "customer-support"
+title_any = ["customer support", "customer success", "customer service", "customer experience", "support specialist", "technical support"]
+
+[[category]]
+name = "Finance and Accounting"
+slug = "finance-accounting"
+title_any = ["accountant", "accounting", "bookkeeper", "finance", "financial", "controller", "payroll", "tax"]
+
+[[category]]
+name = "People and Recruiting"
+slug = "people-recruiting"
+title_any = ["recruiter", "recruiting", "talent acquisition", "human resources", "HR", "people operations"]
+
+[[category]]
+name = "Operations and Administration"
+slug = "operations-admin"
+title_any = ["operations", "administrative", "executive assistant", "virtual assistant", "office manager", "coordinator"]
+
+[[category]]
+name = "Healthcare"
+slug = "healthcare"
+title_any = ["nurse", "therapist", "physician", "clinical", "medical", "pharmacist", "psychiatrist"]
+
+[[category]]
+name = "Legal and Compliance"
+slug = "legal-compliance"
+title_any = ["attorney", "lawyer", "paralegal", "counsel", "legal", "compliance"]

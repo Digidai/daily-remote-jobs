@@ -1,0 +1,97 @@
+{
+  "topic": "Daily Remote Jobs",
+  "updated": "2026-12-31",
+  "latest_batch": "2026-12-31",
+  "open_roles": 374,
+  "added_in_latest_batch": 374,
+  "companies": 283,
+  "countries": 40,
+  "lookback_days": 7,
+  "retention_days": 14,
+  "categories": [
+    {
+      "slug": "data-ai",
+      "name": "Data and AI",
+      "open_roles": 23,
+      "added_in_latest_batch": 23,
+      "market_postings": 754
+    },
+    {
+      "slug": "software-engineering",
+      "name": "Software Engineering",
+      "open_roles": 41,
+      "added_in_latest_batch": 41,
+      "market_postings": 859
+    },
+    {
+      "slug": "design",
+      "name": "Design",
+      "open_roles": 20,
+      "added_in_latest_batch": 20,
+      "market_postings": 60
+    },
+    {
+      "slug": "product-project",
+      "name": "Product and Project Management",
+      "open_roles": 33,
+      "added_in_latest_batch": 33,
+      "market_postings": 276
+    },
+    {
+      "slug": "marketing-content",
+      "name": "Marketing and Content",
+      "open_roles": 26,
+      "added_in_latest_batch": 26,
+      "market_postings": 189
+    },
+    {
+      "slug": "sales",
+      "name": "Sales and Business Development",
+      "open_roles": 38,
+      "added_in_latest_batch": 38,
+      "market_postings": 702
+    },
+    {
+      "slug": "customer-support",
+      "name": "Customer Support and Success",
+      "open_roles": 39,
+      "added_in_latest_batch": 39,
+      "market_postings": 213
+    },
+    {
+      "slug": "finance-accounting",
+      "name": "Finance and Accounting",
+      "open_roles": 33,
+      "added_in_latest_batch": 33,
+      "market_postings": 222
+    },
+    {
+      "slug": "people-recruiting",
+      "name": "People and Recruiting",
+      "open_roles": 47,
+      "added_in_latest_batch": 47,
+      "market_postings": 122
+    },
+    {
+      "slug": "operations-admin",
+      "name": "Operations and Administration",
+      "open_roles": 30,
+      "added_in_latest_batch": 30,
+      "market_postings": 216
+    },
+    {
+      "slug": "healthcare",
+      "name": "Healthcare",
+      "open_roles": 33,
+      "added_in_latest_batch": 33,
+      "market_postings": 390
+    },
+    {
+      "slug": "legal-compliance",
+      "name": "Legal and Compliance",
+      "open_roles": 11,
+      "added_in_latest_batch": 11,
+      "market_postings": 262
+    }
+  ]
+}

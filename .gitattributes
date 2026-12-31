@@ -1,0 +1,7 @@
+* text=auto eol=lf
+
+# Files rewritten by the daily update. Collapsed in diffs and left out of language stats.
+jobs/*.md linguist-generated=true
+archive/**/*.md linguist-generated=true
+data/*.json linguist-generated=true
+data/*.csv linguist-generated=true
