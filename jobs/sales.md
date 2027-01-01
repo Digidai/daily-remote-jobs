@@ -1,11 +1,13 @@
 # Sales and Business Development
 
-Open remote jobs in this category: 44. Newest first. Updated December 31, 2026.
+Open remote jobs in this category: 46. Newest first. Updated January 1, 2027.
 
 [Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-remote-jobs)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Business Development Coordinator (Remote)](https://www.linkedin.com/jobs/view/business-development-coordinator-remote-at-solv-energy-4507549099) | SOLV Energy | Kentucky, United States <sub>+5 more</sub> | Full-time | Dec 31 |
+| [Account Executive - US Remote](https://www.linkedin.com/jobs/view/account-executive-us-remote-at-zesty-4494280555) | Zesty | New York, United States | Full-time | Dec 31 |
 | [Account Executive - Splunk - Premier Accounts (Remote)](https://www.linkedin.com/jobs/view/account-executive-splunk-premier-accounts-remote-at-cisco-4499068301) | Cisco | Boston, Massachusetts, United States <sub>+1 more</sub> | Full-time | Dec 30 |
 | [Account Executive - Splunk, FSI (Remote)](https://www.linkedin.com/jobs/view/account-executive-splunk-fsi-remote-at-cisco-4499065457) | Cisco | Salt Lake City, Utah, United States | Full-time | Dec 30 |
 | [Field Account Executive - Norwegian Speaking (Remote)](https://www.linkedin.com/jobs/view/field-account-executive-norwegian-speaking-remote-at-classpass-4500041073) | ClassPass | Sweden | Full-time | Dec 30 |

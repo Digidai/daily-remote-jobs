@@ -1,11 +1,19 @@
 # Data and AI
 
-Open remote jobs in this category: 32. Newest first. Updated December 31, 2026.
+Open remote jobs in this category: 40. Newest first. Updated January 1, 2027.
 
 [Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-remote-jobs)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Sr Analyst- Marketing Analytics (remote)](https://www.linkedin.com/jobs/view/sr-analyst-marketing-analytics-remote-at-hallmark-cards-4499050831) | Hallmark Cards | Kansas City, Missouri, United States | Full-time | Dec 31 |
+| [Database &amp; Data Analytics Analyst (Remote)](https://www.linkedin.com/jobs/view/database-data-analytics-analyst-remote-at-navokaar-4507586101) | Navokaar | United States | Full-time | Dec 31 |
+| [Finance Data Analytics Specialist (Remote)](https://www.linkedin.com/jobs/view/finance-data-analytics-specialist-remote-at-ups-4506568573) | UPS | Louisville, Kentucky, United States | Full-time | Dec 31 |
+| [Senior Data Scientist (remote job)](https://www.linkedin.com/jobs/view/senior-data-scientist-remote-job-at-john-deere-4506540788) | John Deere | São Paulo, Brazil | Full-time | Dec 30 |
+| [Junior Machine Learning Engineer - Remote](https://www.linkedin.com/jobs/view/junior-machine-learning-engineer-remote-at-yo-ai-labs-4506510786)<br><sub>$20-$40/hr</sub> | YO AI Labs | New York, United States | Contract | Dec 30 |
+| [Sr Machine Learning Engineer - Remote](https://www.linkedin.com/jobs/view/sr-machine-learning-engineer-remote-at-yo-ai-labs-4506519308)<br><sub>$20-$40/hr</sub> | YO AI Labs | New York, United States | Contract | Dec 30 |
+| [Machine Learning Engineer - Remote](https://www.linkedin.com/jobs/view/machine-learning-engineer-remote-at-yo-it-consulting-4506528055) | YO IT Consulting | United States | Full-time | Dec 30 |
+| [Sr Machine Learning Engineer - Remote](https://www.linkedin.com/jobs/view/sr-machine-learning-engineer-remote-at-yo-it-consulting-4506515506) | YO IT Consulting | United States | Full-time | Dec 30 |
 | [Lead Data Scientist - Relevancy Sciences (P3764) (Remote available)](https://www.linkedin.com/jobs/view/lead-data-scientist-relevancy-sciences-p3764-remote-available-at-84-51%CB%9A-4439376454) | 84.51˚ | United States | Full-time | Dec 30 |
 | [Data Scientist, Pricing and Residual Value (Remote)](https://www.linkedin.com/jobs/view/data-scientist-pricing-and-residual-value-remote-at-cinch-4507353128) | Cinch | Jakarta, Indonesia | Full-time | Dec 30 |
 | [AI Researcher (Remote)](https://www.linkedin.com/jobs/view/ai-researcher-remote-at-cisco-4491551099) | Cisco | Seattle, Washington, United States | Full-time | Dec 30 |

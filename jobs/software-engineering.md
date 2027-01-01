@@ -1,17 +1,24 @@
 # Software Engineering
 
-Open remote jobs in this category: 50. Newest first. Updated December 31, 2026.
+Open remote jobs in this category: 57. Newest first. Updated January 1, 2027.
 
 [Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-remote-jobs)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Backend Developer -Remote](https://www.linkedin.com/jobs/view/backend-developer-remote-at-agilegrid-solutions-4507804053) | AgileGrid Solutions | United States | Full-time | Dec 31 |
+| [Application Architect (Remote)](https://www.linkedin.com/jobs/view/application-architect-remote-at-polaris-inc-4490185885) | Polaris Inc. | Medina, Minnesota, United States | Full-time | Dec 31 |
+| [Senior QA Tester- Remote](https://www.linkedin.com/jobs/view/senior-qa-tester-remote-at-remote-hunter-4506541275)<br><sub>$81.5k-$138.5k/yr</sub> | Remote Hunter | United States | Full-time | Dec 31 |
+| [Senior Statistical Programmer (Remote)](https://www.linkedin.com/jobs/view/senior-statistical-programmer-remote-at-everest-clinical-research-4500028411) | Everest Clinical Research | Bridgewater, New Jersey, United States | Full-time | Dec 30 |
+| [Senior QA Tester- Remote](https://www.linkedin.com/jobs/view/senior-qa-tester-remote-at-icf-4506507189) | ICF | Reston, Virginia, United States | Full-time | Dec 30 |
+| [DevOps Engineer (US Remote)](https://www.linkedin.com/jobs/view/devops-engineer-us-remote-at-motorola-solutions-4507305344) | Motorola Solutions | Illinois, United States | Full-time | Dec 30 |
+| [Lead zOS Systems Programmer - Remote](https://www.linkedin.com/jobs/view/lead-zos-systems-programmer-remote-at-truist-4482060709) | Truist | Atlanta, Georgia, United States <sub>+2 more</sub> | Full-time | Dec 30 |
 | [DevOps Engineer, Frontend (Fully Remote)](https://www.linkedin.com/jobs/view/devops-engineer-frontend-fully-remote-at-binance-4496876368) | Binance | Singapore <sub>+5 more</sub> | Full-time | Dec 30 |
 | [Software Developer (100% Remote)](https://www.linkedin.com/jobs/view/software-developer-100%25-remote-at-clearcaptions-llc-4484552840) | ClearCaptions, LLC | United States | Full-time | Dec 30 |
 | [QA Engineer - Core Database (remote)](https://www.linkedin.com/jobs/view/qa-engineer-core-database-remote-at-clickhouse-4507387027) | ClickHouse | Germany | Full-time | Dec 30 |
 | [Solution Architect, Channel - Benelux (Remote)](https://www.linkedin.com/jobs/view/solution-architect-channel-benelux-remote-at-crowdstrike-4497430725) | CrowdStrike | Netherlands <sub>+1 more</sub> | Full-time | Dec 30 |
 | [Appian Developer (Remote)](https://www.linkedin.com/jobs/view/appian-developer-remote-at-govcio-4490174609) | GovCIO | United States | Full-time | Dec 30 |
-| [Senior zOS System Programmer - Remote](https://www.linkedin.com/jobs/view/senior-zos-system-programmer-remote-at-truist-4483580641) | Truist | Charlotte, North Carolina, United States <sub>+1 more</sub> | Full-time | Dec 30 |
+| [Senior zOS System Programmer - Remote](https://www.linkedin.com/jobs/view/senior-zos-system-programmer-remote-at-truist-4483580641) | Truist | Charlotte, North Carolina, United States <sub>+2 more</sub> | Full-time | Dec 30 |
 | [Agentic AI Architect REMOTE](https://www.linkedin.com/jobs/view/agentic-ai-architect-remote-at-xms-solutions-inc-4481604419) | XMS Solutions, Inc. | Washington, District of Columbia, United States | Full-time | Dec 30 |
 | [DevOps - Remote Work](https://www.linkedin.com/jobs/view/devops-remote-work-at-bairesdev-4505583652) | BairesDev | federal district, Venezuela | Full-time | Dec 29 |
 | [Remote Senior Developer/Architect C#/JS - CodeMerx](https://www.linkedin.com/jobs/view/remote-senior-developer-architect-c%23-js-codemerx-at-codemerx-4505022303) | CodeMerx | Bulgaria | Full-time | Dec 29 |

@@ -1,11 +1,16 @@
 # Operations and Administration
 
-Open remote jobs in this category: 36. Newest first. Updated December 31, 2026.
+Open remote jobs in this category: 41. Newest first. Updated January 1, 2027.
 
 [Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-remote-jobs)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Virtual Data Entry Assistant (Fully Remote)](https://www.linkedin.com/jobs/view/virtual-data-entry-assistant-fully-remote-at-claire-murphy-consulting-limited-4507810095)<br><sub>$18-$24/hr</sub> | Claire Murphy Consulting Limited | United States | Full-time | Dec 31 |
+| [Remote Virtual Assistant](https://www.linkedin.com/jobs/view/remote-virtual-assistant-at-abroadworks-4507060538)<br><sub>$3-$5/hr</sub> | AbroadWorks | Philippines | Full-time | Dec 30 |
+| [Remote Care Coordinator](https://www.linkedin.com/jobs/view/remote-care-coordinator-at-actalent-4507303436)<br><sub>$16-$18/hr</sub> | Actalent | Kerrville, Texas, United States | Contract | Dec 30 |
+| [eDiscovery Coordinator (Remote)](https://www.linkedin.com/jobs/view/ediscovery-coordinator-remote-at-innovative-driven-4506531806)<br><sub>$75k-$115k/yr</sub> | Innovative Driven | New York, United States | Full-time | Dec 30 |
+| [Looking for virtual assistant for our travel agency- US ONLY (remote position)](https://www.linkedin.com/jobs/view/looking-for-virtual-assistant-for-our-travel-agency-us-only-remote-position-at-platileads-4506520939) | platileads | United States | Full-time | Dec 30 |
 | [Payor Change Coordinator- Remote](https://www.linkedin.com/jobs/view/payor-change-coordinator-remote-at-apria-4500091726) | Apria | United States | Full-time | Dec 30 |
 | [Executive Administrative Assistant (100% Remote)](https://www.linkedin.com/jobs/view/executive-administrative-assistant-100%25-remote-at-boldly-premium-executive-assistants-4507074128) | Boldly Premium Executive Assistants | United States | Part-time | Dec 30 |
 | [Executive Administrative Assistant (100% Remote, Part-time or Full-time)](https://www.linkedin.com/jobs/view/executive-administrative-assistant-100%25-remote-part-time-or-full-time-at-boldly-premium-executive-assistants-4507078056) | Boldly Premium Executive Assistants | United States | Full-time | Dec 30 |
@@ -27,7 +32,7 @@ Open remote jobs in this category: 36. Newest first. Updated December 31, 2026.
 | [Bilingual Virtual Executive Assistant (Remote)](https://www.linkedin.com/jobs/view/bilingual-virtual-executive-assistant-remote-at-viva-talent-4506825035) | Viva Talent | Costa Rica <sub>+5 more</sub> | Full-time | Dec 29 |
 | [Virtual Executive Assistant (Remote)](https://www.linkedin.com/jobs/view/virtual-executive-assistant-remote-at-viva-talent-4506820375) | Viva Talent | Colombia <sub>+2 more</sub> | Full-time | Dec 29 |
 | [Remote Sales &amp; Administrative Partner – English](https://www.linkedin.com/jobs/view/remote-sales-administrative-partner-%E2%80%93-english-at-1-clean-air-4506657601) | 1 Clean Air | Buenos Aires, Argentina | Full-time | Dec 28 |
-| [Remote Sales &amp; Administrative Specialist – English](https://www.linkedin.com/jobs/view/remote-sales-administrative-specialist-%E2%80%93-english-at-1-clean-air-4506665349) | 1 Clean Air | Casablanca, Casablanca-Settat, Morocco | Full-time | Dec 28 |
+| [Remote Sales &amp; Administrative Specialist – English](https://www.linkedin.com/jobs/view/remote-sales-administrative-specialist-%E2%80%93-english-at-1-clean-air-4506665349) | 1 Clean Air | Casablanca, Casablanca-Settat, Morocco <sub>+1 more</sub> | Full-time | Dec 28 |
 | [Administrative Records Specialist \| Remote](https://www.linkedin.com/jobs/view/administrative-records-specialist-remote-at-ropestone-global-4506692040) | Ropestone Global | Abu Dhabi, United Arab Emirates | Full-time | Dec 28 |
 | [Data Entry &amp; Administrative Assistant \| Remote](https://www.linkedin.com/jobs/view/data-entry-administrative-assistant-remote-at-ropestone-global-4506687122) | Ropestone Global | Abu Dhabi, United Arab Emirates | Full-time | Dec 28 |
 | [Remote Operations Analyst](https://www.linkedin.com/jobs/view/remote-operations-analyst-at-tohono-o-odham-nation-division-of-behavioral-health-4506654159) | TOHONO O'ODHAM NATION - DIVISION OF BEHAVIORAL HEALTH | Arkansas, United States | Full-time | Dec 28 |

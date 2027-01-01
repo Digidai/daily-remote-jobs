@@ -13,7 +13,7 @@ A list of remote jobs from around the world, refreshed every day by a GitHub Act
 Job data by [Metix AI](https://metix.ai/?utm_source=github&utm_medium=readme&utm_campaign=daily-remote-jobs), the AI recruiter for interview-ready candidates. The same jobs API is open to developers, so you can [run a list of your own](#run-your-own-list).
 
 <!-- BEGIN:summary -->
-**Last updated:** December 31, 2026 · **456** open roles · **456** added in the latest update · **338** companies · **45** countries
+**Last updated:** January 1, 2027 · **533** open roles · **77** added in the latest update · **381** companies · **46** countries
 <!-- END:summary -->
 
 [Browse by category](#browse-by-category) · [Latest roles](#latest-roles) · [How it works](#how-it-works) · [Use the data](#use-the-data) · [Run your own list](#run-your-own-list) · [More from Metix AI](#more-from-metix-ai)
@@ -23,18 +23,18 @@ Job data by [Metix AI](https://metix.ai/?utm_source=github&utm_medium=readme&utm
 <!-- BEGIN:categories -->
 | Category | Open roles | Added in latest update | New postings seen (2 days) |
 | --- | ---: | ---: | ---: |
-| [Data and AI](jobs/data-ai.md) | 32 | 32 | 176 |
-| [Software Engineering](jobs/software-engineering.md) | 50 | 50 | 217 |
-| [Design](jobs/design.md) | 23 | 23 | 9 |
-| [Product and Project Management](jobs/product-project.md) | 40 | 40 | 29 |
-| [Marketing and Content](jobs/marketing-content.md) | 35 | 35 | 38 |
-| [Sales and Business Development](jobs/sales.md) | 44 | 44 | 221 |
-| [Customer Support and Success](jobs/customer-support.md) | 48 | 48 | 49 |
-| [Finance and Accounting](jobs/finance-accounting.md) | 42 | 42 | 52 |
-| [People and Recruiting](jobs/people-recruiting.md) | 50 | 50 | 50 |
-| [Operations and Administration](jobs/operations-admin.md) | 36 | 36 | 71 |
-| [Healthcare](jobs/healthcare.md) | 38 | 38 | 94 |
-| [Legal and Compliance](jobs/legal-compliance.md) | 18 | 18 | 52 |
+| [Data and AI](jobs/data-ai.md) | 40 | 8 | 296 |
+| [Software Engineering](jobs/software-engineering.md) | 57 | 7 | 337 |
+| [Design](jobs/design.md) | 28 | 5 | 14 |
+| [Product and Project Management](jobs/product-project.md) | 44 | 4 | 49 |
+| [Marketing and Content](jobs/marketing-content.md) | 43 | 8 | 52 |
+| [Sales and Business Development](jobs/sales.md) | 46 | 2 | 318 |
+| [Customer Support and Success](jobs/customer-support.md) | 58 | 10 | 80 |
+| [Finance and Accounting](jobs/finance-accounting.md) | 50 | 8 | 72 |
+| [People and Recruiting](jobs/people-recruiting.md) | 56 | 6 | 48 |
+| [Operations and Administration](jobs/operations-admin.md) | 41 | 5 | 64 |
+| [Healthcare](jobs/healthcare.md) | 44 | 6 | 142 |
+| [Legal and Compliance](jobs/legal-compliance.md) | 26 | 8 | 55 |
 <!-- END:categories -->
 
 "New postings seen" is the number of postings the source matched for that category in the search window. The list keeps a sample of them, chosen as described in [How it works](#how-it-works).
@@ -48,181 +48,181 @@ The newest roles in each category. Open a category page for the full list.
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
-| [Lead Data Scientist - Relevancy Sciences (P3764) (Remote available)](https://www.linkedin.com/jobs/view/lead-data-scientist-relevancy-sciences-p3764-remote-available-at-84-51%CB%9A-4439376454) | 84.51˚ | United States | Full-time | Dec 30 |
-| [Data Scientist, Pricing and Residual Value (Remote)](https://www.linkedin.com/jobs/view/data-scientist-pricing-and-residual-value-remote-at-cinch-4507353128) | Cinch | Jakarta, Indonesia | Full-time | Dec 30 |
-| [AI Researcher (Remote)](https://www.linkedin.com/jobs/view/ai-researcher-remote-at-cisco-4491551099) | Cisco | Seattle, Washington, United States | Full-time | Dec 30 |
-| [Sr. Data Scientist (Remote, Romania or Spain)](https://www.linkedin.com/jobs/view/sr-data-scientist-remote-romania-or-spain-at-crowdstrike-4497459885) | CrowdStrike | Spain <sub>+1 more</sub> | Full-time | Dec 30 |
-| [REMOTE Senior Data Scientist](https://www.linkedin.com/jobs/view/remote-senior-data-scientist-at-cybercoders-4496499453)<br><sub>$190k-$200k/yr</sub> | CyberCoders | United States | Full-time | Dec 30 |
-| [Director, Analyst, Data Management Technology and Architecture for AI(Remote US)](https://gartner.wd5.myworkdayjobs.com/EXT/job/Remote---United-States/Director--Gartner-Analyst--Data-Quality_107052/apply?source=JB-10120)<br><sub>$148k-$175.5k/yr</sub> | Gartner | Stamford, Connecticut, United States | Full-time | Dec 30 |
-| [Freelance AI Data Annotator \| $130/hr Remote](https://www.linkedin.com/jobs/view/freelance-ai-data-annotator-%24130-hr-remote-at-perit-ai-yc-f26-4503665720) | Perit AI (YC F26) | Romania | Contract | Dec 30 |
-| [German AI Data Annotator \| $130/hr Remote](https://www.linkedin.com/jobs/view/german-ai-data-annotator-%24130-hr-remote-at-perit-ai-yc-f26-4504662265) | Perit AI (YC F26) | Poland | Contract | Dec 30 |
+| [Sr Analyst- Marketing Analytics (remote)](https://www.linkedin.com/jobs/view/sr-analyst-marketing-analytics-remote-at-hallmark-cards-4499050831) | Hallmark Cards | Kansas City, Missouri, United States | Full-time | Dec 31 |
+| [Database &amp; Data Analytics Analyst (Remote)](https://www.linkedin.com/jobs/view/database-data-analytics-analyst-remote-at-navokaar-4507586101) | Navokaar | United States | Full-time | Dec 31 |
+| [Finance Data Analytics Specialist (Remote)](https://www.linkedin.com/jobs/view/finance-data-analytics-specialist-remote-at-ups-4506568573) | UPS | Louisville, Kentucky, United States | Full-time | Dec 31 |
+| [Senior Data Scientist (remote job)](https://www.linkedin.com/jobs/view/senior-data-scientist-remote-job-at-john-deere-4506540788) | John Deere | São Paulo, Brazil | Full-time | Dec 30 |
+| [Junior Machine Learning Engineer - Remote](https://www.linkedin.com/jobs/view/junior-machine-learning-engineer-remote-at-yo-ai-labs-4506510786)<br><sub>$20-$40/hr</sub> | YO AI Labs | New York, United States | Contract | Dec 30 |
+| [Sr Machine Learning Engineer - Remote](https://www.linkedin.com/jobs/view/sr-machine-learning-engineer-remote-at-yo-ai-labs-4506519308)<br><sub>$20-$40/hr</sub> | YO AI Labs | New York, United States | Contract | Dec 30 |
+| [Machine Learning Engineer - Remote](https://www.linkedin.com/jobs/view/machine-learning-engineer-remote-at-yo-it-consulting-4506528055) | YO IT Consulting | United States | Full-time | Dec 30 |
+| [Sr Machine Learning Engineer - Remote](https://www.linkedin.com/jobs/view/sr-machine-learning-engineer-remote-at-yo-it-consulting-4506515506) | YO IT Consulting | United States | Full-time | Dec 30 |
 
-[See all 32 roles in Data and AI](jobs/data-ai.md)
+[See all 40 roles in Data and AI](jobs/data-ai.md)
 
 ### Software Engineering
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Backend Developer -Remote](https://www.linkedin.com/jobs/view/backend-developer-remote-at-agilegrid-solutions-4507804053) | AgileGrid Solutions | United States | Full-time | Dec 31 |
+| [Application Architect (Remote)](https://www.linkedin.com/jobs/view/application-architect-remote-at-polaris-inc-4490185885) | Polaris Inc. | Medina, Minnesota, United States | Full-time | Dec 31 |
+| [Senior QA Tester- Remote](https://www.linkedin.com/jobs/view/senior-qa-tester-remote-at-remote-hunter-4506541275)<br><sub>$81.5k-$138.5k/yr</sub> | Remote Hunter | United States | Full-time | Dec 31 |
+| [Senior Statistical Programmer (Remote)](https://www.linkedin.com/jobs/view/senior-statistical-programmer-remote-at-everest-clinical-research-4500028411) | Everest Clinical Research | Bridgewater, New Jersey, United States | Full-time | Dec 30 |
+| [Senior QA Tester- Remote](https://www.linkedin.com/jobs/view/senior-qa-tester-remote-at-icf-4506507189) | ICF | Reston, Virginia, United States | Full-time | Dec 30 |
+| [DevOps Engineer (US Remote)](https://www.linkedin.com/jobs/view/devops-engineer-us-remote-at-motorola-solutions-4507305344) | Motorola Solutions | Illinois, United States | Full-time | Dec 30 |
+| [Lead zOS Systems Programmer - Remote](https://www.linkedin.com/jobs/view/lead-zos-systems-programmer-remote-at-truist-4482060709) | Truist | Atlanta, Georgia, United States <sub>+2 more</sub> | Full-time | Dec 30 |
 | [DevOps Engineer, Frontend (Fully Remote)](https://www.linkedin.com/jobs/view/devops-engineer-frontend-fully-remote-at-binance-4496876368) | Binance | Singapore <sub>+5 more</sub> | Full-time | Dec 30 |
-| [Software Developer (100% Remote)](https://www.linkedin.com/jobs/view/software-developer-100%25-remote-at-clearcaptions-llc-4484552840) | ClearCaptions, LLC | United States | Full-time | Dec 30 |
-| [QA Engineer - Core Database (remote)](https://www.linkedin.com/jobs/view/qa-engineer-core-database-remote-at-clickhouse-4507387027) | ClickHouse | Germany | Full-time | Dec 30 |
-| [Solution Architect, Channel - Benelux (Remote)](https://www.linkedin.com/jobs/view/solution-architect-channel-benelux-remote-at-crowdstrike-4497430725) | CrowdStrike | Netherlands <sub>+1 more</sub> | Full-time | Dec 30 |
-| [Appian Developer (Remote)](https://www.linkedin.com/jobs/view/appian-developer-remote-at-govcio-4490174609) | GovCIO | United States | Full-time | Dec 30 |
-| [Senior zOS System Programmer - Remote](https://www.linkedin.com/jobs/view/senior-zos-system-programmer-remote-at-truist-4483580641) | Truist | Charlotte, North Carolina, United States <sub>+1 more</sub> | Full-time | Dec 30 |
-| [Agentic AI Architect REMOTE](https://www.linkedin.com/jobs/view/agentic-ai-architect-remote-at-xms-solutions-inc-4481604419) | XMS Solutions, Inc. | Washington, District of Columbia, United States | Full-time | Dec 30 |
-| [DevOps - Remote Work](https://www.linkedin.com/jobs/view/devops-remote-work-at-bairesdev-4505583652) | BairesDev | federal district, Venezuela | Full-time | Dec 29 |
 
-[See all 50 roles in Software Engineering](jobs/software-engineering.md)
+[See all 57 roles in Software Engineering](jobs/software-engineering.md)
 
 ### Design
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Substation Protection &amp; Control Designer - Remote](https://www.linkedin.com/jobs/view/substation-protection-control-designer-remote-at-icf-4491455230) | ICF | Reston, Virginia, United States | Full-time | Dec 31 |
+| [Senior Graphic Designer - IntelliScript (Remote)](https://www.linkedin.com/jobs/view/senior-graphic-designer-intelliscript-remote-at-milliman-intelliscript-4497471249) | Milliman IntelliScript | Brookfield, Wisconsin, United States <sub>+1 more</sub> | Full-time | Dec 31 |
+| [Senior Project Manager (Remote) - Data Center Design &amp; Construction Projects](https://www.linkedin.com/jobs/view/senior-project-manager-remote-data-center-design-construction-projects-at-otak-4492209093) | Otak | United States | Full-time | Dec 31 |
+| [Sr. Designer Real Estate - Luxury Jewelry (REMOTE)](https://www.linkedin.com/jobs/view/sr-designer-real-estate-luxury-jewelry-remote-at-signet-jewelers-4481458763) | Signet Jewelers | Cleveland, United States | Full-time | Dec 31 |
+| [Remote Digital Designer &amp; Video Editor](https://www.linkedin.com/jobs/view/remote-digital-designer-video-editor-at-spoiledchild%E2%84%A2-4506536764) | SpoiledChild™ | United States | Full-time | Dec 30 |
 | [REMOTE Digital Designer (B2B Healthcare Industry)](https://www.linkedin.com/jobs/view/remote-digital-designer-b2b-healthcare-industry-at-creative-circle-4473683216)<br><sub>$50-$55/hr</sub> | Creative Circle | United States | Contract | Dec 30 |
 | [ServiceNow Architect - ITSM, CSM &amp; UI Builder (Remote - India)](https://www.linkedin.com/jobs/view/servicenow-architect-itsm-csm-ui-builder-remote-india-at-datalunix-4475560060) | DataLunix | India | Full-time | Dec 30 |
 | [Design Lead - UK (remote)](https://www.linkedin.com/jobs/view/design-lead-uk-remote-at-fanatics-4497479377) | Fanatics | Leeds, United Kingdom | Full-time | Dec 30 |
-| [Architectural Design Consultant (Remote \| $30–$50/hr)](https://www.linkedin.com/jobs/view/architectural-design-consultant-remote-%2430%E2%80%93%2450-hr-at-synthires-4502888623) | Synthires | London, United Kingdom | Contract | Dec 30 |
-| [Graphic Designer - Podcast &amp; Social (Remote \| Philippines)](https://www.linkedin.com/jobs/view/graphic-designer-podcast-social-remote-philippines-at-magentiq-4498477877) | magentIQ | Philippines | Full-time | Dec 29 |
-| [UI Software Developer - .Net - Remote](https://www.linkedin.com/jobs/view/ui-software-developer-net-remote-at-situsamc-4496829389) | SitusAMC | United States | Full-time | Dec 29 |
-| [Creative Designer (Philippines Remote)](https://www.linkedin.com/jobs/view/creative-designer-philippines-remote-at-turnitin-4489789315) | Turnitin | Metro Manila, Philippines | Full-time | Dec 29 |
-| [Graphic Designer \| $45/hr \| Remote](https://www.linkedin.com/jobs/view/graphic-designer-%2445-hr-remote-at-hirred-ai-4505525534) | Hirred AI | United States | Full-time | Dec 28 |
 
-[See all 23 roles in Design](jobs/design.md)
+[See all 28 roles in Design](jobs/design.md)
 
 ### Product and Project Management
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
-| [Product Owner I (Remote in WA, OR, ID)](https://www.linkedin.com/jobs/view/product-owner-i-remote-in-wa-or-id-at-gesa-credit-union-4492533788) | Gesa Credit Union | Richland, Washington, United States | Full-time | Dec 30 |
+| [Product Owner II (Remote in WA, OR, ID)](https://www.linkedin.com/jobs/view/product-owner-ii-remote-in-wa-or-id-at-gesa-credit-union-4492550287) | Gesa Credit Union | Spokane, Washington, United States <sub>+2 more</sub> | Full-time | Dec 31 |
+| [Sr. Product Owner (Remote in WA, OR, ID)](https://www.linkedin.com/jobs/view/sr-product-owner-remote-in-wa-or-id-at-gesa-credit-union-4492544383) | Gesa Credit Union | Spokane, Washington, United States <sub>+1 more</sub> | Full-time | Dec 31 |
+| [Project Coordinator - Remote - Nationwide](https://www.linkedin.com/jobs/view/project-coordinator-remote-nationwide-at-vituity-4497994585)<br><sub>$22-$28/hr</sub> | Vituity | United States | Full-time | Dec 31 |
+| [IS Program Manager - Remote](https://www.linkedin.com/jobs/view/is-program-manager-remote-at-providence-4506511081)<br><sub>$56.40-$89.04/hr</sub> | Providence | Oregon, United States <sub>+2 more</sub> | Full-time | Dec 30 |
+| [Product Owner I (Remote in WA, OR, ID)](https://www.linkedin.com/jobs/view/product-owner-i-remote-in-wa-or-id-at-gesa-credit-union-4492533788) | Gesa Credit Union | Richland, Washington, United States <sub>+1 more</sub> | Full-time | Dec 30 |
 | [Technical Project Manager (Remote)](https://www.linkedin.com/jobs/view/technical-project-manager-remote-at-govcio-4499898600) | GovCIO | United States | Full-time | Dec 30 |
 | [Bridge Project Manager - Remote!](https://www.linkedin.com/jobs/view/bridge-project-manager-remote%21-at-jobot-4499839209)<br><sub>$100k-$150k/yr</sub> | Jobot | Indianapolis, Indiana, United States | Full-time | Dec 30 |
 | [Senior Program Manager - Remote](https://www.linkedin.com/jobs/view/senior-program-manager-remote-at-pencil-4500066577) | Pencil | United States | Full-time | Dec 30 |
-| [Land Solutions Project Manager, Remote (Linear)](https://www.linkedin.com/jobs/view/land-solutions-project-manager-remote-linear-at-rvi-planning-%2B-landscape-architecture-4507524110) | RVi Planning + Landscape Architecture | Detroit, Michigan, United States <sub>+1 more</sub> | Full-time | Dec 30 |
-| [Program Manager - Secret (Remote)](https://www.linkedin.com/jobs/view/program-manager-secret-remote-at-vmd-corp-4507081188) | VMD Corp | McLean, Virginia, United States | Full-time | Dec 30 |
-| [Senior Project Manager – Field Operations (Remote)](https://www.linkedin.com/jobs/view/senior-project-manager-%E2%80%93-field-operations-remote-at-azurreo-4505021020) | Azurreo | Lebanon | Full-time | Dec 29 |
-| [Product Manager: Capital One Shopping (Remote-Eligible)](https://www.linkedin.com/jobs/view/product-manager-capital-one-shopping-remote-eligible-at-capital-one-4438639833) | Capital One | McLean, Virginia, United States <sub>+2 more</sub> | Full-time | Dec 29 |
 
-[See all 40 roles in Product and Project Management](jobs/product-project.md)
+[See all 44 roles in Product and Project Management](jobs/product-project.md)
 
 ### Marketing and Content
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
-| [Bid Writer - French speaking - Home Working/Remote](https://www.linkedin.com/jobs/view/bid-writer-french-speaking-home-working-remote-at-enterprise-mobility-4491147822) | Enterprise Mobility | United Kingdom | Full-time | Dec 30 |
-| [Semiconductor Industry Expert, Marketing &amp; Strategic Communications Consultancy ( REMOTE )](https://www.linkedin.com/jobs/view/semiconductor-industry-expert-marketing-strategic-communications-consultancy-remote-at-genesis-partners-4500906725) | Genesis Partners | Singapore | Full-time | Dec 30 |
-| [Content Strategist - IntelliScript (Remote)](https://www.linkedin.com/jobs/view/content-strategist-intelliscript-remote-at-milliman-intelliscript-4497466578) | Milliman IntelliScript | Chicago, Illinois, United States | Full-time | Dec 30 |
-| [Marketing Manager / Contract / Remote](https://www.linkedin.com/jobs/view/marketing-manager-contract-remote-at-motion-recruitment-4499454691)<br><sub>$46-$53/hr</sub> | Motion Recruitment | Arlington, Virginia, United States | Contract | Dec 30 |
-| [Senior Content Marketing Manager, Technical Content (Remote)](https://www.linkedin.com/jobs/view/senior-content-marketing-manager-technical-content-remote-at-myriad360-4507310049) | Myriad360 | New York, United States | Full-time | Dec 30 |
-| [Social Media Manager (Remote)](https://www.linkedin.com/jobs/view/social-media-manager-remote-at-rectorseal-4499033079) | RectorSeal | Houston, Texas, United States | Full-time | Dec 30 |
-| [Post-Production Editor (Remote \| $21–$45/hr)](https://www.linkedin.com/jobs/view/post-production-editor-remote-%2421%E2%80%93%2445-hr-at-synthires-4502893290)<br><sub>$20-$40/hr</sub> | Synthires | United States | Contract | Dec 30 |
-| [German Audio Transcript Editor (AI Training) – Remote](https://www.linkedin.com/jobs/view/german-audio-transcript-editor-ai-training-%E2%80%93-remote-at-alignerr-4507007079)<br><sub>$10-$35/hr</sub> | Alignerr | New York, United States | Contract | Dec 29 |
+| [Senior SEO Strategist (Remote)](https://www.linkedin.com/jobs/view/senior-seo-strategist-remote-at-proven-marketing-now-4506569560) | Proven Marketing Now | Colombia | Full-time | Dec 31 |
+| [Senior SEO Manager (Remote)](https://www.linkedin.com/jobs/view/senior-seo-manager-remote-at-silverback-strategies-4507850064)<br><sub>$90k-$110k/yr</sub> | Silverback Strategies | United States | Full-time | Dec 31 |
+| [Video Editor - Remote](https://www.linkedin.com/jobs/view/video-editor-remote-at-superworq-4506520366) | Superworq | United States | Full-time | Dec 31 |
+| [Lead Editor \| Remote - LATAM](https://www.linkedin.com/jobs/view/lead-editor-remote-latam-at-tubescience-4459111988) | TubeScience | Buenos Aires, Argentina | Full-time | Dec 31 |
+| [Remote Video Editor - Paid Social](https://www.linkedin.com/jobs/view/remote-video-editor-paid-social-at-healthy-metal-4507315612) | Healthy Metal | Argentina | Contract | Dec 30 |
+| [Photo Editor \| $45/hr \| Remote](https://www.linkedin.com/jobs/view/photo-editor-%2445-hr-remote-at-hirred-ai-4506529088) | Hirred AI | Texas, United States | Full-time | Dec 30 |
+| [Video Editor (Remote – India)](https://www.linkedin.com/jobs/view/video-editor-remote-%E2%80%93-india-at-ucm-global-talent-4506527079) | UCM Global Talent | India | Contract | Dec 30 |
+| [Bilingual Creative Copywriter (Remote)](https://www.linkedin.com/jobs/view/bilingual-creative-copywriter-remote-at-we-are-social-4507044521) | We Are Social | Kuwait <sub>+1 more</sub> | Contract | Dec 30 |
 
-[See all 35 roles in Marketing and Content](jobs/marketing-content.md)
+[See all 43 roles in Marketing and Content](jobs/marketing-content.md)
 
 ### Sales and Business Development
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Business Development Coordinator (Remote)](https://www.linkedin.com/jobs/view/business-development-coordinator-remote-at-solv-energy-4507549099) | SOLV Energy | Kentucky, United States <sub>+5 more</sub> | Full-time | Dec 31 |
+| [Account Executive - US Remote](https://www.linkedin.com/jobs/view/account-executive-us-remote-at-zesty-4494280555) | Zesty | New York, United States | Full-time | Dec 31 |
 | [Account Executive - Splunk - Premier Accounts (Remote)](https://www.linkedin.com/jobs/view/account-executive-splunk-premier-accounts-remote-at-cisco-4499068301) | Cisco | Boston, Massachusetts, United States <sub>+1 more</sub> | Full-time | Dec 30 |
 | [Account Executive - Splunk, FSI (Remote)](https://www.linkedin.com/jobs/view/account-executive-splunk-fsi-remote-at-cisco-4499065457) | Cisco | Salt Lake City, Utah, United States | Full-time | Dec 30 |
 | [Field Account Executive - Norwegian Speaking (Remote)](https://www.linkedin.com/jobs/view/field-account-executive-norwegian-speaking-remote-at-classpass-4500041073) | ClassPass | Sweden | Full-time | Dec 30 |
 | [Account Manager (Remote)](https://www.linkedin.com/jobs/view/account-manager-remote-at-club-feast-4507064298) | Club Feast | Philippines | Full-time | Dec 30 |
 | [Corporate Account Executive (Remote, PER)](https://www.linkedin.com/jobs/view/corporate-account-executive-remote-per-at-crowdstrike-4496875349) | CrowdStrike | Peru <sub>+1 more</sub> | Full-time | Dec 30 |
 | [Corporate Account Executive (Remote, UAE)](https://www.linkedin.com/jobs/view/corporate-account-executive-remote-uae-at-crowdstrike-4497422891) | CrowdStrike | United Arab Emirates | Full-time | Dec 30 |
-| [Enterprise Account Executive - Remote Eligible](https://www.linkedin.com/jobs/view/enterprise-account-executive-remote-eligible-at-flock-freight-4490157162) | Flock Freight | Chicago, Illinois, United States | Full-time | Dec 30 |
-| [Account Executive, Mid-Market (Remote)](https://www.golinks.io/careers.php?ashby_jid=d06e3b33-e1af-4c7e-9d79-923565ffa296&src=linkedin)<br><sub>$75k-$180k/yr</sub> | GoLinks | United States | Full-time | Dec 30 |
 
-[See all 44 roles in Sales and Business Development](jobs/sales.md)
+[See all 46 roles in Sales and Business Development](jobs/sales.md)
 
 ### Customer Support and Success
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
-| [Bilingual Specialist, Operations Support (Remote)](https://www.linkedin.com/jobs/view/bilingual-specialist-operations-support-remote-at-concentrix-4491110484) | Concentrix | Ontario, Canada | Full-time | Dec 30 |
-| [Customer Support Coordinator \| Remote](https://www.linkedin.com/jobs/view/customer-support-coordinator-remote-at-dream-career-network-4507340125)<br><sub>$45k-$75k/yr</sub> | Dream Career Network | Morgantown, West Virginia, United States | Full-time | Dec 30 |
-| [Remote \| Customer Support \| Cruise Specialist](https://www.linkedin.com/jobs/view/remote-customer-support-cruise-specialist-at-dream-career-network-4507339093)<br><sub>$45k-$65k/yr</sub> | Dream Career Network | Jacksonville, Florida, United States | Full-time | Dec 30 |
-| [Remote \| Travel Support Specialist](https://www.linkedin.com/jobs/view/remote-travel-support-specialist-at-dream-career-network-4507341368)<br><sub>$35k-$65k/yr</sub> | Dream Career Network | Seattle, Washington, United States | Full-time | Dec 30 |
-| [Travel Support Specialist \| Remote](https://www.linkedin.com/jobs/view/travel-support-specialist-remote-at-dream-career-network-4507345273)<br><sub>$35k-$65k/yr</sub> | Dream Career Network | Seattle, Washington, United States | Full-time | Dec 30 |
-| [Claims Support Specialist \| Remote](https://www.linkedin.com/jobs/view/claims-support-specialist-remote-at-edge-executive-assistants-4496209223) | Edge Executive Assistants | Honduras | Full-time | Dec 30 |
-| [NetCredit Customer Service Representative (Remote)](https://www.linkedin.com/jobs/view/netcredit-customer-service-representative-remote-at-enova-international-4507500257) | Enova International | Chicago, Illinois, United States | Full-time | Dec 30 |
-| [Technical Support Engineer - Remote APAC](https://www.linkedin.com/jobs/view/technical-support-engineer-remote-apac-at-factory-4475077551) | Factory | Sydney, New South Wales, Australia | Full-time | Dec 30 |
+| [Manager of Customer Success (Remote)](https://www.linkedin.com/jobs/view/manager-of-customer-success-remote-at-accuris-4490826474) | Accuris | United States | Full-time | Dec 31 |
+| [Czech-Speaking Customer Support Specialist (Remote in Portugal)](https://www.linkedin.com/jobs/view/czech-speaking-customer-support-specialist-remote-in-portugal-at-cbtalents-org-4506585124) | CBTalents.org | Lisbon, Portugal | Full-time | Dec 31 |
+| [Electrical Technical Support Specialist (Hybrid - 3 days onsite / 1 Day Remote)](https://www.linkedin.com/jobs/view/electrical-technical-support-specialist-hybrid-3-days-onsite-1-day-remote-at-matthews-international-4501817383) | Matthews International | Apopka, Florida, United States | Full-time | Dec 31 |
+| [Online Customer Experience Representative Remote](https://www.linkedin.com/jobs/view/online-customer-experience-representative-remote-at-pulse-4507819053) | PULSE | Riyadh, Saudi Arabia | Full-time | Dec 31 |
+| [Remote Role – Customer Experience Agent](https://www.linkedin.com/jobs/view/remote-role-%E2%80%93-customer-experience-agent-at-pulse-4507850137) | PULSE | Riyadh, Saudi Arabia | Full-time | Dec 31 |
+| [Customer Success Specialist - Remote](https://www.linkedin.com/jobs/view/customer-success-specialist-remote-at-sandhills-financial-group-4506528797) | Sandhills Financial Group | United States | Full-time | Dec 31 |
+| [Customer Success Manager - Remote](https://www.linkedin.com/jobs/view/customer-success-manager-remote-at-steer-4491765418) | Steer | Boston, Massachusetts, United States | Full-time | Dec 31 |
+| [Enterprise Customer Success Manager- Remote](https://www.linkedin.com/jobs/view/enterprise-customer-success-manager-remote-at-beyondtrust-4507071492) | BeyondTrust | Egypt | Full-time | Dec 30 |
 
-[See all 48 roles in Customer Support and Success](jobs/customer-support.md)
+[See all 58 roles in Customer Support and Success](jobs/customer-support.md)
 
 ### Finance and Accounting
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
-| [Staff Accountant (Remote-Centric Hybrid)](https://www.linkedin.com/jobs/view/staff-accountant-remote-centric-hybrid-at-amsurg-4484098305) | AMSURG | Nashville, Tennessee, United States | Full-time | Dec 30 |
-| [Senior Accountant - Tax - US Remote or Syracuse, Rochester, Watertown, Ithaca, NY office](https://www.linkedin.com/jobs/view/senior-accountant-tax-us-remote-or-syracuse-rochester-watertown-ithaca-ny-office-at-bowers-accountants-advisors-4499285498)<br><sub>$80k-$90k/yr</sub> | Bowers Accountants &amp; Advisors | Syracuse, New York, United States | Full-time | Dec 30 |
-| [Remote Bookkeeper](https://www.linkedin.com/jobs/view/remote-bookkeeper-at-cfs-4497499487)<br><sub>$44k-$64.5k/yr</sub> | CFS | Happy Valley, Oregon, United States | Full-time | Dec 30 |
-| [Cimpress Corporate Staff Accountant - Spain Remote](https://www.linkedin.com/jobs/view/cimpress-corporate-staff-accountant-spain-remote-at-cimpress-4499463146) | Cimpress | Spain | Full-time | Dec 30 |
-| [Inside Sales Rep – Financial (Remote)](https://www.linkedin.com/jobs/view/inside-sales-rep-%E2%80%93-financial-remote-at-concentrix-4507381007) | Concentrix | Home, Kansas, United States | Full-time | Dec 30 |
-| [Remote Financial Adviser- Bonus 50%](https://www.linkedin.com/jobs/view/remote-financial-adviser-bonus-50%25-at-ferguson-dean-4503211700)<br><sub>£60k-£85k/yr</sub> | Ferguson Dean | London, United Kingdom | Full-time | Dec 30 |
-| [Accountant - Remote Opportunity](https://www.linkedin.com/jobs/view/accountant-remote-opportunity-at-kforce-inc-4500022779)<br><sub>$65k-$75k/yr</sub> | Kforce Inc | St Louis, Missouri, United States | Full-time | Dec 30 |
-| [Finance &amp; Accounting Manager - 100% Remote](https://www.linkedin.com/jobs/view/finance-accounting-manager-100%25-remote-at-mavi-4499228559) | MAVI | Philippines | Full-time | Dec 30 |
+| [Tax Manager/Director (remote)](https://www.linkedin.com/jobs/view/tax-manager-director-remote-at-cla-cliftonlarsonallen-4491449856) | CLA (CliftonLarsonAllen) | Atlanta, Georgia, United States <sub>+2 more</sub> | Full-time | Dec 31 |
+| [Senior Accountant, Financial Reporting (Fully Remote - CPA required)](https://www.linkedin.com/jobs/view/senior-accountant-financial-reporting-fully-remote-cpa-required-at-firstpro-inc-4507316881) | firstPRO, Inc | United States | Full-time | Dec 31 |
+| [Controller (FT Remote)](https://www.linkedin.com/jobs/view/controller-ft-remote-at-remote-hunter-4506549039)<br><sub>$90k-$135k/yr</sub> | Remote Hunter | United States | Full-time | Dec 31 |
+| [various Part time remote accounting and finance roles](https://www.linkedin.com/jobs/view/various-part-time-remote-accounting-and-finance-roles-at-robert-half-4499430156)<br><sub>$45-$125/hr</sub> | Robert Half | Harrisburg, Pennsylvania, United States | Part-time | Dec 31 |
+| [Financial Solutions Consultant - Remote](https://www.linkedin.com/jobs/view/financial-solutions-consultant-remote-at-sandhills-financial-group-4506534474) | Sandhills Financial Group | United States | Full-time | Dec 31 |
+| [Accountant - Remote](https://www.linkedin.com/jobs/view/accountant-remote-at-superworq-4506509798) | Superworq | United States | Full-time | Dec 31 |
+| [REMOTE Senior Tax Accountant / Tax Supervisor - Better Growth - Low Hours](https://www.linkedin.com/jobs/view/remote-senior-tax-accountant-tax-supervisor-better-growth-low-hours-at-levelociti-4506547526) | LEVELOCITI | United States | Internship | Dec 30 |
+| [Financial Analyst (Remote)](https://www.linkedin.com/jobs/view/financial-analyst-remote-at-recruiterforge-4506506829)<br><sub>$60-$120/hr</sub> | RecruiterForge | United States | Contract | Dec 30 |
 
-[See all 42 roles in Finance and Accounting](jobs/finance-accounting.md)
+[See all 50 roles in Finance and Accounting](jobs/finance-accounting.md)
 
 ### People and Recruiting
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Corporate Recruiter (Remote)](https://www.linkedin.com/jobs/view/corporate-recruiter-remote-at-neumo-4507852164)<br><sub>$85k-$110k/yr</sub> | Neumo | Centreville, Virginia, United States | Full-time | Dec 31 |
+| [HR Manager - Italy (Remote)](https://www.linkedin.com/jobs/view/hr-manager-italy-remote-at-tag-software-group-4500045323) | TAG Software Group | Italy | Full-time | Dec 31 |
+| [Client Manager \| Full Desk Recruiter \| 100% Remote](https://www.linkedin.com/jobs/view/client-manager-full-desk-recruiter-100%25-remote-at-teema-4506572454)<br><sub>$100k-$300k/yr</sub> | TEEMA | United States <sub>+1 more</sub> | Full-time | Dec 31 |
+| [Recruiter (Remote-USA)](https://www.linkedin.com/jobs/view/recruiter-remote-usa-at-high-rise-financial-llc-4507054501) | High Rise Financial LLC | South Africa | Full-time | Dec 30 |
+| [Talent Acquisition Consultant – Remote](https://www.linkedin.com/jobs/view/talent-acquisition-consultant-%E2%80%93-remote-at-lifestyle-and-leadership-professionals-4506577230) | Lifestyle and Leadership Professionals | United States | Full-time | Dec 30 |
+| [Staffing Recruiter (Full-Time \| 100% Remote)](https://www.linkedin.com/jobs/view/staffing-recruiter-full-time-100%25-remote-at-rockstar-staffing-4507088281) | Rockstar Staffing | Caracas, Federal District, Venezuela | Full-time | Dec 30 |
 | [Remote HR Assistant](https://www.linkedin.com/jobs/view/remote-hr-assistant-at-careerscape-4505018259)<br><sub>$45k-$66k/yr</sub> | Careerscape | United States | Full-time | Dec 30 |
 | [Technical Recruiter (Remote EU, LATAM, NAMER)](https://www.linkedin.com/jobs/view/technical-recruiter-remote-eu-latam-namer-at-dualentry-4420459264) | DualEntry | United States | Full-time | Dec 30 |
-| [Remote Recruiter, Full-Time (Staffing Agency)](https://www.linkedin.com/jobs/view/remote-recruiter-full-time-staffing-agency-at-jba-international-4507073086) | JBA International | United States | Full-time | Dec 30 |
-| [【日本語バイリンガル】Japanese Bilingual Sr. Recruiter - Remote](https://www.linkedin.com/jobs/view/%E3%80%90%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%83%90%E3%82%A4%E3%83%AA%E3%83%B3%E3%82%AC%E3%83%AB%E3%80%91japanese-bilingual-sr-recruiter-remote-at-leverages-u-s-inc-4507315290)<br><sub>$70k-$90k/yr</sub> | Leverages U.S. Inc. | New York City, New York, United States | Full-time | Dec 30 |
-| [Data Transcriber (Deutsch) \| $60/hr Remote](https://www.linkedin.com/jobs/view/data-transcriber-deutsch-%2460-hr-remote-at-perit-ai-yc-f26-4502113478) | Perit AI (YC F26) | Austria | Contract | Dec 30 |
-| [Italian Data Transcriber \| $30/hr Remote](https://www.linkedin.com/jobs/view/italian-data-transcriber-%2430-hr-remote-at-perit-ai-yc-f26-4502141152) | Perit AI (YC F26) | Italy | Contract | Dec 30 |
-| [Senior Contract Recruiter (Remote, US)](https://www.linkedin.com/jobs/view/senior-contract-recruiter-remote-us-at-pie-insurance-4483597942) | Pie Insurance | United States | Contract | Dec 30 |
-| [REMOTE - Senior HR Representative](https://www.linkedin.com/jobs/view/remote-senior-hr-representative-at-ross-stores-inc-4497905172) | Ross Stores, Inc. | Dublin, California, United States | Full-time | Dec 30 |
 
-[See all 50 roles in People and Recruiting](jobs/people-recruiting.md)
+[See all 56 roles in People and Recruiting](jobs/people-recruiting.md)
 
 ### Operations and Administration
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Virtual Data Entry Assistant (Fully Remote)](https://www.linkedin.com/jobs/view/virtual-data-entry-assistant-fully-remote-at-claire-murphy-consulting-limited-4507810095)<br><sub>$18-$24/hr</sub> | Claire Murphy Consulting Limited | United States | Full-time | Dec 31 |
+| [Remote Virtual Assistant](https://www.linkedin.com/jobs/view/remote-virtual-assistant-at-abroadworks-4507060538)<br><sub>$3-$5/hr</sub> | AbroadWorks | Philippines | Full-time | Dec 30 |
+| [Remote Care Coordinator](https://www.linkedin.com/jobs/view/remote-care-coordinator-at-actalent-4507303436)<br><sub>$16-$18/hr</sub> | Actalent | Kerrville, Texas, United States | Contract | Dec 30 |
+| [eDiscovery Coordinator (Remote)](https://www.linkedin.com/jobs/view/ediscovery-coordinator-remote-at-innovative-driven-4506531806)<br><sub>$75k-$115k/yr</sub> | Innovative Driven | New York, United States | Full-time | Dec 30 |
+| [Looking for virtual assistant for our travel agency- US ONLY (remote position)](https://www.linkedin.com/jobs/view/looking-for-virtual-assistant-for-our-travel-agency-us-only-remote-position-at-platileads-4506520939) | platileads | United States | Full-time | Dec 30 |
 | [Payor Change Coordinator- Remote](https://www.linkedin.com/jobs/view/payor-change-coordinator-remote-at-apria-4500091726) | Apria | United States | Full-time | Dec 30 |
 | [Executive Administrative Assistant (100% Remote)](https://www.linkedin.com/jobs/view/executive-administrative-assistant-100%25-remote-at-boldly-premium-executive-assistants-4507074128) | Boldly Premium Executive Assistants | United States | Part-time | Dec 30 |
 | [Executive Administrative Assistant (100% Remote, Part-time or Full-time)](https://www.linkedin.com/jobs/view/executive-administrative-assistant-100%25-remote-part-time-or-full-time-at-boldly-premium-executive-assistants-4507078056) | Boldly Premium Executive Assistants | United States | Full-time | Dec 30 |
-| [Executive Assistant (100% Remote, Part-time or Full-time)](https://www.linkedin.com/jobs/view/executive-assistant-100%25-remote-part-time-or-full-time-at-boldly-premium-executive-assistants-4507503135) | Boldly Premium Executive Assistants | Pennsylvania, United States | Part-time | Dec 30 |
-| [Executive Assistant (100% Remote, Venture Capital Firm)](https://www.linkedin.com/jobs/view/executive-assistant-100%25-remote-venture-capital-firm-at-boldly-premium-executive-assistants-4507076098) | Boldly Premium Executive Assistants | Florida, United States <sub>+1 more</sub> | Full-time | Dec 30 |
-| [Remote Scheduling Coordinator](https://www.linkedin.com/jobs/view/remote-scheduling-coordinator-at-careerscape-4499959603)<br><sub>$48k-$64k/yr</sub> | Careerscape | United States | Full-time | Dec 30 |
-| [Benefits Administration Coordinator (Remote)](https://www.linkedin.com/jobs/view/benefits-administration-coordinator-remote-at-gallagher-4499297957)<br><sub>$39k-$76k/yr</sub> | Gallagher | Las Vegas, Nevada, United States | Full-time | Dec 30 |
-| [Administrative Records Specialist \| Remote](https://www.linkedin.com/jobs/view/administrative-records-specialist-remote-at-skypark-solutions-4507353243) | Skypark Solutions | Abu Dhabi, United Arab Emirates | Full-time | Dec 30 |
 
-[See all 36 roles in Operations and Administration](jobs/operations-admin.md)
+[See all 41 roles in Operations and Administration](jobs/operations-admin.md)
 
 ### Healthcare
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Psychiatrist - Remote](https://www.linkedin.com/jobs/view/psychiatrist-remote-at-betterhelp-4404428291) | BetterHelp | United States | Contract | Dec 31 |
+| [Consultant Psychiatrist (Remote telehealth role)](https://www.linkedin.com/jobs/view/consultant-psychiatrist-remote-telehealth-role-at-each-4498348442) | Each | New South Wales, Australia | Part-time | Dec 31 |
+| [Remote Psychiatrist (MD/DO) - Deleware](https://www.linkedin.com/jobs/view/remote-psychiatrist-md-do-deleware-at-mydigitalwork-4507841010) | MyDigitalWork | Dover, Delaware, United States | Part-time | Dec 31 |
+| [Remote Psychiatrist (MD/DO) - North Carolina](https://www.linkedin.com/jobs/view/remote-psychiatrist-md-do-north-carolina-at-mydigitalwork-4507839125) | MyDigitalWork | Greensboro, North Carolina, United States | Part-time | Dec 31 |
+| [Pharmacist- Remote- Full Time Variable](https://capefearvalley.wd1.myworkdayjobs.com/CFV/job/CFV/Pharmacist--Full-Time-Days_38053) | Cape Fear Valley Health | Fayetteville, North Carolina, United States | Full-time | Dec 30 |
+| [Supervising Physician - Remote](https://www.linkedin.com/jobs/view/supervising-physician-remote-at-peachtree-immediate-care-4483761531) | Peachtree Immediate Care | Atlanta, Georgia, United States | Part-time | Dec 30 |
 | [(Senior) Patient Safety Physician, Medical Safety Physician - CRM (Remote)](https://www.linkedin.com/jobs/view/senior-patient-safety-physician-medical-safety-physician-crm-remote-at-boehringer-ingelheim-4490126594) | Boehringer Ingelheim | Ridgefield, Connecticut, United States | Full-time | Dec 30 |
 | [Pharmacist - Remote, Per Diem, Variable](https://www.linkedin.com/jobs/view/pharmacist-remote-per-diem-variable-at-cape-fear-valley-health-4486920915) | Cape Fear Valley Health | Fayetteville, North Carolina, United States | Part-time | Dec 30 |
-| [Director, Clinical Science (remote)](https://www.linkedin.com/jobs/view/director-clinical-science-remote-at-eli-lilly-and-company-4491527812) | Eli Lilly and Company | Boston, Massachusetts, United States | Full-time | Dec 30 |
-| [Clinical Psychiatrist - In-person/Remote hybrid](https://jobs.lever.co/lifestance/fa8f98ac-9318-45fd-9633-5bbf8ca373a0/apply?lever-source=LinkedIn&source=LinkedIn&lever-source=LinkedInJobs&source=LinkedIn&lever-source=LinkedInJobs&lever-source=LinkedInJobs)<br><sub>$244k-$337k/yr</sub> | LifeStance Health | Mount Pleasant, South Carolina, United States | Full-time | Dec 30 |
-| [Director-Clinical Chargemaster/Remote](https://www.linkedin.com/jobs/view/director-clinical-chargemaster-remote-at-mercy-4499883467) | Mercy | Chesterfield, Missouri, United States | Full-time | Dec 30 |
-| [Remote Clinical Psychologist - Texas](https://job-boards.greenhouse.io/prosperhealth/jobs/4982025007?gh_src=3e88cfa67us)<br><sub>$100k-$120k/yr</sub> | Prosper Health | United States | Contract | Dec 30 |
-| [Clinical Director - Nurse Practitioner Manager \| Remote (West Virginia)](https://www.linkedin.com/jobs/view/clinical-director-nurse-practitioner-manager-remote-west-virginia-at-seasoned-recruitment-4507300003) | Seasoned Recruitment | Charleston, West Virginia, United States <sub>+1 more</sub> | Internship | Dec 30 |
-| [Remote Psychiatrist (MD/DO) - Idaho](https://www.linkedin.com/jobs/view/remote-psychiatrist-md-do-idaho-at-talkiatry-4388456913)<br><sub>$325k-$375k/yr</sub> | Talkiatry | Boise, Idaho, United States | Full-time | Dec 30 |
 
-[See all 38 roles in Healthcare](jobs/healthcare.md)
+[See all 44 roles in Healthcare](jobs/healthcare.md)
 
 ### Legal and Compliance
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
-| [Regulatory Compliance Specialist- Remote](https://www.linkedin.com/jobs/view/regulatory-compliance-specialist-remote-at-emd-electronics-4498493697) | EMD Electronics | Branchburg, New Jersey, United States | Full-time | Dec 30 |
-| [Associate Attorney - Remote](https://www.linkedin.com/jobs/view/associate-attorney-remote-at-pinnacleconnect-llc-4441526648)<br><sub>$140k-$215k/yr</sub> | PinnacleConnect LLC | Nassau County, New York, United States | Full-time | Dec 30 |
-| [Litigation Attorney - Remote! - California](https://www.linkedin.com/jobs/view/litigation-attorney-remote%21-california-at-pinnacleconnect-llc-4428952798)<br><sub>$130k-$200k/yr</sub> | PinnacleConnect LLC | California, United States | Full-time | Dec 30 |
-| [Remote: Litigation Attorney](https://www.linkedin.com/jobs/view/remote-litigation-attorney-at-robert-half-4497522937)<br><sub>$75-$100/hr</sub> | Robert Half | California, United States | Full-time | Dec 30 |
-| [Corporate Legal Counsel (Remote \| $400K–$800K/year)](https://www.linkedin.com/jobs/view/corporate-legal-counsel-remote-%24400k%E2%80%93%24800k-year-at-synthires-4502879887)<br><sub>$400k-$800k/yr</sub> | Synthires | United States | Full-time | Dec 30 |
-| [Legal Counsel (Teradyne Robotics, NY Remote)](https://www.linkedin.com/jobs/view/legal-counsel-teradyne-robotics-ny-remote-at-universal-robots-4497461009) | Universal Robots | Albany, New York, United States | Full-time | Dec 30 |
-| [Family Law Attorney - Remote](https://www.linkedin.com/jobs/view/family-law-attorney-remote-at-ascendion-4505599089)<br><sub>$150k-$200k/yr</sub> | Ascendion | Chicago, Illinois, United States | Full-time | Dec 29 |
-| [Litigation Paralegal (Remote)](https://www.linkedin.com/jobs/view/litigation-paralegal-remote-at-axiom-4500729637) | Axiom | New York, United States | Full-time | Dec 29 |
+| [Full Remote Attorney](https://www.linkedin.com/jobs/view/full-remote-attorney-at-ascendion-4506572526)<br><sub>$150k-$200k/yr</sub> | Ascendion | Syosset, New York, United States | Full-time | Dec 31 |
+| [Fully Remote Attorney](https://www.linkedin.com/jobs/view/fully-remote-attorney-at-ascendion-4500170917)<br><sub>$160k-$250k/yr</sub> | Ascendion | California, United States | Full-time | Dec 31 |
+| [Paralegal III - Real Estate - Remote](https://www.linkedin.com/jobs/view/paralegal-iii-real-estate-remote-at-harbor-freight-tools-4494561907) | Harbor Freight Tools | Calabasas, California, United States | Full-time | Dec 31 |
+| [Senior Legal Counsel (Regulatory) - Remote](https://www.linkedin.com/jobs/view/senior-legal-counsel-regulatory-remote-at-prime-therapeutics-4491523896) | Prime Therapeutics | Minneapolis, Minnesota, United States | Full-time | Dec 31 |
+| [Remote Legal Assistant](https://www.linkedin.com/jobs/view/remote-legal-assistant-at-staffscout-4506568575) | StaffScout | South Africa <sub>+1 more</sub> | Full-time | Dec 31 |
+| [Remote Paralegal](https://www.linkedin.com/jobs/view/remote-paralegal-at-staffscout-4506578376) | StaffScout | South Africa | Full-time | Dec 31 |
+| [Legal Counsel (Remote) - United States](https://www.linkedin.com/jobs/view/legal-counsel-remote-united-states-at-valsoft-corporation-4484237100) | Valsoft Corporation | Florida, United States | Full-time | Dec 31 |
+| [Compliance Analyst (Remote)](https://www.linkedin.com/jobs/view/compliance-analyst-remote-at-recruiterforge-4506521611)<br><sub>$90k-$97k/yr</sub> | RecruiterForge | United States | Other | Dec 30 |
 
-[See all 18 roles in Legal and Compliance](jobs/legal-compliance.md)
+[See all 26 roles in Legal and Compliance](jobs/legal-compliance.md)
 <!-- END:latest -->
 
 ## How it works

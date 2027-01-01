@@ -1,11 +1,19 @@
 # Legal and Compliance
 
-Open remote jobs in this category: 18. Newest first. Updated December 31, 2026.
+Open remote jobs in this category: 26. Newest first. Updated January 1, 2027.
 
 [Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-remote-jobs)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Full Remote Attorney](https://www.linkedin.com/jobs/view/full-remote-attorney-at-ascendion-4506572526)<br><sub>$150k-$200k/yr</sub> | Ascendion | Syosset, New York, United States | Full-time | Dec 31 |
+| [Fully Remote Attorney](https://www.linkedin.com/jobs/view/fully-remote-attorney-at-ascendion-4500170917)<br><sub>$160k-$250k/yr</sub> | Ascendion | California, United States | Full-time | Dec 31 |
+| [Paralegal III - Real Estate - Remote](https://www.linkedin.com/jobs/view/paralegal-iii-real-estate-remote-at-harbor-freight-tools-4494561907) | Harbor Freight Tools | Calabasas, California, United States | Full-time | Dec 31 |
+| [Senior Legal Counsel (Regulatory) - Remote](https://www.linkedin.com/jobs/view/senior-legal-counsel-regulatory-remote-at-prime-therapeutics-4491523896) | Prime Therapeutics | Minneapolis, Minnesota, United States | Full-time | Dec 31 |
+| [Remote Legal Assistant](https://www.linkedin.com/jobs/view/remote-legal-assistant-at-staffscout-4506568575) | StaffScout | South Africa <sub>+1 more</sub> | Full-time | Dec 31 |
+| [Remote Paralegal](https://www.linkedin.com/jobs/view/remote-paralegal-at-staffscout-4506578376) | StaffScout | South Africa | Full-time | Dec 31 |
+| [Legal Counsel (Remote) - United States](https://www.linkedin.com/jobs/view/legal-counsel-remote-united-states-at-valsoft-corporation-4484237100) | Valsoft Corporation | Florida, United States | Full-time | Dec 31 |
+| [Compliance Analyst (Remote)](https://www.linkedin.com/jobs/view/compliance-analyst-remote-at-recruiterforge-4506521611)<br><sub>$90k-$97k/yr</sub> | RecruiterForge | United States | Other | Dec 30 |
 | [Regulatory Compliance Specialist- Remote](https://www.linkedin.com/jobs/view/regulatory-compliance-specialist-remote-at-emd-electronics-4498493697) | EMD Electronics | Branchburg, New Jersey, United States | Full-time | Dec 30 |
 | [Associate Attorney - Remote](https://www.linkedin.com/jobs/view/associate-attorney-remote-at-pinnacleconnect-llc-4441526648)<br><sub>$140k-$215k/yr</sub> | PinnacleConnect LLC | Nassau County, New York, United States | Full-time | Dec 30 |
 | [Litigation Attorney - Remote! - California](https://www.linkedin.com/jobs/view/litigation-attorney-remote%21-california-at-pinnacleconnect-llc-4428952798)<br><sub>$130k-$200k/yr</sub> | PinnacleConnect LLC | California, United States | Full-time | Dec 30 |

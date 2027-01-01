@@ -1,11 +1,19 @@
 # Finance and Accounting
 
-Open remote jobs in this category: 42. Newest first. Updated December 31, 2026.
+Open remote jobs in this category: 50. Newest first. Updated January 1, 2027.
 
 [Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-remote-jobs)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Tax Manager/Director (remote)](https://www.linkedin.com/jobs/view/tax-manager-director-remote-at-cla-cliftonlarsonallen-4491449856) | CLA (CliftonLarsonAllen) | Atlanta, Georgia, United States <sub>+2 more</sub> | Full-time | Dec 31 |
+| [Senior Accountant, Financial Reporting (Fully Remote - CPA required)](https://www.linkedin.com/jobs/view/senior-accountant-financial-reporting-fully-remote-cpa-required-at-firstpro-inc-4507316881) | firstPRO, Inc | United States | Full-time | Dec 31 |
+| [Controller (FT Remote)](https://www.linkedin.com/jobs/view/controller-ft-remote-at-remote-hunter-4506549039)<br><sub>$90k-$135k/yr</sub> | Remote Hunter | United States | Full-time | Dec 31 |
+| [various Part time remote accounting and finance roles](https://www.linkedin.com/jobs/view/various-part-time-remote-accounting-and-finance-roles-at-robert-half-4499430156)<br><sub>$45-$125/hr</sub> | Robert Half | Harrisburg, Pennsylvania, United States | Part-time | Dec 31 |
+| [Financial Solutions Consultant - Remote](https://www.linkedin.com/jobs/view/financial-solutions-consultant-remote-at-sandhills-financial-group-4506534474) | Sandhills Financial Group | United States | Full-time | Dec 31 |
+| [Accountant - Remote](https://www.linkedin.com/jobs/view/accountant-remote-at-superworq-4506509798) | Superworq | United States | Full-time | Dec 31 |
+| [REMOTE Senior Tax Accountant / Tax Supervisor - Better Growth - Low Hours](https://www.linkedin.com/jobs/view/remote-senior-tax-accountant-tax-supervisor-better-growth-low-hours-at-levelociti-4506547526) | LEVELOCITI | United States | Internship | Dec 30 |
+| [Financial Analyst (Remote)](https://www.linkedin.com/jobs/view/financial-analyst-remote-at-recruiterforge-4506506829)<br><sub>$60-$120/hr</sub> | RecruiterForge | United States | Contract | Dec 30 |
 | [Staff Accountant (Remote-Centric Hybrid)](https://www.linkedin.com/jobs/view/staff-accountant-remote-centric-hybrid-at-amsurg-4484098305) | AMSURG | Nashville, Tennessee, United States | Full-time | Dec 30 |
 | [Senior Accountant - Tax - US Remote or Syracuse, Rochester, Watertown, Ithaca, NY office](https://www.linkedin.com/jobs/view/senior-accountant-tax-us-remote-or-syracuse-rochester-watertown-ithaca-ny-office-at-bowers-accountants-advisors-4499285498)<br><sub>$80k-$90k/yr</sub> | Bowers Accountants &amp; Advisors | Syracuse, New York, United States | Full-time | Dec 30 |
 | [Remote Bookkeeper](https://www.linkedin.com/jobs/view/remote-bookkeeper-at-cfs-4497499487)<br><sub>$44k-$64.5k/yr</sub> | CFS | Happy Valley, Oregon, United States | Full-time | Dec 30 |

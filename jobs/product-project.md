@@ -1,12 +1,16 @@
 # Product and Project Management
 
-Open remote jobs in this category: 40. Newest first. Updated December 31, 2026.
+Open remote jobs in this category: 44. Newest first. Updated January 1, 2027.
 
 [Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-remote-jobs)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
-| [Product Owner I (Remote in WA, OR, ID)](https://www.linkedin.com/jobs/view/product-owner-i-remote-in-wa-or-id-at-gesa-credit-union-4492533788) | Gesa Credit Union | Richland, Washington, United States | Full-time | Dec 30 |
+| [Product Owner II (Remote in WA, OR, ID)](https://www.linkedin.com/jobs/view/product-owner-ii-remote-in-wa-or-id-at-gesa-credit-union-4492550287) | Gesa Credit Union | Spokane, Washington, United States <sub>+2 more</sub> | Full-time | Dec 31 |
+| [Sr. Product Owner (Remote in WA, OR, ID)](https://www.linkedin.com/jobs/view/sr-product-owner-remote-in-wa-or-id-at-gesa-credit-union-4492544383) | Gesa Credit Union | Spokane, Washington, United States <sub>+1 more</sub> | Full-time | Dec 31 |
+| [Project Coordinator - Remote - Nationwide](https://www.linkedin.com/jobs/view/project-coordinator-remote-nationwide-at-vituity-4497994585)<br><sub>$22-$28/hr</sub> | Vituity | United States | Full-time | Dec 31 |
+| [IS Program Manager - Remote](https://www.linkedin.com/jobs/view/is-program-manager-remote-at-providence-4506511081)<br><sub>$56.40-$89.04/hr</sub> | Providence | Oregon, United States <sub>+2 more</sub> | Full-time | Dec 30 |
+| [Product Owner I (Remote in WA, OR, ID)](https://www.linkedin.com/jobs/view/product-owner-i-remote-in-wa-or-id-at-gesa-credit-union-4492533788) | Gesa Credit Union | Richland, Washington, United States <sub>+1 more</sub> | Full-time | Dec 30 |
 | [Technical Project Manager (Remote)](https://www.linkedin.com/jobs/view/technical-project-manager-remote-at-govcio-4499898600) | GovCIO | United States | Full-time | Dec 30 |
 | [Bridge Project Manager - Remote!](https://www.linkedin.com/jobs/view/bridge-project-manager-remote%21-at-jobot-4499839209)<br><sub>$100k-$150k/yr</sub> | Jobot | Indianapolis, Indiana, United States | Full-time | Dec 30 |
 | [Senior Program Manager - Remote](https://www.linkedin.com/jobs/view/senior-program-manager-remote-at-pencil-4500066577) | Pencil | United States | Full-time | Dec 30 |

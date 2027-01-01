@@ -1,11 +1,16 @@
 # Design
 
-Open remote jobs in this category: 23. Newest first. Updated December 31, 2026.
+Open remote jobs in this category: 28. Newest first. Updated January 1, 2027.
 
 [Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-remote-jobs)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Substation Protection &amp; Control Designer - Remote](https://www.linkedin.com/jobs/view/substation-protection-control-designer-remote-at-icf-4491455230) | ICF | Reston, Virginia, United States | Full-time | Dec 31 |
+| [Senior Graphic Designer - IntelliScript (Remote)](https://www.linkedin.com/jobs/view/senior-graphic-designer-intelliscript-remote-at-milliman-intelliscript-4497471249) | Milliman IntelliScript | Brookfield, Wisconsin, United States <sub>+1 more</sub> | Full-time | Dec 31 |
+| [Senior Project Manager (Remote) - Data Center Design &amp; Construction Projects](https://www.linkedin.com/jobs/view/senior-project-manager-remote-data-center-design-construction-projects-at-otak-4492209093) | Otak | United States | Full-time | Dec 31 |
+| [Sr. Designer Real Estate - Luxury Jewelry (REMOTE)](https://www.linkedin.com/jobs/view/sr-designer-real-estate-luxury-jewelry-remote-at-signet-jewelers-4481458763) | Signet Jewelers | Cleveland, United States | Full-time | Dec 31 |
+| [Remote Digital Designer &amp; Video Editor](https://www.linkedin.com/jobs/view/remote-digital-designer-video-editor-at-spoiledchild%E2%84%A2-4506536764) | SpoiledChild™ | United States | Full-time | Dec 30 |
 | [REMOTE Digital Designer (B2B Healthcare Industry)](https://www.linkedin.com/jobs/view/remote-digital-designer-b2b-healthcare-industry-at-creative-circle-4473683216)<br><sub>$50-$55/hr</sub> | Creative Circle | United States | Contract | Dec 30 |
 | [ServiceNow Architect - ITSM, CSM &amp; UI Builder (Remote - India)](https://www.linkedin.com/jobs/view/servicenow-architect-itsm-csm-ui-builder-remote-india-at-datalunix-4475560060) | DataLunix | India | Full-time | Dec 30 |
 | [Design Lead - UK (remote)](https://www.linkedin.com/jobs/view/design-lead-uk-remote-at-fanatics-4497479377) | Fanatics | Leeds, United Kingdom | Full-time | Dec 30 |

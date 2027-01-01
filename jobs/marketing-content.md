@@ -1,16 +1,24 @@
 # Marketing and Content
 
-Open remote jobs in this category: 35. Newest first. Updated December 31, 2026.
+Open remote jobs in this category: 43. Newest first. Updated January 1, 2027.
 
 [Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-remote-jobs)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Senior SEO Strategist (Remote)](https://www.linkedin.com/jobs/view/senior-seo-strategist-remote-at-proven-marketing-now-4506569560) | Proven Marketing Now | Colombia | Full-time | Dec 31 |
+| [Senior SEO Manager (Remote)](https://www.linkedin.com/jobs/view/senior-seo-manager-remote-at-silverback-strategies-4507850064)<br><sub>$90k-$110k/yr</sub> | Silverback Strategies | United States | Full-time | Dec 31 |
+| [Video Editor - Remote](https://www.linkedin.com/jobs/view/video-editor-remote-at-superworq-4506520366) | Superworq | United States | Full-time | Dec 31 |
+| [Lead Editor \| Remote - LATAM](https://www.linkedin.com/jobs/view/lead-editor-remote-latam-at-tubescience-4459111988) | TubeScience | Buenos Aires, Argentina | Full-time | Dec 31 |
+| [Remote Video Editor - Paid Social](https://www.linkedin.com/jobs/view/remote-video-editor-paid-social-at-healthy-metal-4507315612) | Healthy Metal | Argentina | Contract | Dec 30 |
+| [Photo Editor \| $45/hr \| Remote](https://www.linkedin.com/jobs/view/photo-editor-%2445-hr-remote-at-hirred-ai-4506529088) | Hirred AI | Texas, United States | Full-time | Dec 30 |
+| [Video Editor (Remote – India)](https://www.linkedin.com/jobs/view/video-editor-remote-%E2%80%93-india-at-ucm-global-talent-4506527079) | UCM Global Talent | India | Contract | Dec 30 |
+| [Bilingual Creative Copywriter (Remote)](https://www.linkedin.com/jobs/view/bilingual-creative-copywriter-remote-at-we-are-social-4507044521) | We Are Social | Kuwait <sub>+1 more</sub> | Contract | Dec 30 |
 | [Bid Writer - French speaking - Home Working/Remote](https://www.linkedin.com/jobs/view/bid-writer-french-speaking-home-working-remote-at-enterprise-mobility-4491147822) | Enterprise Mobility | United Kingdom | Full-time | Dec 30 |
 | [Semiconductor Industry Expert, Marketing &amp; Strategic Communications Consultancy ( REMOTE )](https://www.linkedin.com/jobs/view/semiconductor-industry-expert-marketing-strategic-communications-consultancy-remote-at-genesis-partners-4500906725) | Genesis Partners | Singapore | Full-time | Dec 30 |
 | [Content Strategist - IntelliScript (Remote)](https://www.linkedin.com/jobs/view/content-strategist-intelliscript-remote-at-milliman-intelliscript-4497466578) | Milliman IntelliScript | Chicago, Illinois, United States | Full-time | Dec 30 |
 | [Marketing Manager / Contract / Remote](https://www.linkedin.com/jobs/view/marketing-manager-contract-remote-at-motion-recruitment-4499454691)<br><sub>$46-$53/hr</sub> | Motion Recruitment | Arlington, Virginia, United States | Contract | Dec 30 |
-| [Senior Content Marketing Manager, Technical Content (Remote)](https://www.linkedin.com/jobs/view/senior-content-marketing-manager-technical-content-remote-at-myriad360-4507310049) | Myriad360 | New York, United States | Full-time | Dec 30 |
+| [Senior Content Marketing Manager, Technical Content (Remote)](https://www.linkedin.com/jobs/view/senior-content-marketing-manager-technical-content-remote-at-myriad360-4507310049) | Myriad360 | New York, United States <sub>+1 more</sub> | Full-time | Dec 30 |
 | [Social Media Manager (Remote)](https://www.linkedin.com/jobs/view/social-media-manager-remote-at-rectorseal-4499033079) | RectorSeal | Houston, Texas, United States | Full-time | Dec 30 |
 | [Post-Production Editor (Remote \| $21–$45/hr)](https://www.linkedin.com/jobs/view/post-production-editor-remote-%2421%E2%80%93%2445-hr-at-synthires-4502893290)<br><sub>$20-$40/hr</sub> | Synthires | United States | Contract | Dec 30 |
 | [German Audio Transcript Editor (AI Training) – Remote](https://www.linkedin.com/jobs/view/german-audio-transcript-editor-ai-training-%E2%80%93-remote-at-alignerr-4507007079)<br><sub>$10-$35/hr</sub> | Alignerr | New York, United States | Contract | Dec 29 |

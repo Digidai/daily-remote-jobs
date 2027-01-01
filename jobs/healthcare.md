@@ -1,11 +1,17 @@
 # Healthcare
 
-Open remote jobs in this category: 38. Newest first. Updated December 31, 2026.
+Open remote jobs in this category: 44. Newest first. Updated January 1, 2027.
 
 [Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-remote-jobs)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Psychiatrist - Remote](https://www.linkedin.com/jobs/view/psychiatrist-remote-at-betterhelp-4404428291) | BetterHelp | United States | Contract | Dec 31 |
+| [Consultant Psychiatrist (Remote telehealth role)](https://www.linkedin.com/jobs/view/consultant-psychiatrist-remote-telehealth-role-at-each-4498348442) | Each | New South Wales, Australia | Part-time | Dec 31 |
+| [Remote Psychiatrist (MD/DO) - Deleware](https://www.linkedin.com/jobs/view/remote-psychiatrist-md-do-deleware-at-mydigitalwork-4507841010) | MyDigitalWork | Dover, Delaware, United States | Part-time | Dec 31 |
+| [Remote Psychiatrist (MD/DO) - North Carolina](https://www.linkedin.com/jobs/view/remote-psychiatrist-md-do-north-carolina-at-mydigitalwork-4507839125) | MyDigitalWork | Greensboro, North Carolina, United States | Part-time | Dec 31 |
+| [Pharmacist- Remote- Full Time Variable](https://capefearvalley.wd1.myworkdayjobs.com/CFV/job/CFV/Pharmacist--Full-Time-Days_38053) | Cape Fear Valley Health | Fayetteville, North Carolina, United States | Full-time | Dec 30 |
+| [Supervising Physician - Remote](https://www.linkedin.com/jobs/view/supervising-physician-remote-at-peachtree-immediate-care-4483761531) | Peachtree Immediate Care | Atlanta, Georgia, United States | Part-time | Dec 30 |
 | [(Senior) Patient Safety Physician, Medical Safety Physician - CRM (Remote)](https://www.linkedin.com/jobs/view/senior-patient-safety-physician-medical-safety-physician-crm-remote-at-boehringer-ingelheim-4490126594) | Boehringer Ingelheim | Ridgefield, Connecticut, United States | Full-time | Dec 30 |
 | [Pharmacist - Remote, Per Diem, Variable](https://www.linkedin.com/jobs/view/pharmacist-remote-per-diem-variable-at-cape-fear-valley-health-4486920915) | Cape Fear Valley Health | Fayetteville, North Carolina, United States | Part-time | Dec 30 |
 | [Director, Clinical Science (remote)](https://www.linkedin.com/jobs/view/director-clinical-science-remote-at-eli-lilly-and-company-4491527812) | Eli Lilly and Company | Boston, Massachusetts, United States | Full-time | Dec 30 |

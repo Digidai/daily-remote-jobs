@@ -1,11 +1,17 @@
 # People and Recruiting
 
-Open remote jobs in this category: 50. Newest first. Updated December 31, 2026.
+Open remote jobs in this category: 56. Newest first. Updated January 1, 2027.
 
 [Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-remote-jobs)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Corporate Recruiter (Remote)](https://www.linkedin.com/jobs/view/corporate-recruiter-remote-at-neumo-4507852164)<br><sub>$85k-$110k/yr</sub> | Neumo | Centreville, Virginia, United States | Full-time | Dec 31 |
+| [HR Manager - Italy (Remote)](https://www.linkedin.com/jobs/view/hr-manager-italy-remote-at-tag-software-group-4500045323) | TAG Software Group | Italy | Full-time | Dec 31 |
+| [Client Manager \| Full Desk Recruiter \| 100% Remote](https://www.linkedin.com/jobs/view/client-manager-full-desk-recruiter-100%25-remote-at-teema-4506572454)<br><sub>$100k-$300k/yr</sub> | TEEMA | United States <sub>+1 more</sub> | Full-time | Dec 31 |
+| [Recruiter (Remote-USA)](https://www.linkedin.com/jobs/view/recruiter-remote-usa-at-high-rise-financial-llc-4507054501) | High Rise Financial LLC | South Africa | Full-time | Dec 30 |
+| [Talent Acquisition Consultant – Remote](https://www.linkedin.com/jobs/view/talent-acquisition-consultant-%E2%80%93-remote-at-lifestyle-and-leadership-professionals-4506577230) | Lifestyle and Leadership Professionals | United States | Full-time | Dec 30 |
+| [Staffing Recruiter (Full-Time \| 100% Remote)](https://www.linkedin.com/jobs/view/staffing-recruiter-full-time-100%25-remote-at-rockstar-staffing-4507088281) | Rockstar Staffing | Caracas, Federal District, Venezuela | Full-time | Dec 30 |
 | [Remote HR Assistant](https://www.linkedin.com/jobs/view/remote-hr-assistant-at-careerscape-4505018259)<br><sub>$45k-$66k/yr</sub> | Careerscape | United States | Full-time | Dec 30 |
 | [Technical Recruiter (Remote EU, LATAM, NAMER)](https://www.linkedin.com/jobs/view/technical-recruiter-remote-eu-latam-namer-at-dualentry-4420459264) | DualEntry | United States | Full-time | Dec 30 |
 | [Remote Recruiter, Full-Time (Staffing Agency)](https://www.linkedin.com/jobs/view/remote-recruiter-full-time-staffing-agency-at-jba-international-4507073086) | JBA International | United States | Full-time | Dec 30 |

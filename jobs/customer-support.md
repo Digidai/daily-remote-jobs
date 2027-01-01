@@ -1,11 +1,21 @@
 # Customer Support and Success
 
-Open remote jobs in this category: 48. Newest first. Updated December 31, 2026.
+Open remote jobs in this category: 58. Newest first. Updated January 1, 2027.
 
 [Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-remote-jobs)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Manager of Customer Success (Remote)](https://www.linkedin.com/jobs/view/manager-of-customer-success-remote-at-accuris-4490826474) | Accuris | United States | Full-time | Dec 31 |
+| [Czech-Speaking Customer Support Specialist (Remote in Portugal)](https://www.linkedin.com/jobs/view/czech-speaking-customer-support-specialist-remote-in-portugal-at-cbtalents-org-4506585124) | CBTalents.org | Lisbon, Portugal | Full-time | Dec 31 |
+| [Electrical Technical Support Specialist (Hybrid - 3 days onsite / 1 Day Remote)](https://www.linkedin.com/jobs/view/electrical-technical-support-specialist-hybrid-3-days-onsite-1-day-remote-at-matthews-international-4501817383) | Matthews International | Apopka, Florida, United States | Full-time | Dec 31 |
+| [Online Customer Experience Representative Remote](https://www.linkedin.com/jobs/view/online-customer-experience-representative-remote-at-pulse-4507819053) | PULSE | Riyadh, Saudi Arabia | Full-time | Dec 31 |
+| [Remote Role – Customer Experience Agent](https://www.linkedin.com/jobs/view/remote-role-%E2%80%93-customer-experience-agent-at-pulse-4507850137) | PULSE | Riyadh, Saudi Arabia | Full-time | Dec 31 |
+| [Customer Success Specialist - Remote](https://www.linkedin.com/jobs/view/customer-success-specialist-remote-at-sandhills-financial-group-4506528797) | Sandhills Financial Group | United States | Full-time | Dec 31 |
+| [Customer Success Manager - Remote](https://www.linkedin.com/jobs/view/customer-success-manager-remote-at-steer-4491765418) | Steer | Boston, Massachusetts, United States | Full-time | Dec 31 |
+| [Enterprise Customer Success Manager- Remote](https://www.linkedin.com/jobs/view/enterprise-customer-success-manager-remote-at-beyondtrust-4507071492) | BeyondTrust | Egypt | Full-time | Dec 30 |
+| [Customer Success Consultant, Southern California (Remote)](https://www.linkedin.com/jobs/view/customer-success-consultant-southern-california-remote-at-cengage-4499376344) | Cengage | California, United States | Full-time | Dec 30 |
+| [Americas Customer Support Specialist(Full Remote)](https://www.linkedin.com/jobs/view/americas-customer-support-specialist-full-remote-at-omnichat-4506521054) | Omnichat | Malaysia | Full-time | Dec 30 |
 | [Bilingual Specialist, Operations Support (Remote)](https://www.linkedin.com/jobs/view/bilingual-specialist-operations-support-remote-at-concentrix-4491110484) | Concentrix | Ontario, Canada | Full-time | Dec 30 |
 | [Customer Support Coordinator \| Remote](https://www.linkedin.com/jobs/view/customer-support-coordinator-remote-at-dream-career-network-4507340125)<br><sub>$45k-$75k/yr</sub> | Dream Career Network | Morgantown, West Virginia, United States | Full-time | Dec 30 |
 | [Remote \| Customer Support \| Cruise Specialist](https://www.linkedin.com/jobs/view/remote-customer-support-cruise-specialist-at-dream-career-network-4507339093)<br><sub>$45k-$65k/yr</sub> | Dream Career Network | Jacksonville, Florida, United States | Full-time | Dec 30 |
