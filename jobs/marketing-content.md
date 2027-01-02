@@ -1,11 +1,21 @@
 # Marketing and Content
 
-Open remote jobs in this category: 43. Newest first. Updated January 1, 2027.
+Open remote jobs in this category: 53. Newest first. Updated January 2, 2027.
 
 [Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-remote-jobs)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Medical Education Content Specialist (remote)](https://www.linkedin.com/jobs/view/medical-education-content-specialist-remote-at-arthrex-4500404769) | Arthrex | United States | Full-time | Dec 31 |
+| [Marketing Assistant - REMOTE (part time)](https://www.linkedin.com/jobs/view/marketing-assistant-remote-part-time-at-gordian-staffing-careers-4504602319) | Gordian Staffing Careers | Mexico City, Mexico | Part-time | Dec 31 |
+| [Brand Ambassador &amp; Video Content Intern (Female, Remote) \| Infinity Wave AI \| InfinityWave](https://www.linkedin.com/jobs/view/brand-ambassador-video-content-intern-female-remote-infinity-wave-ai-infinitywave-at-infinity-wave-4507388018) | Infinity Wave | Lahore, Punjab, Pakistan | Internship | Dec 31 |
+| [Staff Product Engineer, Client Marketing - CANADA (Remote)](https://www.linkedin.com/jobs/view/staff-product-engineer-client-marketing-canada-remote-at-luxury-presence-4496256132) | Luxury Presence | Canada | Full-time | Dec 31 |
+| [Staff Product Manager, Marketing Automation - US (Remote)](https://www.linkedin.com/jobs/view/staff-product-manager-marketing-automation-us-remote-at-luxury-presence-4487329764)<br><sub>$170k-$200k/yr</sub> | Luxury Presence | United States | Full-time | Dec 31 |
+| [Senior Medical Writer (Remote - UK)](https://www.linkedin.com/jobs/view/senior-medical-writer-remote-uk-at-mms-4452720027) | MMS | Manchester, England, United Kingdom | Full-time | Dec 31 |
+| [Director, International Marketing (US remote)](https://www.linkedin.com/jobs/view/director-international-marketing-us-remote-at-motive-4497495697) | Motive | United States | Full-time | Dec 31 |
+| [Senior Local SEO Strategist (Remote)](https://www.linkedin.com/jobs/view/senior-local-seo-strategist-remote-at-proven-marketing-now-4506580204) | Proven Marketing Now | Brazil | Full-time | Dec 31 |
+| [Junior SEO Project Manager – Team Belgium (remote or office) - Permanent Position](https://www.linkedin.com/jobs/view/junior-seo-project-manager-%E2%80%93-team-belgium-remote-or-office-permanent-position-at-selectra-4501175501) | Selectra | Spain | Full-time | Dec 31 |
+| [Remote Content Analyst with French](https://www.linkedin.com/jobs/view/remote-content-analyst-with-french-at-tp-4506542056) | TP | Poland | Contract | Dec 31 |
 | [Senior SEO Strategist (Remote)](https://www.linkedin.com/jobs/view/senior-seo-strategist-remote-at-proven-marketing-now-4506569560) | Proven Marketing Now | Colombia | Full-time | Dec 31 |
 | [Senior SEO Manager (Remote)](https://www.linkedin.com/jobs/view/senior-seo-manager-remote-at-silverback-strategies-4507850064)<br><sub>$90k-$110k/yr</sub> | Silverback Strategies | United States | Full-time | Dec 31 |
 | [Video Editor - Remote](https://www.linkedin.com/jobs/view/video-editor-remote-at-superworq-4506520366) | Superworq | United States | Full-time | Dec 31 |

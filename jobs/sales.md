@@ -1,11 +1,17 @@
 # Sales and Business Development
 
-Open remote jobs in this category: 46. Newest first. Updated January 1, 2027.
+Open remote jobs in this category: 52. Newest first. Updated January 2, 2027.
 
 [Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-remote-jobs)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Account Executive, Mid-Market (Remote)](https://www.linkedin.com/jobs/view/account-executive-mid-market-remote-at-american-express-global-business-travel-4497965058) | American Express Global Business Travel | Chicago, Illinois, United States | Full-time | Dec 31 |
+| [Remote Retention Senior Account Executive](https://www.linkedin.com/jobs/view/remote-retention-senior-account-executive-at-dish-tv-4506551446) | DISH TV | Matthews, North Carolina, United States <sub>+1 more</sub> | Full-time | Dec 31 |
+| [Senior Account Executive - Remote Retention](https://www.linkedin.com/jobs/view/senior-account-executive-remote-retention-at-dish-tv-4506549468) | DISH TV | Fernandina Beach, Florida, United States <sub>+3 more</sub> | Full-time | Dec 31 |
+| [Account Manager Remote](https://www.linkedin.com/jobs/view/account-manager-remote-at-hamilton-by-gunnebo-4507833033)<br><sub>$100k-$120k/yr</sub> | Hamilton by Gunnebo | Milford, Ohio, United States | Full-time | Dec 31 |
+| [Director of Business Development (Remote)](https://www.linkedin.com/jobs/view/director-of-business-development-remote-at-m3-wake-research-4500002674) | M3 Wake Research | Raleigh, North Carolina, United States | Full-time | Dec 31 |
+| [Business Development Rep \| 100% Remote](https://www.linkedin.com/jobs/view/business-development-rep-100%25-remote-at-the-bill-lampe-group-inc-4506564722)<br><sub>$50k-$250k/yr</sub> | The Bill Lampe Group Inc. | Denver, Colorado, United States | Full-time | Dec 31 |
 | [Business Development Coordinator (Remote)](https://www.linkedin.com/jobs/view/business-development-coordinator-remote-at-solv-energy-4507549099) | SOLV Energy | Kentucky, United States <sub>+5 more</sub> | Full-time | Dec 31 |
 | [Account Executive - US Remote](https://www.linkedin.com/jobs/view/account-executive-us-remote-at-zesty-4494280555) | Zesty | New York, United States | Full-time | Dec 31 |
 | [Account Executive - Splunk - Premier Accounts (Remote)](https://www.linkedin.com/jobs/view/account-executive-splunk-premier-accounts-remote-at-cisco-4499068301) | Cisco | Boston, Massachusetts, United States <sub>+1 more</sub> | Full-time | Dec 30 |

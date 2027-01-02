@@ -1,11 +1,19 @@
 # Product and Project Management
 
-Open remote jobs in this category: 44. Newest first. Updated January 1, 2027.
+Open remote jobs in this category: 52. Newest first. Updated January 2, 2027.
 
 [Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-remote-jobs)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Product Marketing Manager (Remote)](https://www.linkedin.com/jobs/view/product-marketing-manager-remote-at-businessolver-4500487870) | Businessolver | United States | Full-time | Dec 31 |
+| [REMOTE Product Manager - Shopify Agency](https://www.linkedin.com/jobs/view/remote-product-manager-shopify-agency-at-cybercoders-4498326880)<br><sub>$120k-$150k/yr</sub> | CyberCoders | United States | Full-time | Dec 31 |
+| [Program Manager Contractor - Real Estate (Remote)](https://www.linkedin.com/jobs/view/program-manager-contractor-real-estate-remote-at-deloitte-4492050860) | Deloitte | Surprise, New Jersey, United States <sub>+2 more</sub> | Contract | Dec 31 |
+| [Senior Product Manager – Clinical (Hybrid/ Remote)](https://www.linkedin.com/jobs/view/senior-product-manager-%E2%80%93-clinical-hybrid-remote-at-kardium-inc-4499625399) | Kardium Inc. | United States | Full-time | Dec 31 |
+| [Associate Project Manager (Remote)](https://www.linkedin.com/jobs/view/associate-project-manager-remote-at-momentum-life-sciences-4500461643) | Momentum Life Sciences | United States | Full-time | Dec 31 |
+| [Project Manager \| Remote, USA](https://www.linkedin.com/jobs/view/project-manager-remote-usa-at-optiv-4500079906) | Optiv | Overland Park, Kansas, United States | Full-time | Dec 31 |
+| [Project Manager - 100% Remote](https://www.linkedin.com/jobs/view/project-manager-100%25-remote-at-pellera-technologies-4492222769) | Pellera Technologies | United States | Full-time | Dec 31 |
+| [Product Manager/Sr. Product Manager (Telephony &amp; Voice) - Remote (26-37)](https://www.linkedin.com/jobs/view/product-manager-sr-product-manager-telephony-voice-remote-26-37-at-spok-4506515982) | Spok | United States | Full-time | Dec 31 |
 | [Product Owner II (Remote in WA, OR, ID)](https://www.linkedin.com/jobs/view/product-owner-ii-remote-in-wa-or-id-at-gesa-credit-union-4492550287) | Gesa Credit Union | Spokane, Washington, United States <sub>+2 more</sub> | Full-time | Dec 31 |
 | [Sr. Product Owner (Remote in WA, OR, ID)](https://www.linkedin.com/jobs/view/sr-product-owner-remote-in-wa-or-id-at-gesa-credit-union-4492544383) | Gesa Credit Union | Spokane, Washington, United States <sub>+1 more</sub> | Full-time | Dec 31 |
 | [Project Coordinator - Remote - Nationwide](https://www.linkedin.com/jobs/view/project-coordinator-remote-nationwide-at-vituity-4497994585)<br><sub>$22-$28/hr</sub> | Vituity | United States | Full-time | Dec 31 |

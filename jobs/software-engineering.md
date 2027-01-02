@@ -1,11 +1,18 @@
 # Software Engineering
 
-Open remote jobs in this category: 57. Newest first. Updated January 1, 2027.
+Open remote jobs in this category: 64. Newest first. Updated January 2, 2027.
 
 [Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-remote-jobs)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Enterprise Security Architect (Open to Remote)](https://www.linkedin.com/jobs/view/enterprise-security-architect-open-to-remote-at-bankunited-4499057530)<br><sub>$170k-$190k/yr</sub> | BankUnited | Miami Lakes, Florida, United States | Full-time | Dec 31 |
+| [Sr. Customer Success Solutions Architect (Remote)](https://www.linkedin.com/jobs/view/sr-customer-success-solutions-architect-remote-at-cisco-4492220598) | Cisco | Boston, Massachusetts, United States <sub>+1 more</sub> | Full-time | Dec 31 |
+| [Java Full Stack Developer - Remote](https://www.linkedin.com/jobs/view/java-full-stack-developer-remote-at-quess-it-solutions-4502074821)<br><sub>₹1500k-₹1800k/yr</sub> | Quess IT Solutions | Bengaluru, Karnataka, India | Full-time | Dec 31 |
+| [Remote Full Stack Developer](https://www.linkedin.com/jobs/view/remote-full-stack-developer-at-turing-4506704014) | Turing | United States <sub>+2 more</sub> | Contract | Dec 31 |
+| [Remote Senior Software Developer](https://www.linkedin.com/jobs/view/remote-senior-software-developer-at-turing-4506592316) | Turing | United States <sub>+1 more</sub> | Contract | Dec 31 |
+| [100% Remote-NICE CXone Developer](https://www.linkedin.com/jobs/view/100%25-remote-nice-cxone-developer-at-ventures-unlimited-inc-4506237719) | Ventures Unlimited Inc | Detroit, Michigan, United States | Full-time | Dec 31 |
+| [Linux Systems Engineer \| Infrastruktur, Python, YOCTO, DevOps \| 50% Remote (mwd)](https://www.linkedin.com/jobs/view/linux-systems-engineer-infrastruktur-python-yocto-devops-50%25-remote-mwd-at-vesterling-ag-4500025034)<br><sub>€70k-€90k/yr</sub> | Vesterling AG | Germany | Full-time | Dec 31 |
 | [Backend Developer -Remote](https://www.linkedin.com/jobs/view/backend-developer-remote-at-agilegrid-solutions-4507804053) | AgileGrid Solutions | United States | Full-time | Dec 31 |
 | [Application Architect (Remote)](https://www.linkedin.com/jobs/view/application-architect-remote-at-polaris-inc-4490185885) | Polaris Inc. | Medina, Minnesota, United States | Full-time | Dec 31 |
 | [Senior QA Tester- Remote](https://www.linkedin.com/jobs/view/senior-qa-tester-remote-at-remote-hunter-4506541275)<br><sub>$81.5k-$138.5k/yr</sub> | Remote Hunter | United States | Full-time | Dec 31 |

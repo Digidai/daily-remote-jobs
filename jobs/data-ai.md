@@ -1,11 +1,17 @@
 # Data and AI
 
-Open remote jobs in this category: 40. Newest first. Updated January 1, 2027.
+Open remote jobs in this category: 46. Newest first. Updated January 2, 2027.
 
 [Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-remote-jobs)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Senior AI Engineer (Remote)](https://www.linkedin.com/jobs/view/senior-ai-engineer-remote-at-bookxchange-4506576505) | BookXchange | Colombia <sub>+1 more</sub> | Full-time | Dec 31 |
+| [Data Research Analyst, Health (Remote)](https://www.linkedin.com/jobs/view/data-research-analyst-health-remote-at-forbes-advisor-4500606160) | Forbes Advisor | Wilmington, Delaware, United States | Full-time | Dec 31 |
+| [Data Engineer (Remote)](https://www.linkedin.com/jobs/view/data-engineer-remote-at-govcio-4500206741) | GovCIO | United States | Full-time | Dec 31 |
+| [Senior Marketing Analytics Contractor / Contract / Remote](https://www.linkedin.com/jobs/view/senior-marketing-analytics-contractor-contract-remote-at-motion-recruitment-4499068262)<br><sub>$54.68/hr</sub> | Motion Recruitment | New York, United States | Contract | Dec 31 |
+| [Freelance AI Data Annotator (French Language) $80/hr Remote](https://www.linkedin.com/jobs/view/freelance-ai-data-annotator-french-language-%2480-hr-remote-at-perit-ai-yc-f26-4504973567) | Perit AI (YC F26) | Côte d'Ivoire <sub>+1 more</sub> | Contract | Dec 31 |
+| [Freelance AI Data Annotator (Spanish Language) $100/hr Remote](https://www.linkedin.com/jobs/view/freelance-ai-data-annotator-spanish-language-%24100-hr-remote-at-perit-ai-yc-f26-4502125805) | Perit AI (YC F26) | Portugal | Contract | Dec 31 |
 | [Sr Analyst- Marketing Analytics (remote)](https://www.linkedin.com/jobs/view/sr-analyst-marketing-analytics-remote-at-hallmark-cards-4499050831) | Hallmark Cards | Kansas City, Missouri, United States | Full-time | Dec 31 |
 | [Database &amp; Data Analytics Analyst (Remote)](https://www.linkedin.com/jobs/view/database-data-analytics-analyst-remote-at-navokaar-4507586101) | Navokaar | United States | Full-time | Dec 31 |
 | [Finance Data Analytics Specialist (Remote)](https://www.linkedin.com/jobs/view/finance-data-analytics-specialist-remote-at-ups-4506568573) | UPS | Louisville, Kentucky, United States | Full-time | Dec 31 |
@@ -16,7 +22,7 @@ Open remote jobs in this category: 40. Newest first. Updated January 1, 2027.
 | [Sr Machine Learning Engineer - Remote](https://www.linkedin.com/jobs/view/sr-machine-learning-engineer-remote-at-yo-it-consulting-4506515506) | YO IT Consulting | United States | Full-time | Dec 30 |
 | [Lead Data Scientist - Relevancy Sciences (P3764) (Remote available)](https://www.linkedin.com/jobs/view/lead-data-scientist-relevancy-sciences-p3764-remote-available-at-84-51%CB%9A-4439376454) | 84.51˚ | United States | Full-time | Dec 30 |
 | [Data Scientist, Pricing and Residual Value (Remote)](https://www.linkedin.com/jobs/view/data-scientist-pricing-and-residual-value-remote-at-cinch-4507353128) | Cinch | Jakarta, Indonesia | Full-time | Dec 30 |
-| [AI Researcher (Remote)](https://www.linkedin.com/jobs/view/ai-researcher-remote-at-cisco-4491551099) | Cisco | Seattle, Washington, United States | Full-time | Dec 30 |
+| [AI Researcher (Remote)](https://www.linkedin.com/jobs/view/ai-researcher-remote-at-cisco-4491551099) | Cisco | Seattle, Washington, United States <sub>+1 more</sub> | Full-time | Dec 30 |
 | [Sr. Data Scientist (Remote, Romania or Spain)](https://www.linkedin.com/jobs/view/sr-data-scientist-remote-romania-or-spain-at-crowdstrike-4497459885) | CrowdStrike | Spain <sub>+1 more</sub> | Full-time | Dec 30 |
 | [REMOTE Senior Data Scientist](https://www.linkedin.com/jobs/view/remote-senior-data-scientist-at-cybercoders-4496499453)<br><sub>$190k-$200k/yr</sub> | CyberCoders | United States | Full-time | Dec 30 |
 | [Director, Analyst, Data Management Technology and Architecture for AI(Remote US)](https://gartner.wd5.myworkdayjobs.com/EXT/job/Remote---United-States/Director--Gartner-Analyst--Data-Quality_107052/apply?source=JB-10120)<br><sub>$148k-$175.5k/yr</sub> | Gartner | Stamford, Connecticut, United States | Full-time | Dec 30 |

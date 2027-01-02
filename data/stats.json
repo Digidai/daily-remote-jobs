@@ -1,98 +1,98 @@
 {
   "topic": "Daily Remote Jobs",
   "source": "Metix AI (https://metix.ai)",
-  "updated": "2027-01-01",
-  "latest_batch": "2027-01-01",
-  "open_roles": 533,
-  "added_in_latest_batch": 77,
-  "companies": 381,
-  "countries": 46,
+  "updated": "2027-01-02",
+  "latest_batch": "2027-01-02",
+  "open_roles": 604,
+  "added_in_latest_batch": 71,
+  "companies": 429,
+  "countries": 48,
   "lookback_days": 2,
   "retention_days": 14,
   "categories": [
     {
       "slug": "data-ai",
       "name": "Data and AI",
-      "open_roles": 40,
-      "added_in_latest_batch": 8,
-      "market_postings": 296
+      "open_roles": 46,
+      "added_in_latest_batch": 6,
+      "market_postings": 139
     },
     {
       "slug": "software-engineering",
       "name": "Software Engineering",
-      "open_roles": 57,
+      "open_roles": 64,
       "added_in_latest_batch": 7,
-      "market_postings": 337
+      "market_postings": 122
     },
     {
       "slug": "design",
       "name": "Design",
       "open_roles": 28,
-      "added_in_latest_batch": 5,
-      "market_postings": 14
+      "added_in_latest_batch": 0,
+      "market_postings": 6
     },
     {
       "slug": "product-project",
       "name": "Product and Project Management",
-      "open_roles": 44,
-      "added_in_latest_batch": 4,
-      "market_postings": 49
+      "open_roles": 52,
+      "added_in_latest_batch": 8,
+      "market_postings": 20
     },
     {
       "slug": "marketing-content",
       "name": "Marketing and Content",
-      "open_roles": 43,
-      "added_in_latest_batch": 8,
-      "market_postings": 52
+      "open_roles": 53,
+      "added_in_latest_batch": 10,
+      "market_postings": 19
     },
     {
       "slug": "sales",
       "name": "Sales and Business Development",
-      "open_roles": 46,
-      "added_in_latest_batch": 2,
-      "market_postings": 318
+      "open_roles": 52,
+      "added_in_latest_batch": 6,
+      "market_postings": 146
     },
     {
       "slug": "customer-support",
       "name": "Customer Support and Success",
-      "open_roles": 58,
-      "added_in_latest_batch": 10,
-      "market_postings": 80
+      "open_roles": 65,
+      "added_in_latest_batch": 7,
+      "market_postings": 36
     },
     {
       "slug": "finance-accounting",
       "name": "Finance and Accounting",
-      "open_roles": 50,
-      "added_in_latest_batch": 8,
-      "market_postings": 72
+      "open_roles": 52,
+      "added_in_latest_batch": 2,
+      "market_postings": 36
     },
     {
       "slug": "people-recruiting",
       "name": "People and Recruiting",
-      "open_roles": 56,
-      "added_in_latest_batch": 6,
-      "market_postings": 48
+      "open_roles": 59,
+      "added_in_latest_batch": 3,
+      "market_postings": 26
     },
     {
       "slug": "operations-admin",
       "name": "Operations and Administration",
-      "open_roles": 41,
-      "added_in_latest_batch": 5,
-      "market_postings": 64
+      "open_roles": 49,
+      "added_in_latest_batch": 8,
+      "market_postings": 17
     },
     {
       "slug": "healthcare",
       "name": "Healthcare",
-      "open_roles": 44,
-      "added_in_latest_batch": 6,
-      "market_postings": 142
+      "open_roles": 52,
+      "added_in_latest_batch": 8,
+      "market_postings": 82
     },
     {
       "slug": "legal-compliance",
       "name": "Legal and Compliance",
-      "open_roles": 26,
-      "added_in_latest_batch": 8,
-      "market_postings": 55
+      "open_roles": 32,
+      "added_in_latest_batch": 6,
+      "market_postings": 29
     }
   ]
 }

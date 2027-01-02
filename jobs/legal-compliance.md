@@ -1,11 +1,17 @@
 # Legal and Compliance
 
-Open remote jobs in this category: 26. Newest first. Updated January 1, 2027.
+Open remote jobs in this category: 32. Newest first. Updated January 2, 2027.
 
 [Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-remote-jobs)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [FULL REMOTE - Insurance Coverage Attorney](https://www.linkedin.com/jobs/view/full-remote-insurance-coverage-attorney-at-ascendion-4506568629)<br><sub>$200k-$300k/yr</sub> | Ascendion | California, United States | Full-time | Dec 31 |
+| [Associate Attorney - Construction (Remote)](https://www.linkedin.com/jobs/view/associate-attorney-construction-remote-at-cybercoders-4482221093)<br><sub>$120k-$140k/yr</sub> | CyberCoders | Chester Springs, Pennsylvania, United States | Full-time | Dec 31 |
+| [Full Remote Defense Attorney](https://www.linkedin.com/jobs/view/full-remote-defense-attorney-at-law-firms-4506566802)<br><sub>$150k-$250k/yr</sub> | Law Firms | New York, United States | Full-time | Dec 31 |
+| [Insurance defense Attorney - Remote](https://www.linkedin.com/jobs/view/insurance-defense-attorney-remote-at-law-firms-4506575487)<br><sub>$150k-$220k/yr</sub> | Law Firms | Houston, Texas, United States | Full-time | Dec 31 |
+| [Arizona Family Law Drafting Attorney Remote](https://www.linkedin.com/jobs/view/arizona-family-law-drafting-attorney-remote-at-lisa-stone-law-pllc-4506550035) | Lisa Stone Law, PLLC | Scottsdale, Arizona, United States | Full-time | Dec 31 |
+| [Commercial Lawyer, Leading Insurance Firm (Fully Remote)](https://www.linkedin.com/jobs/view/commercial-lawyer-leading-insurance-firm-fully-remote-at-taylor-root-4499296990) | Taylor Root | United Kingdom | Full-time | Dec 31 |
 | [Full Remote Attorney](https://www.linkedin.com/jobs/view/full-remote-attorney-at-ascendion-4506572526)<br><sub>$150k-$200k/yr</sub> | Ascendion | Syosset, New York, United States | Full-time | Dec 31 |
 | [Fully Remote Attorney](https://www.linkedin.com/jobs/view/fully-remote-attorney-at-ascendion-4500170917)<br><sub>$160k-$250k/yr</sub> | Ascendion | California, United States | Full-time | Dec 31 |
 | [Paralegal III - Real Estate - Remote](https://www.linkedin.com/jobs/view/paralegal-iii-real-estate-remote-at-harbor-freight-tools-4494561907) | Harbor Freight Tools | Calabasas, California, United States | Full-time | Dec 31 |

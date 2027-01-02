@@ -142,6 +142,76 @@
           "market_postings": 55
         }
       }
+    },
+    {
+      "date": "2027-01-02",
+      "open_roles": 604,
+      "added": 71,
+      "companies": 429,
+      "countries": 48,
+      "lookback_days": 2,
+      "categories": {
+        "data-ai": {
+          "open_roles": 46,
+          "added": 6,
+          "market_postings": 139
+        },
+        "software-engineering": {
+          "open_roles": 64,
+          "added": 7,
+          "market_postings": 122
+        },
+        "design": {
+          "open_roles": 28,
+          "added": 0,
+          "market_postings": 6
+        },
+        "product-project": {
+          "open_roles": 52,
+          "added": 8,
+          "market_postings": 20
+        },
+        "marketing-content": {
+          "open_roles": 53,
+          "added": 10,
+          "market_postings": 19
+        },
+        "sales": {
+          "open_roles": 52,
+          "added": 6,
+          "market_postings": 146
+        },
+        "customer-support": {
+          "open_roles": 65,
+          "added": 7,
+          "market_postings": 36
+        },
+        "finance-accounting": {
+          "open_roles": 52,
+          "added": 2,
+          "market_postings": 36
+        },
+        "people-recruiting": {
+          "open_roles": 59,
+          "added": 3,
+          "market_postings": 26
+        },
+        "operations-admin": {
+          "open_roles": 49,
+          "added": 8,
+          "market_postings": 17
+        },
+        "healthcare": {
+          "open_roles": 52,
+          "added": 8,
+          "market_postings": 82
+        },
+        "legal-compliance": {
+          "open_roles": 32,
+          "added": 6,
+          "market_postings": 29
+        }
+      }
     }
   ]
 }

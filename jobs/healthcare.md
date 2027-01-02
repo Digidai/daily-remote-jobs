@@ -1,11 +1,19 @@
 # Healthcare
 
-Open remote jobs in this category: 44. Newest first. Updated January 1, 2027.
+Open remote jobs in this category: 52. Newest first. Updated January 2, 2027.
 
 [Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-remote-jobs)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Licensed Clinical Professional Counselor (LCPC) - Remote](https://www.linkedin.com/jobs/view/licensed-clinical-professional-counselor-lcpc-remote-at-brave-health-4507507042) | Brave Health | Naperville, Illinois, United States <sub>+2 more</sub> | Full-time | Dec 31 |
+| [Director, Medical Affairs - Remote](https://www.linkedin.com/jobs/view/director-medical-affairs-remote-at-emergent-biosolutions-4416854120) | Emergent BioSolutions | London, England, United Kingdom | Full-time | Dec 31 |
+| [REMOTE Obesity Certified Physician Telemedicine](https://www.linkedin.com/jobs/view/remote-obesity-certified-physician-telemedicine-at-flexzo-ai-4491584930) | Flexzo Ai | New York, United States | Full-time | Dec 31 |
+| [Clinical &amp; Global Health Research Internship (Remote)](https://www.linkedin.com/jobs/view/clinical-global-health-research-internship-remote-at-international-health-alliance-4506544004) | International Health Alliance | United States | Internship | Dec 31 |
+| [Registered Nurse (RN) Field Clinical Assessor - (Hybrid Remote - Middlesex County, MA)](https://www.linkedin.com/jobs/view/registered-nurse-rn-field-clinical-assessor-hybrid-remote-middlesex-county-ma-at-maximus-4491503860) | Maximus | Lawrence, Massachusetts, United States | Full-time | Dec 31 |
+| [Medical Assistant - Triage (Remote Position)](https://www.linkedin.com/jobs/view/medical-assistant-triage-remote-position-at-oneworld-community-health-centers-4506533661) | OneWorld Community Health Centers | Omaha, Nebraska, United States | Full-time | Dec 31 |
+| [Disease Management Nurse- Remote](https://www.linkedin.com/jobs/view/disease-management-nurse-remote-at-sharecare-4500656448) | Sharecare | United States | Full-time | Dec 31 |
+| [Nurse (RN/LPN - Remote)](https://www.linkedin.com/jobs/view/nurse-rn-lpn-remote-at-shield-health-4507503451)<br><sub>$21-$27/hr</sub> | Shield Health | United States | Full-time | Dec 31 |
 | [Psychiatrist - Remote](https://www.linkedin.com/jobs/view/psychiatrist-remote-at-betterhelp-4404428291) | BetterHelp | United States | Contract | Dec 31 |
 | [Consultant Psychiatrist (Remote telehealth role)](https://www.linkedin.com/jobs/view/consultant-psychiatrist-remote-telehealth-role-at-each-4498348442) | Each | New South Wales, Australia | Part-time | Dec 31 |
 | [Remote Psychiatrist (MD/DO) - Deleware](https://www.linkedin.com/jobs/view/remote-psychiatrist-md-do-deleware-at-mydigitalwork-4507841010) | MyDigitalWork | Dover, Delaware, United States | Part-time | Dec 31 |

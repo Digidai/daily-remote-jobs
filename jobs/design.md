@@ -1,6 +1,6 @@
 # Design
 
-Open remote jobs in this category: 28. Newest first. Updated January 1, 2027.
+Open remote jobs in this category: 28. Newest first. Updated January 2, 2027.
 
 [Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-remote-jobs)
 

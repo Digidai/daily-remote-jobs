@@ -1,12 +1,14 @@
 # Finance and Accounting
 
-Open remote jobs in this category: 50. Newest first. Updated January 1, 2027.
+Open remote jobs in this category: 52. Newest first. Updated January 2, 2027.
 
 [Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-remote-jobs)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
-| [Tax Manager/Director (remote)](https://www.linkedin.com/jobs/view/tax-manager-director-remote-at-cla-cliftonlarsonallen-4491449856) | CLA (CliftonLarsonAllen) | Atlanta, Georgia, United States <sub>+2 more</sub> | Full-time | Dec 31 |
+| [Senior Accountant - Government Contracting (Remote)](https://www.linkedin.com/jobs/view/senior-accountant-government-contracting-remote-at-addison-group-4499397317) | Addison Group | San Diego, California, United States | Other | Dec 31 |
+| [Accounting Representative (Full-Time Remote)](https://www.linkedin.com/jobs/view/accounting-representative-full-time-remote-at-bae-systems-inc-4497901605) | BAE Systems, Inc. | Nashua, New Hampshire, United States | Full-time | Dec 31 |
+| [Tax Manager/Director (remote)](https://www.linkedin.com/jobs/view/tax-manager-director-remote-at-cla-cliftonlarsonallen-4491449856) | CLA (CliftonLarsonAllen) | Atlanta, Georgia, United States <sub>+5 more</sub> | Full-time | Dec 31 |
 | [Senior Accountant, Financial Reporting (Fully Remote - CPA required)](https://www.linkedin.com/jobs/view/senior-accountant-financial-reporting-fully-remote-cpa-required-at-firstpro-inc-4507316881) | firstPRO, Inc | United States | Full-time | Dec 31 |
 | [Controller (FT Remote)](https://www.linkedin.com/jobs/view/controller-ft-remote-at-remote-hunter-4506549039)<br><sub>$90k-$135k/yr</sub> | Remote Hunter | United States | Full-time | Dec 31 |
 | [various Part time remote accounting and finance roles](https://www.linkedin.com/jobs/view/various-part-time-remote-accounting-and-finance-roles-at-robert-half-4499430156)<br><sub>$45-$125/hr</sub> | Robert Half | Harrisburg, Pennsylvania, United States | Part-time | Dec 31 |

@@ -1,11 +1,14 @@
 # People and Recruiting
 
-Open remote jobs in this category: 56. Newest first. Updated January 1, 2027.
+Open remote jobs in this category: 59. Newest first. Updated January 2, 2027.
 
 [Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-remote-jobs)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [\[Remote\] Recruiting Manager (Mgmt &amp; 7yr Federal GovCon Exp Req $100-120k)](https://www.linkedin.com/jobs/view/remote-recruiting-manager-mgmt-7yr-federal-govcon-exp-req-%24100-120k-at-%23twiceasnice-recruiting-4506561250)<br><sub>$100k-$120k/yr</sub> | #twiceasnice Recruiting | Virginia, United States | Full-time | Dec 31 |
+| [Sr. HR Business Partner (Sales &amp; Commercial) Remote](https://www.linkedin.com/jobs/view/sr-hr-business-partner-sales-commercial-remote-at-inspira-financial-4500652439) | Inspira Financial | Oak Brook, Illinois, United States | Full-time | Dec 31 |
+| [HR Business Partner II - REMOTE / Indiana/Ohio region](https://www.linkedin.com/jobs/view/hr-business-partner-ii-remote-indiana-ohio-region-at-ryder-system-inc-4506584214) | Ryder System, Inc. | Montgomery, Alabama, United States <sub>+5 more</sub> | Full-time | Dec 31 |
 | [Corporate Recruiter (Remote)](https://www.linkedin.com/jobs/view/corporate-recruiter-remote-at-neumo-4507852164)<br><sub>$85k-$110k/yr</sub> | Neumo | Centreville, Virginia, United States | Full-time | Dec 31 |
 | [HR Manager - Italy (Remote)](https://www.linkedin.com/jobs/view/hr-manager-italy-remote-at-tag-software-group-4500045323) | TAG Software Group | Italy | Full-time | Dec 31 |
 | [Client Manager \| Full Desk Recruiter \| 100% Remote](https://www.linkedin.com/jobs/view/client-manager-full-desk-recruiter-100%25-remote-at-teema-4506572454)<br><sub>$100k-$300k/yr</sub> | TEEMA | United States <sub>+1 more</sub> | Full-time | Dec 31 |

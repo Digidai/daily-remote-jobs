@@ -1,11 +1,19 @@
 # Operations and Administration
 
-Open remote jobs in this category: 41. Newest first. Updated January 1, 2027.
+Open remote jobs in this category: 49. Newest first. Updated January 2, 2027.
 
 [Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-remote-jobs)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [2ND COOK - Northern Manitoba Remote Camp Operations](https://www.linkedin.com/jobs/view/2nd-cook-northern-manitoba-remote-camp-operations-at-dexterra-group-4476350727) | Dexterra Group | Winnipeg, Manitoba, Canada | Full-time | Dec 31 |
+| [NERC Operations &amp; Planning Compliance Specialist \[Remote\]](https://www.linkedin.com/jobs/view/nerc-operations-planning-compliance-specialist-remote-at-edf-power-solutions-north-america-4506571785)<br><sub>$128.6k-$150k/yr</sub> | EDF power solutions North America | United States | Full-time | Dec 31 |
+| [Area Admission Coordinator - Remote](https://www.linkedin.com/jobs/view/area-admission-coordinator-remote-at-elara-caring-4499374875) | Elara Caring | Des Plaines, Illinois, United States | Full-time | Dec 31 |
+| [Lead Operations Research Scientist - Trade Optimization (Minneapolis preferred, remote eligible)](https://www.linkedin.com/jobs/view/lead-operations-research-scientist-trade-optimization-minneapolis-preferred-remote-eligible-at-general-mills-4491494081) | General Mills | Minneapolis, Minnesota, United States | Full-time | Dec 31 |
+| [Specialty Infusion Account Coordinator - Mercy Remote](https://www.linkedin.com/jobs/view/specialty-infusion-account-coordinator-mercy-remote-at-mercy-4505989519) | Mercy | Chesterfield, Missouri, United States | Full-time | Dec 31 |
+| [Fixed Term Bilingual Administrative Assistant -18 Months (Remote)](https://www.linkedin.com/jobs/view/fixed-term-bilingual-administrative-assistant-18-months-remote-at-sentrex-health-solutions-4482922646) | Sentrex Health Solutions | Canada | Full-time | Dec 31 |
+| [Client Service Manager (Corporate &amp; Legal Operations) (Remote) - 67797532202](https://www.linkedin.com/jobs/view/client-service-manager-corporate-legal-operations-remote-67797532202-at-somewhere-4500475145) | Somewhere | Philippines | Full-time | Dec 31 |
+| [Remote FT Account Coordinator - M-F 12:30-9pm ET](https://www.linkedin.com/jobs/view/remote-ft-account-coordinator-m-f-12-30-9pm-et-at-zoll-cardiac-management-solutions-4506572579) | ZOLL Cardiac Management Solutions | Pittsburgh, Pennsylvania, United States | Full-time | Dec 31 |
 | [Virtual Data Entry Assistant (Fully Remote)](https://www.linkedin.com/jobs/view/virtual-data-entry-assistant-fully-remote-at-claire-murphy-consulting-limited-4507810095)<br><sub>$18-$24/hr</sub> | Claire Murphy Consulting Limited | United States | Full-time | Dec 31 |
 | [Remote Virtual Assistant](https://www.linkedin.com/jobs/view/remote-virtual-assistant-at-abroadworks-4507060538)<br><sub>$3-$5/hr</sub> | AbroadWorks | Philippines | Full-time | Dec 30 |
 | [Remote Care Coordinator](https://www.linkedin.com/jobs/view/remote-care-coordinator-at-actalent-4507303436)<br><sub>$16-$18/hr</sub> | Actalent | Kerrville, Texas, United States | Contract | Dec 30 |
@@ -14,7 +22,7 @@ Open remote jobs in this category: 41. Newest first. Updated January 1, 2027.
 | [Payor Change Coordinator- Remote](https://www.linkedin.com/jobs/view/payor-change-coordinator-remote-at-apria-4500091726) | Apria | United States | Full-time | Dec 30 |
 | [Executive Administrative Assistant (100% Remote)](https://www.linkedin.com/jobs/view/executive-administrative-assistant-100%25-remote-at-boldly-premium-executive-assistants-4507074128) | Boldly Premium Executive Assistants | United States | Part-time | Dec 30 |
 | [Executive Administrative Assistant (100% Remote, Part-time or Full-time)](https://www.linkedin.com/jobs/view/executive-administrative-assistant-100%25-remote-part-time-or-full-time-at-boldly-premium-executive-assistants-4507078056) | Boldly Premium Executive Assistants | United States | Full-time | Dec 30 |
-| [Executive Assistant (100% Remote, Part-time or Full-time)](https://www.linkedin.com/jobs/view/executive-assistant-100%25-remote-part-time-or-full-time-at-boldly-premium-executive-assistants-4507503135) | Boldly Premium Executive Assistants | Pennsylvania, United States | Part-time | Dec 30 |
+| [Executive Assistant (100% Remote, Part-time or Full-time)](https://www.linkedin.com/jobs/view/executive-assistant-100%25-remote-part-time-or-full-time-at-boldly-premium-executive-assistants-4507503135) | Boldly Premium Executive Assistants | Pennsylvania, United States <sub>+2 more</sub> | Part-time | Dec 30 |
 | [Executive Assistant (100% Remote, Venture Capital Firm)](https://www.linkedin.com/jobs/view/executive-assistant-100%25-remote-venture-capital-firm-at-boldly-premium-executive-assistants-4507076098) | Boldly Premium Executive Assistants | Florida, United States <sub>+1 more</sub> | Full-time | Dec 30 |
 | [Remote Scheduling Coordinator](https://www.linkedin.com/jobs/view/remote-scheduling-coordinator-at-careerscape-4499959603)<br><sub>$48k-$64k/yr</sub> | Careerscape | United States | Full-time | Dec 30 |
 | [Benefits Administration Coordinator (Remote)](https://www.linkedin.com/jobs/view/benefits-administration-coordinator-remote-at-gallagher-4499297957)<br><sub>$39k-$76k/yr</sub> | Gallagher | Las Vegas, Nevada, United States | Full-time | Dec 30 |
